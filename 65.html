@@ -1,0 +1,178 @@
+<!--CSS Selectors – Notes
+
+--------------------------------------------------
+What are CSS Selectors?
+
+• CSS selectors are used to select HTML elements
+  so that we can apply styles to them.
+• They tell CSS which element to style.
+
+
+Five Categories of CSS Selectors – Notes
+
+CSS selectors are divided into 5 main categories:
+
+--------------------------------------------------
+1) Simple Selectors
+--------------------------------------------------
+
+• Select elements based on name, id, or class.
+
+Includes:
+• Element selector     → p
+• ID selector          → #id
+• Class selector       → .class
+• Universal selector   → *
+
+Examples:
+
+p {
+    color: blue;
+}
+
+#header {
+    background: yellow;
+}
+
+.box {
+    border: 1px solid black;
+}
+
+* {
+    border:2px;
+    this is universal selector
+}
+--------------------------------------------------
+2) Combinator Selectors
+--------------------------------------------------
+
+• Select elements based on relationship between elements.
+
+Types:
+
+1) Descendant (space)
+   div p
+
+2) Child (>)
+   div > p
+
+3) Adjacent sibling (+)
+   h1 + p
+
+4) General sibling (~)
+   h1 ~ p
+
+Example:
+
+div > p {
+    color: red;
+}
+
+--------------------------------------------------
+3) Pseudo-Class Selectors
+--------------------------------------------------
+
+• Select elements based on their state.
+
+Examples:
+
+a:hover
+a:active
+a:visited
+:first-child
+:last-child
+:nth-child(2)
+
+Example:
+
+a:hover {
+    color: green;
+}
+
+--------------------------------------------------
+4) Pseudo-Element Selectors
+--------------------------------------------------
+
+• Select a specific part of an element.
+
+Examples:
+
+::first-letter
+::first-line
+::before
+::after
+
+Example:
+
+p::first-letter {
+    font-size: 30px;
+}
+
+--------------------------------------------------
+5) Attribute Selectors
+--------------------------------------------------
+
+• Select elements with specific attributes.
+
+Example:
+
+input[type="text"] {
+    border: 2px solid blue;
+}
+
+Other examples:
+
+input[required]
+a[target="_blank"]
+
+--------------------------------------------------
+Quick Summary
+
+1) Simple Selectors
+2) Combinator Selectors
+3) Pseudo-class Selectors
+4) Pseudo-element Selectors
+5) Attribute Selectors
+
+--------------------------------------------------
+Exam One-Line Answer
+
+The five categories of CSS selectors are
+Simple, Combinator, Pseudo-class,
+Pseudo-element, and Attribute selectors.
+
+-->
+
+
+
+<!-- Parent Child Relationship:
+ 
+<div>
+    <h1>This is child</h1>
+    <p>This is another child</p>
+
+</div> 
+  now div tag is parent and h1 and p tags are child 
+  both h1 and p tag are siblings tag.
+  ................................................................
+
+    <div>
+    <h1>This is Child</h1>
+    <p>This is Child</p>
+    <div>
+        <p>This is not child of the uppermost div tag</p>
+
+    </div>
+    </div>
+
+Now the h1,p and second div tag are all siblings and child to first div tag
+but second p tag is not child of first main div tag
+second p tag i schild of second di only
+
+
+-->
+
+
+
+
+

@@ -1,0 +1,210 @@
+<!--
+
+                        CSS Text Shadow Effect
+
+What is text-shadow?
+• text-shadow is a CSS property
+• It adds shadow effect to text
+• Makes text look stylish and attractive
+
+
+
+Explanation of Values
+
+horizontal-offset
+• Moves shadow left or right
+• Positive → right
+• Negative → left
+
+vertical-offset
+• Moves shadow up or down
+• Positive → down
+• Negative → up
+
+blur-radius
+• Optional
+• Makes shadow blurry
+• Higher value → more blur
+
+color
+• Color of the shadow
+
+NOTE------           first value is of x-axis(left or right) and second value of y-axis(top and bottom) while third one is of 
+                      color.
+                      both x and y axis value can be negative or positive which determines  left shadow right shadow 
+                      top shadow or bottom shadow.
+
+Basic Example
+
+p {
+    text-shadow: 2px 2px red;
+}
+    Result:
+• Shadow moves 2px right and 2px down
+• Shadow color is red
+
+
+
+h1 {
+text-shadow: 3px 3px 5px gray;
+}
+
+Result:
+• Shadow is blurred
+• Looks softer
+
+
+
+
+Example with Negative Values
+
+h2 {
+    text-shadow: -2px -2px 4px blue;
+}
+Result:
+• Shadow moves left and up
+
+
+
+
+Multiple Shadows
+
+p {
+text-shadow: 2px 2px 5px red,
+-2px -2px 5px blue;
+}
+
+
+Result:
+• Two shadow effects applied
+
+
+
+
+
+
+
+Common Uses
+
+• Heading effects
+• Glow effect
+• Stylish logos
+• Button text
+
+
+Glow Effect Example
+
+h1 {
+    text-shadow: 0px 0px 10px green;
+}
+result=
+• Shadow spreads evenly
+• Creates glowing text
+
+
+
+Important Points
+
+• text-shadow does not affect layout
+• Multiple shadows allowed
+• Blur-radius is optional
+• Works only on text
+
+
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #i {
+            text-shadow: 5px 0 rgb(231, 98, 98);
+            /* for right shadow only*/
+            /*
+        text-shadow: -5px 0 red; for left shadow only 
+        text-shadow: 0 1px red;  for top shadow only
+        text-shadow: 0 -5px red; for bottom shadow only
+         */
+        }
+
+        #j {
+            text-shadow: 1px -2px rgb(235, 23, 104);
+        }
+
+        #k {
+            text-shadow: 0 0 3px red;
+            color: white;
+            /* now the third value refers to blur*/
+        }
+
+        #l {
+            text-shadow: 1px -1px 3px rgb(141, 6, 6);
+            color: white;
+        }
+        #m{
+            text-shadow: 1px -1px 3px rgb(18, 223, 69),2px 2px 4px red;
+            /* way of giving multiple shadows 
+            in this second shadow should have large value then the first shadow
+            otherwise it will hide beside the first shadow*/
+        }
+        #n{
+            text-shadow: 1px 0 red,
+                         -1px 0 rgb(114, 114, 236),
+                        0 -1px green,
+                        0 1px rgb(255, 255, 0);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="i">HTML</h1>
+    <p id="j">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro sit obcaecati ut, veniam minus cupiditate,
+        enim laboriosam consequuntur laudantium necessitatibus fuga dolorem! Sapiente necessitatibus, consequuntur eius
+        non quod nobis porro soluta tenetur aliquam sed. Cupiditate itaque perferendis nam eligendi laudantium ratione
+        hic! Quae pariatur similique amet aliquam! Ea tempora porro eveniet? Eveniet itaque enim consequuntur ab
+        suscipit incidunt nulla quod distinctio soluta illum aspernatur cumque debitis non, repellendus veritatis
+        quibusdam aperiam. Quaerat nesciunt eligendi minima! Et odit obcaecati voluptatem totam eius accusamus fuga,
+        perspiciatis amet, similique doloribus iste nemo iusto! Debitis temporibus distinctio libero veniam, est
+        deleniti quia reiciendis eos. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis perferendis
+        deleniti dolore officia iusto vel veritatis consectetur veniam sed sequi fuga eum minus, ducimus, nobis
+        praesentium quisquam dolorum expedita asperiores!</p>
+    <h1 id="k">HTML</h1>
+    <p id="l">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit aut eaque explicabo obcaecati, delectus enim
+        aliquam dolorum, excepturi provident nostrum, pariatur velit facere placeat laboriosam nobis illo quos molestiae
+        a quae reiciendis. Nam possimus quas excepturi omnis doloribus praesentium, atque commodi consequuntur maiores
+        voluptas cum distinctio quisquam repudiandae ipsum quasi minima eius, molestiae officia. Dolorum laborum id illo
+        laudantium ut rerum, alias deleniti harum facere ducimus quos asperiores assumenda. Magni nihil earum, laborum
+        amet est repellat voluptatem labore. Natus perferendis rerum porro. Quisquam aut est, maiores debitis, fugiat
+        autem accusamus deleniti unde similique quis dolor delectus cum aliquid tempore nam!</p>
+    <h1>HTML</h1>
+    <p id="m">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias quo, amet repudiandae asperiores
+        pariatur, placeat fuga est, quos praesentium doloremque officia odio? Dolores, voluptatum explicabo, pariatur
+        obcaecati molestias cupiditate quos mollitia, exercitationem odit ea laborum. Necessitatibus nesciunt magni unde
+        laboriosam repudiandae. Labore illo, inventore minus similique magnam molestias. Minus voluptates repellat
+        libero! Ullam aut optio et illo recusandae nihil cum, incidunt harum adipisci ad quam ratione tenetur itaque
+        vero obcaecati, delectus natus ab autem consequatur officia quibusdam repudiandae? Voluptate, iusto facere?
+        Voluptatum iure autem quam nemo similique, debitis, at culpa esse distinctio molestias adipisci amet, labore
+        exercitationem reprehenderit commodi quasi!</p>
+    <h1>HTML</h1>
+    <p id="n">Lorem ipsum dolor,
+        sit amet consectetur adipisicing elit.
+        Ea asperiores
+
+        amet commodi veritatis officiis consectetur delectus
+        velit aut. Iste, nihil. Dolorum rem assumenda iusto similiqu
+        e aperiam. Consectetur explicabo, quo quam tempore cupidi
+        tate exercitationem accusantium illum odit dolorem f
+        ugit reiciendis perferendis voluptatem officia eum, fug
+        iat sapie nte labore. Fuga, ipsam dicta. Quis?</p>
+
+
+</body>
+
+</html>

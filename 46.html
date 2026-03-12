@@ -1,0 +1,121 @@
+<!--    OVERFLOW Condition
+
+when you fix the height and width of an element and then when you increase the size of the 
+that element it will overflow .
+
+to control that overflow we use some values to "overflow" property 
+
+1. hidden = it will hide the overflow content.
+
+
+2. scroll=it will make a vertical scroll to that element when you increase the size of the 
+element
+a horizontal scroll bar also appears if you add a image in that element.
+in this value scroll type border always visible whether text large or short.to fix it we use "auto " value.
+
+
+3.auto= this will give scroll border only when text enlarge otherwise if text if fit no scroll border appears.
+
+4.visible= if you give scroll value,scroll type border appears both horizontal and vertical
+whether data exceed or not .
+if you want that only vertical scroll come when vertical data exceed or horizontal scroll come when horizontal 
+data exceed i.e. scroll can come in any direction in which data exceed if data exceed in both direction then in both direction
+scroll will .
+
+
+
+
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        #a{
+            border:5px solid red;
+            height:200px;
+            width:500px;
+            /*Here max-width and width play same roles similialry max-height and height play same role*/
+
+        }
+        #b{
+            border:5px solid red;
+            height:200px;
+            width:500px;
+            /*Here max-width and width play same roles similialry max-height and height play same role*/
+            overflow: hidden;
+        }
+        #c{
+            border:5px solid red;
+            height:200px;
+            width:500px;
+            /*Here max-width and width play same roles similialry max-height and height play same role*/
+            overflow:scroll;
+            /*Here i add image other wise horizontal scroll will not appear*/
+
+        }
+        #d{
+            border:5px solid red;
+            height:200px;
+            width:500px;
+            /*Here max-width and width play same roles similialry max-height and height play same role*/
+            overflow:auto;
+
+        }
+        #e{
+            border:5px solid red;
+            height:200px;
+            width:500px;
+            /*Here max-width and width play same roles similialry max-height and height play same role*/
+            overflow:auto;
+            /*this will give scroll border only when text enlarge otherwise if text if fit no scroll border appears.*/
+
+        }
+        #f{
+            border:5px solid red;
+            height:200px;
+            width:500px;
+            /*Here max-width and width play same roles similialry max-height and height play same role*/
+            overflow:visible;
+        }
+        #g{
+            border:5px solid red;
+            height:200px;
+            width:500px;
+            /*Here max-width and width play same roles similialry max-height and height play same role*/
+            overflow:visible;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Overflow Content</h1>
+    <p id="a">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iusto earum illum expedita eum voluptate amet quasi praesentium facilis repellat distinctio. Nobis tenetur cum recusandae repellendus nisi optio quaerat corporis veritatis beatae illum ratione maxime consequuntur nihil sit autem quod, iusto quo ad assumenda, laudantium inventore vel voluptate! Explicabo quo ipsum fugiat, dolorum corrupti aliquid, eos non deleniti consectetur molestiae laudantium nam! Sunt aperiam unde ea earum, quasi esse expedita dolore, ratione id rerum quaerat quos! Blanditiis culpa, ipsam pariatur, autem reiciendis distinctio minima saepe reprehenderit unde beatae dolorem laboriosam ipsa? Aspernatur porro doloremque quis repudiandae molestiae incidunt illum et minima voluptate recusandae. Aspernatur sequi nam expedita, similique dolorem natus. Enim saepe, quas dolores voluptates facilis assumenda. Quidem corporis explicabo laudantium dolore voluptatem, placeat pariatur reprehenderit, rem vitae aliquid nesciunt minus, omnis voluptates totam impedit. Eius similique reprehenderit rerum quaerat repudiandae quae quibusdam tempore aliquam? Dolores impedit adipisci eaque corporis nesciunt quia repellat rem nam sint veniam libero incidunt dolorem illum ducimus consequatur, voluptatum sed dolorum, voluptatibus cumque laudantium totam corrupti? Dignissimos odit deleniti vel rem vero libero ex nihil labore ipsam nulla! Voluptas dolore possimus sint magnam facilis dolorem dicta minima, eius molestiae rem omnis rerum exercitationem, beatae, quasi aut.</p>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1>hidden Value</h1>
+    <p id="b">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut natus ea, fugit iusto molestias fugiat impedit, voluptates molestiae culpa reprehenderit quo, magnam aspernatur nobis architecto officia quisquam? Esse, eum modi maxime, itaque porro doloribus quasi beatae amet, recusandae laboriosam sed eos! Aliquam esse, sint nostrum natus temporibus tempora ea delectus unde voluptas illum, dignissimos repellendus, dicta nemo earum atque maxime eum ullam omnis quasi! Odio placeat qui quibusdam quia distinctio fuga perferendis ratione nostrum provident beatae, explicabo incidunt ex totam ullam recusandae deleniti reiciendis! Libero accusantium cupiditate neque, totam deserunt perferendis rerum officiis assumenda. Consequuntur sequi dignissimos voluptatum, qui assumenda corporis ipsum dolor alias laudantium eum eveniet quibusdam eaque est aperiam laborum et eligendi? Debitis corrupti voluptates, vel assumenda sequi maiores eos, sint repellendus quas, libero in enim facilis dolore pariatur alias mollitia porro eveniet reiciendis. Aliquid cum eveniet animi esse libero ea alias similique impedit ut consequuntur, in explicabo. Est earum, quam adipisci illo modi corrupti explicabo distinctio, dicta dolorem non cupiditate sit quaerat. Similique rerum molestias incidunt enim autem aliquid, eos illum quasi eum soluta dolorem vel ratione explicabo molestiae iste illo nihil. Veniam exercitationem reiciendis optio excepturi commodi sint voluptatibus inventore aperiam omnis, id, alias rem repellat.</p>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1>scroll Value</h1>
+    <p id="c">
+        <br><img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" alt=""><br>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorum ad aspernatur sit placeat consequuntur veniam, cum expedita laborum voluptatibus voluptatum? Quod assumenda optio eum et sunt quidem nemo blanditiis consequatur quasi qui facere cumque neque, laborum eos sed. Eaque, dicta necessitatibus quis ut suscipit maxime corporis voluptatem cum praesentium soluta. Nesciunt sint distinctio alias praesentium assumenda cumque temporibus quasi nulla amet non illo soluta deleniti repellat natus, perspiciatis tempora quos molestias aut laboriosam enim odio? Pariatur eos quia aliquam? Vel harum quas praesentium assumenda ratione nisi ut quam et facere in placeat iusto libero, fuga, laudantium odit nemo quos molestiae sed nihil quis hic enim similique! Neque autem aut, quo quod quas quaerat fugit eius qui, assumenda nesciunt blanditiis similique nulla earum laborum nostrum vitae quos adipisci facere, vel cupiditate rerum dicta iste repellat corporis. Est iure doloremque laudantium temporibus facere eius molestiae commodi numquam recusandae unde voluptas ex eaque dicta pariatur, repudiandae necessitatibus eos libero doloribus nisi consequatur earum dolorum. Corrupti sint dolores, nostrum officia nobis molestias voluptas odit vel reiciendis hic sed velit veritatis rerum ad omnis eligendi possimus nihil facilis modi magni eos corporis id. Laudantium sapiente cupiditate perferendis eum natus maxime? Fuga nesciunt consequuntur temporibus sequi?</p>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1>auto Value</h1>
+    <p id="d">Lorem, ipsum dolor sit amet </p>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1>auto Value(here it will create scroll type border)</h1>
+    <p id="e">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut natus ea, fugit iusto molestias fugiat impedit, voluptates molestiae culpa reprehenderit quo, magnam aspernatur nobis architecto officia quisquam? Esse, eum modi maxime, itaque porro doloribus quasi beatae amet, recusandae laboriosam sed eos! Aliquam esse, sint nostrum natus temporibus tempora ea delectus unde voluptas illum, dignissimos repellendus, dicta nemo earum atque maxime eum ullam omnis quasi! Odio placeat qui quibusdam quia distinctio fuga perferendis ratione nostrum provident beatae, explicabo incidunt ex totam ullam recusandae deleniti reiciendis! Libero accusantium cupiditate neque, totam deserunt perferendis rerum officiis assumenda. Consequuntur sequi dignissimos voluptatum, qui assumenda corporis ipsum dolor alias laudantium eum eveniet quibusdam eaque est aperiam laborum et eligendi? Debitis corrupti voluptates, vel assumenda sequi maiores eos, sint repellendus quas, libero in enim facilis dolore pariatur alias mollitia porro eveniet reiciendis. Aliquid cum eveniet animi esse libero ea alias similique impedit ut consequuntur, in explicabo. Est earum, quam adipisci illo modi corrupti explicabo distinctio, dicta dolorem non cupiditate sit quaerat. Similique rerum molestias incidunt enim autem aliquid, eos illum quasi eum soluta dolorem vel ratione explicabo molestiae iste illo nihil. Veniam exercitationem reiciendis optio excepturi commodi sint voluptatibus inventore aperiam omnis, id, alias rem repellat.</p>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1>visible Value</h1>
+    <p id="f">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut natus ea, fugit iusto molestias fugiat impedit, voluptates molestiae culpa reprehenderit quo, magnam aspernatur nobis architecto officia quisquam? Esse, eum modi maxime, itaque porro doloribus quasi beatae amet, recusandae laboriosam sed eos! Aliquam esse, sint nostrum natus temporibus tempora ea delectus unde voluptas illum, dignissimos repellendus, dicta nemo earum atque maxime eum ullam omnis quasi! Odio placeat qui quibusdam quia distinctio fuga perferendis ratione nostrum provident beatae, explicabo incidunt ex totam ullam recusandae deleniti reiciendis! Libero accusantium cupiditate neque, totam deserunt perferendis rerum officiis assumenda. Consequuntur sequi dignissimos voluptatum, qui assumenda corporis ipsum dolor alias laudantium eum eveniet quibusdam eaque est aperiam laborum et eligendi? Debitis corrupti voluptates, vel assumenda sequi maiores eos, sint repellendus quas, libero in enim facilis dolore pariatur alias mollitia porro eveniet reiciendis. Aliquid cum eveniet animi esse libero ea alias similique impedit ut consequuntur, in explicabo. Est earum, quam adipisci illo modi corrupti explicabo distinctio, dicta dolorem non cupiditate sit quaerat. Similique rerum molestias incidunt enim autem aliquid, eos illum quasi eum soluta dolorem vel ratione explicabo molestiae iste illo nihil. Veniam exercitationem reiciendis optio excepturi commodi sint voluptatibus inventore aperiam omnis, id, alias rem repellat.</p>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1>visible Value</h1>
+    <p id="g"><img src="IMAGE FOLDER/Screenshot (330).png" alt=""></p>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    
+</body>
+</html>

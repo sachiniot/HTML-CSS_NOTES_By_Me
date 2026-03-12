@@ -1,0 +1,260 @@
+<!--CSS Media Queries-->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: red;
+        }
+        @media (max-width:700px){
+            body{
+                background-color: blue;
+            }
+        }
+
+        /*This means that till 700px screen width size
+        the color of webpage will be blue.But if the 
+        size of the screen increase after 700px it turns red.
+         */
+    </style>
+</head>
+<body>
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: red;
+        }
+        @media (min-width:500px) and (max-width:700px){
+            body{
+                background-color: blue;
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    
+</body>
+</html>
+
+ -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: red;
+            font-size:90px;
+        }
+        @media (max-width:600px){
+            body{
+                font-size: 50px;
+
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>SS</h1>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: red;
+            font-size:90px;
+        }
+        @media all and (max-width:600px){
+            body{
+                font-size: 50px;
+                /*By default type of media query is all
+                whether write it or not,no matter*/
+
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>SS</h1>
+</body>
+</html> -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: red;
+            font-size:90px;
+        }
+        @media screen and (max-width:600px){
+            body{
+                font-size: 50px;
+                /*This type of mediaquery means that this property
+                will enable only if we open this website 
+                on any type of screen like phoone,tablet,pc,etc*/
+                /*zis bhi screen ke upar zaisa kholna hai vaisa screen ka size
+                max-width: screen size dedo like if we want to open in 
+                phone:
+                then @media screen and (max-width:480px){
+                               contnent....
+                     }                                             */
+
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>SS</h1>
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: red;
+            font-size:90px;
+        }
+        @media print and (max-width:600px){
+            body{
+                font-size: 50px;
+                /*This means this query will be displayed 
+                when someone takes print out of this webpage*/
+
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>SS</h1>
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .col {
+            height: 200px;
+            color: white;
+            font-size: 40px;
+            text-align: center;
+            line-height: 300px;
+            float: left;
+
+        }
+
+        .col1 {
+            width: 25%;
+            background-color: blue;
+        }
+
+        .col2 {
+            width: 50%;
+            background-color: red;
+
+        }
+
+        .col3 {
+            width: 25%;
+            background-color: aqua;
+
+        }
+
+
+        @media screen and (max-width:480px)       /* for mobile */    {
+            .col1 {
+                width: 30%;
+                background-color: blue;
+            }
+
+            .col2 {
+                width: 60%;
+                background-color: red;
+
+            }
+
+            .col3 {
+                width: 10%;
+                background-color: aqua;
+
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="container">
+        <div class="col col1">Columns1</div>
+        <div class="col col2">column 2</div>
+        <div class="col col3">Column3</div>
+    </div>
+</body>
+
+</html>

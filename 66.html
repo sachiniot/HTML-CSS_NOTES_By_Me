@@ -1,0 +1,511 @@
+<!--Combinational selectors:
+
+
+CSS Combinational (Combinator) Selectors – Notes
+
+--------------------------------------------------
+What are Combinational Selectors?
+
+• Combinational selectors are used to select elements
+  based on their relationship with other elements.
+• They combine two or more selectors.
+
+There are 4 main combinational selectors:
+
+1) Descendant Selector (space)
+2) Child Selector (>)
+3) Adjacent Sibling Selector (+)
+4) General Sibling Selector (~)
+
+--------------------------------------------------
+1) Descendant Selector (space)
+
+Symbol: (space)
+
+• Selects all elements inside another element
+• Does NOT matter how deeply nested
+
+Syntax:
+
+A B {
+    property: value;
+}
+
+Example:
+
+div p {
+    color: blue;
+}
+
+Explanation:
+• Selects all <p> inside <div>
+• Even if deeply nested
+
+Example HTML:
+
+<div>
+    <section>
+        <p>This will be blue</p>
+    </section>
+</div>
+
+--------------------------------------------------
+2) Child Selector (>)
+
+Symbol: >
+
+• Selects only direct children
+• Does NOT select deeper nested elements
+
+Syntax:
+
+A > B {
+    property: value;
+}
+
+Example:
+
+div > p {
+    color: red;
+}
+
+Explanation:
+• Selects only direct <p> inside <div>
+• Not nested inside other elements
+
+--------------------------------------------------
+Difference Between Descendant and Child
+
+Descendant (space):
+• Selects all nested elements
+
+Child (>):
+• Selects only direct children
+
+--------------------------------------------------
+3) Adjacent Sibling Selector (+)
+
+Symbol: +
+
+• Selects the immediate next sibling
+• Must be directly after the element
+
+Syntax:
+
+A + B {
+    property: value;
+}
+
+Example:
+
+h1 + p {
+    color: green;
+}
+
+Explanation:
+• Selects first <p> immediately after <h1>
+
+--------------------------------------------------
+4) General Sibling Selector (~)
+
+Symbol: ~
+
+• Selects all siblings after the element
+• Not necessarily immediate
+
+Syntax:
+
+A ~ B {
+    property: value;
+}
+
+Example:
+
+h1 ~ p {
+    color: purple;
+}
+
+Explanation:
+• Selects all <p> that come after <h1>
+• Must have same parent
+
+--------------------------------------------------
+Visual Understanding
+
+<div>
+    <h1>Heading</h1>
+    <p>Paragraph 1</p>
+    <p>Paragraph 2</p>
+</div>
+
+h1 + p  → selects Paragraph 1 only
+h1 ~ p  → selects Paragraph 1 and Paragraph 2
+
+--------------------------------------------------
+Important Points
+
+• Used to target elements based on position
+• Helpful in layouts and styling sections
+• Work based on HTML structure
+
+--------------------------------------------------
+Quick Summary
+
+(space) → Descendant
+(>)     → Direct child
+(+)     → Immediate sibling
+(~)     → All following siblings
+
+--------------------------------------------------
+Exam One-Line Answer
+
+Combinational selectors select elements
+based on their relationship such as
+descendant, child, adjacent sibling,
+and general sibling.
+
+
+
+
+-->
+
+
+<!--
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div p{
+            /* If you want  div(main div tag) tag ke andar zitne bhi p tag hai
+            no matter div's child or not apply: these properties- */
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <p>First para after main heading</p>
+        <div>
+            <h2>Child Elements</h2>
+            <p>This is para inside a div</p>
+            <p>This is another para inside the same div</p>
+            <div>
+                <h3>nested Div</h3>
+                <p>a para inside a nested div</p>
+            </div>
+        </div>
+        <h2>Sibling Elements</h2>
+        <p>First Para</p>
+    </div>
+
+    
+</body>
+</html> -->
+
+
+
+
+<!--
+Descendant selector- agar kisi  tag ke andar kisi specific
+tag ko istemaal krna chahate hai tab use karein.
+agar specific tag ke andar bhi tag hai to ye property
+unsab tags pr lagegi whether those tags are child or not
+of that specific tag.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #second_div p{
+            /*If you want that only those p tag which comes inside the scond div
+            tag become red then give id to second div tag*/
+            /*This will apply to all tags inside id="second_div" tag
+            no matter whether child or not*/
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <p>First para after main heading</p>
+        <div id="second_div">
+            <h2>Child Elements</h2>
+            <p>This is para inside a div</p>
+            <p>This is another para inside the same div</p>
+            <div>
+                <h3>nested Div</h3>
+                <p>a para inside a nested div</p>
+            </div>
+        </div>
+        <h2>Sibling Elements</h2>
+        <p>First Para</p>
+    </div>
+
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+Child selector:
+apply to only child of specific tag not on grand childrens 
+also to specific child out of many child of that specific child.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #second_div>p{
+            /*Now in this properties will be applied 
+            to only those child of id="second_div" which
+            are p on rest child tag which is h2 tag this will
+            not apply this is called child selector.
+            remember child selector will provide property 
+            to its child only inside the specific tag
+            not grand child child like here 
+            third div tag is child while p inside the
+            third div tag is grand child so when using 
+            child selector for p tag for
+             id="second_div" tag ,property not apply
+             to grandchild  */
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <p>First para after main heading</p>
+        <div id="second_div">
+            <h2>Child Elements</h2>
+            <p>This is para inside a div</p>
+            <p>This is another para inside the same div</p>
+            <div>
+                <h3>nested Div</h3>
+                <p>a para inside a nested div</p>
+            </div>
+        </div>
+        <h2>Sibling Elements</h2>
+        <p>First Para</p>
+    </div>
+
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+child slector:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #second_div>div{
+            /*Now in this i again use
+            child selector but now i use third div tag which is
+            child of id="second_div" tag 
+            so property will apply to third div tag only.
+            bcs h3 tag and fourth para tag
+            comes inside the div tag property apllied to them also
+            no matters now whether they are child or grand child of 
+            id="second_div" 
+            bs i applied child selector to third div tag which contain
+            h3 and fourth para tag. */
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <p>First para after main heading</p>
+        <div id="second_div">
+            <h2>Child Elements</h2>
+            <p>This is para inside a div</p>
+            <p>This is another para inside the same div</p>
+            <div>
+                <h3>nested Div</h3>
+                <p>a para inside a nested div</p>
+            </div>
+        </div>
+        <h2>Sibling Elements</h2>
+        <p>First Para</p>
+    </div>
+
+    
+</body>
+</html> -->
+
+
+
+
+
+
+<!--
+Adjacent Sibling Selector:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1+p{
+            /*Now in this properties 
+            agar mai chahata hoon ki kisi ek sibling ke baad 
+            turant jo agla sibling hai sirf uspr property aplly 
+            ho toh: adjacent sibling selector.
+            like here h1,first p tag,second div tag are sibling
+            and now i want to aplly the property to
+            first p tag then 
+            i will use h1+p
+            it means apply property to the very next sibling of h1 tag
+            */
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <p>First para after main heading</p>
+        <div id="second_div">
+            <h2>Child Elements</h2>
+            <p>This is para inside a div</p>
+            <p>This is another para inside the same div</p>
+            <div>
+                <h3>nested Div</h3>
+                <p>a para inside a nested div</p>
+            </div>
+        </div>
+        <h2>Sibling Elements</h2>
+        <p>First Para</p>
+    </div>
+
+    
+</body>
+</html> -->
+
+
+
+
+
+
+<!-- 
+Adjacent Sibling Selector:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p+p{
+            /*Now in this properties 
+            p tag jo bhi pahela hai uske turant baad
+            uska adjacent sibling with name p tag jo hai
+            sirf uspr property apply hogi.
+            */
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <p>First para after main heading</p>
+        <div id="second_div">
+            <h2>Child Elements</h2>
+            <p>This is para inside a div</p>
+            <p>This is another para inside the same div</p>
+            <div>
+                <h3>nested Div</h3>
+                <p>a para inside a nested div</p>
+            </div>
+        </div>
+        <h2>Sibling Elements</h2>
+        <p>First Para</p>
+    </div>
+
+    
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+General Sibling Selector:
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1~p{
+            /*Now in this properties 
+            agar aap kisi ek tag ke baad uske jitne bhi sibling
+            aa rahe hai un sab pr property apply krni hai toh
+            use General sibling Selector.
+
+            here h1~p means
+            h1 tag ke baad kitne bhi h1 tag ke p tag bale siblings hai 
+            unn sabpr property apply krna.
+
+
+            */
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <p>First para after main heading</p>
+        <div id="second_div">
+            <h2>Child Elements</h2>
+            <p>This is para inside a div</p>
+            <p>This is another para inside the same div</p>
+            <div>
+                <h3>nested Div</h3>
+                <p>a para inside a nested div</p>
+            </div>
+        </div>
+        <h2>Sibling Elements</h2>
+        <p>First Para</p>
+    </div>
+
+    
+</body>
+</html> -->

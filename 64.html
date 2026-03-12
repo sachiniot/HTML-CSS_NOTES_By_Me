@@ -1,0 +1,66 @@
+<!--Continue 63.html-->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a{
+            font-size:40px;
+        }
+        #b{
+            font-size:1em;
+            /* Now the child class will be 1X size of the
+            parent class*/
+        }
+
+
+        #c{
+            font-size:60px;
+        }
+        #d{
+            font-size:0.5em
+            /*Now the size of child class is 50% of the
+            parent class
+            you can give any percentage ranging from 0-1 and add "em"*/
+            
+
+        }
+
+
+        html{
+            font-size:20px;
+        }
+        #f{
+            font-size: 2rem;
+            width: 10rem;
+            /* now this child tag not depends on the parent class i.e.
+            on the id="e" but it depends on the html tag.*/
+        }
+    </style>
+</head>
+<body>
+    <div id="a">
+        Parent Class
+        <p id="b">Child Class</p>
+    </div>
+
+    <div id="c">
+        Parent Class
+        <p id="d">Child Class</p>
+    </div>
+
+    <div id="e">
+        Parent Class
+        <p id="f">
+            Child Class
+        </p>
+    </div>
+</body>
+</html>

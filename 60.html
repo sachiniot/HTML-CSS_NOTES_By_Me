@@ -1,0 +1,128 @@
+<!--
+CSS Float and Clear Property
+
+
+when you give image in webbrowser then the next folloing
+paragraph tag text not come on right or left side of image instead it comes from 
+next line bcs img tag  isblock level elementso to solve
+this we use float property in css.
+
+
+multiple images can come side by side but test can notcome side by image.
+so we use float property.
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a{
+            float:left;
+            /*Image will come left */
+            /*left/right/none
+            by default value is none.*/
+        }
+
+
+
+        #b{
+            float:right;
+        }
+        #c{
+            float:left;
+        }
+
+
+        #d{
+            float:right;
+        }
+        #e{
+            float:left;
+        }
+        #f{
+            clear:Left;
+            /*This will clear the the image from this paragraph tag which is at
+            right side while the left image will still there(if its height and width suitable)*/
+        }
+
+
+
+        #g{
+            float:right;
+        }
+        #h{
+            float:left;
+        }
+        #i{
+            clear:Right;
+            /*This will clear the image from this paragraph tag which is at
+            right side while the left image will still there(if its height and width suitable)*/
+        }
+
+
+
+
+
+        #j{
+            float:left;
+        }
+        #k{
+            float:right;
+        }
+        #l{
+            clear:both;
+            /* Now both side image will be cleared and text will come below both images */
+        }
+
+
+    </style>
+</head>
+<body>
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" width="150px" alt="">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates quasi recusandae repudiandae accusantium necessitatibus officia dolores illo quos, totam incidunt nisi quibusdam commodi minima repellat delectus, asperiores maiores nulla corporis consequuntur, repellendus tempora architecto voluptatibus quam. Expedita praesentium facere voluptatum earum accusamus ex rem minus, saepe in, nobis quas mollitia, ullam ipsam suscipit. Assumenda sit debitis ipsam laudantium? Molestiae, inventore non nam culpa reiciendis quod! Blanditiis quas saepe quia beatae impedit quisquam modi ullam sunt quae omnis, voluptatem enim ratione nesciunt aliquid necessitatibus nam nemo error reiciendis aut quam? Consequuntur ad libero aliquid modi sequi repellendus esse similique quia quisquam!</p>
+    <h2>You can see that above image andtext are not side by side</h2>
+    <br><br><br><br>
+
+    <br><h2>Now using Float property:</h2>
+
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" width="150px" id="a">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos iure laborum eius corrupti, dolor illum modi perspiciatis tempore adipisci minus libero, mollitia nulla veniam vel. Soluta deserunt ullam, corrupti alias reprehenderit magni, ipsam fuga itaque molestiae rerum inventore hic ex neque veniam totam ad! Illum quos accusamus suscipit similique tempore aut modi beatae? Enim, neque. Vitae alias repellendus esse beatae totam debitis asperiores neque hic voluptatem eveniet distinctio, enim incidunt illum provident voluptatum quibusdam. Ut rem quo, nisi unde eos repellendus aut quaerat, neque ea laudantium praesentium. Ratione ipsum explicabo dolor adipisci quia rem earum praesentium eum? Facilis, dignissimos blanditiis.</p>
+
+
+
+    <br><br><br>
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="b" width="150px">
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="c" width="150px"alt="">
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus numquam modi excepturi quisquam blanditiis doloribus adipisci ratione dignissimos aliquid optio tenetur debitis laudantium eum perspiciatis, architecto facere! Molestiae blanditiis vitae maxime possimus consequatur eos eveniet asperiores recusandae aspernatur, totam eius atque excepturi dolorum. Voluptatibus est soluta quia consequatur nemo iusto vero impedit deserunt, possimus, fugiat commodi ratione minus perspiciatis ipsa assumenda exercitationem voluptas aperiam quis repudiandae, itaque sapiente cumque similique laboriosam dolor? Optio, accusamus eum doloribus voluptate est culpa quo et possimus id fugit, magni assumenda provident accusantium illo fuga pariatur maiores beatae maxime atque ea autem minus doloremque excepturi!</p>
+    
+    <br><br><br><br>
+
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="d" width="150px" height="400px">
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="e" width="150px"alt="">
+    <p id="f">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus numquam modi excepturi quisquam blanditiis doloribus adipisci ratione dignissimos aliquid optio tenetur debitis laudantium eum perspiciatis, architecto facere! Molestiae blanditiis vitae maxime possimus consequatur eos eveniet asperiores recusandae aspernatur, totam eius atque excepturi dolorum. Voluptatibus est soluta quia consequatur nemo iusto vero impedit deserunt, possimus, fugiat commodi ratione minus perspiciatis ipsa assumenda exercitationem voluptas aperiam quis repudiandae, itaque sapiente cumque similique laboriosam dolor? Optio, accusamus eum doloribus voluptate est culpa quo et possimus id fugit, magni assumenda provident accusantium illo fuga pariatur maiores beatae maxime atque ea autem minus doloremque excepturi!</p>
+
+
+    <br><br><br><br><br><br><br>
+
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="g" width="150px" >
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="h" width="150px" height="400px" alt="">
+    <p id="i">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus numquam modi excepturi quisquam blanditiis doloribus adipisci ratione dignissimos aliquid optio tenetur debitis laudantium eum perspiciatis, architecto facere! Molestiae blanditiis vitae maxime possimus consequatur eos eveniet asperiores recusandae aspernatur, totam eius atque excepturi dolorum. Voluptatibus est soluta quia consequatur nemo iusto vero impedit deserunt, possimus, fugiat commodi ratione minus perspiciatis ipsa assumenda exercitationem voluptas aperiam quis repudiandae, itaque sapiente cumque similique laboriosam dolor? Optio, accusamus eum doloribus voluptate est culpa quo et possimus id fugit, magni assumenda provident accusantium illo fuga pariatur maiores beatae maxime atque ea autem minus doloremque excepturi!</p>
+
+
+    <br><br><br><br><br><br><br>
+
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="j" width="150px" >
+    <img src="IMAGE FOLDER/WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg" id="k" width="150px" alt="">
+    <p id="l">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus numquam modi excepturi quisquam blanditiis doloribus adipisci ratione dignissimos aliquid optio tenetur debitis laudantium eum perspiciatis, architecto facere! Molestiae blanditiis vitae maxime possimus consequatur eos eveniet asperiores recusandae aspernatur, totam eius atque excepturi dolorum. Voluptatibus est soluta quia consequatur nemo iusto vero impedit deserunt, possimus, fugiat commodi ratione minus perspiciatis ipsa assumenda exercitationem voluptas aperiam quis repudiandae, itaque sapiente cumque similique laboriosam dolor? Optio, accusamus eum doloribus voluptate est culpa quo et possimus id fugit, magni assumenda provident accusantium illo fuga pariatur maiores beatae maxime atque ea autem minus doloremque excepturi!</p>
+
+    
+</body>
+</html>

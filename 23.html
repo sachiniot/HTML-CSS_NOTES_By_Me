@@ -1,0 +1,197 @@
+<!-- HTML INPUT ATTRIBUTES-->
+<html>
+    <head>
+        <title>HTML INPUT ATTRIBUTES</title>
+    </head>
+    <body>
+            <!-- we use for in label tag and id in input tag and both attributes should recieve same values-->
+             1. "for" and "id" atrributes: <br>
+             <label for="fname">Name</label>
+             <input type="text" id="fname">
+            <!--in this way whenever we click on label NAME a written bar appears in box.--> <hr>
+
+
+            2. "name" attribute: <br>
+            <!-- Used in backend ,whenever we save our form then data goes to save in database but with what name? it saved with the name which we give in "name " attribute of input tag.Always use this attribute at the last of the input tag.-->
+
+             <label for="fname"> First Name</label><input type="text" name="fname">
+             <hr>
+
+            3."value" attribute: <br>
+            if you want that in input text box already some value to be written and when user come there 
+            <br> and if he want he can add or if he want he can remove that value. <br>            <label for="">Name</label>
+            <input type="text" id="" name="fname" value="saxena"><hr>
+            
+            
+
+            4."readonly" attribute: <br>
+            you can not remove what i gave in "value" attibute nor can you add something more by using this attribute. this attribute
+            <br> does not have any value. <br>
+            Even if i remove "value" attribute then still i couln't write any thing inside the box
+            <label for="">Name</label>
+            <input type="text" id="" value="Saxena" readonly> <br>
+            <label for="">Roll no.</label>
+            <input type="text" readonly><hr>
+
+
+            5. "readonly disabled" Value: <br>
+            you can not use the label field if i use this Value in input tag. <br>
+            <label for="">Name</label>
+            <input type="text" readonly disabled><hr>
+
+
+            6. "placeholder" Value: <br>
+            It leaves a watermark on the input text box. <br>
+            <label for="">Name</label>
+            <input type="text" placeholder="Enter Your's father name"><br>
+            <pre>    replace the Saxena written in below box and you can see i placeholder can even apply in this way.</pre><br>
+            <label for="">Class</label>
+            <input type="text" value="XII" placeholder="Enter your class"><hr>
+
+
+            7. "required" Value: <br>
+            This is very important value.whenever you create a form and apply a submit buton you need to submit some necessary details .if you
+            <br> want that user must to enter some crucials label details witout which he could not submit the form ,then apply this value to the label's input where you
+            <br> want that this field is crucial to fill and without it user can not submit the form.  <br>example
+            <br>
+            <form >
+                <fieldset>
+                    <label for="">Name</label>
+                    <input type="text" placeholder="Enter Name" required> <mark>You can not leave this box empty</mark> <br>
+                    <label for="">Class</label>
+                    <input type="text" required> <mark>you can not leave this box empty</mark> <br>
+                    <label for="">roll no.</label>
+                    <input type="text" > <mark>You can leave this box empty and can submit the form without filling it</mark>
+                    <br><input type="submit"><hr>
+                </fieldset>
+            </form>
+
+
+
+            8. "autofocus" Value: <br>
+            in the above form when ever you first come to this webpage you need to click on the boxes to activate them 
+            <br> but if you want that some boxes have automatically typing bar appears when we first come to our webpage  then use this. <br>
+
+            <label for="">Name</label>
+            <input type="text"><br>
+            <label for="">Class</label>
+            <input type="text" autofocus> <mark>in this label bar comes auto when you refresh or enter this webpage  </mark><br>
+            <label for="">Roll no.</label>
+            <input type="text"><hr>
+
+
+
+            9. "checked" Value: <br>
+            when you open some forms then there is option to select gender male or femal using 
+            <br> radio value, if you want that when you come to form webpage one option auto select there and you come and <br> then 
+            select another then you use this . <br>
+            <label for="">gender</label>
+            <input type="radio" name="gender" checked>
+            <label for="">Male</label>
+            <input type="radio" name="gender">
+            <label for="">Femele</label>
+            <hr>
+
+            10. "size" Value: <br>
+            This value used to change the size of the text box of input tag. <br>
+            <label for="">Name</label>
+            <input type="text" size="10"><br>
+            <label for="">Class</label>
+            <input type="text" size="60"> 
+            <mark>Both have different size</mark><hr>
+
+
+            11. "maxlength" Value: <br>
+            user have set limit to enter set length charcters in text box.
+              <br><label for="">Name</label>      
+              <input type="text" value="can Maximum five char" maxlength="5">
+              <hr>
+
+            
+            12. "min" value: <br>
+            in this if you apply it in date value,then you can select date below min value. <br>
+            <label for="">date select</label>
+            <input type="date" min="2026-03-15"> <mark>You can't select bfore march 15,2026</mark>
+            <br>
+            similiar is max in which you can not select date above the given max value. <br>
+            <label for=""> Select date</label>
+            <input type="date" max="2026-03-15"> <hr>
+
+
+
+          13. "multiple" Value: <br>
+          in this we can select multiple options instead of one by holding ctrl button. <br>
+          
+            <label for="">Select strong Point</label>
+            <select name="" id="" multiple>
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">js</option>
+                <option value="">Bootstrap</option>
+            </select> <br><br>
+            in this if we use "size" then we can decide how many options to show in box at one time. <br>
+                        <label for="">Select strong Point</label>
+            <select name="" id="" multiple size="2">
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">js</option>
+                <option value="">Bootstrap</option>
+            </select><br><hr>
+
+            
+
+
+
+
+         14. "selected" Value: <br>
+            <label for="">Select strong Point</label>
+            <select name="" id="" >
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">js</option>
+                <option value="">Bootstrap</option>
+                <option value="" >PHP</option>
+            </select> <br>
+
+            if you want that only php shows at top instead of html then use "selected" Value. <br>
+                        <label for="">Select strong Point</label>
+            <select name="" id=""  >
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">js</option>
+                <option value="">Bootstrap</option>
+                <option value="" selected>PHP</option>
+            </select><hr>
+
+
+        15. "autocomplete" Value: <br>
+         when we submit a form and again come at that webpage then some previous suggestion <br>
+         like name class shown ,if we click then they will be written in taht box. this is default feature of the form <br>
+         in which autocomplete is ON by default howerver we can off it. <br>
+
+                <form autocomplete="off" >
+                <fieldset>
+                    <label for="">Name</label>
+                    <input type="text" placeholder="Enter Name" required> <mark>You can not leave this box empty</mark> <br>
+                    <label for="">Class</label>
+                    <input type="text" required> <mark>you can not leave this box empty</mark> <br>
+                    <label for="">roll no.</label>
+                    <input type="text" > <mark>You can leave this box empty and can submit the form without filling it</mark>
+                    <br><input type="submit"><hr>
+                </fieldset>
+
+
+        
+            16. "novalidate" Value: <br>
+            study novalidate on net. <hr>
+
+
+            17. "action, Method(Get and Post)" Value: <br>
+            we provide url of the file to action value so that when we submit the form all the data goes to that url to file and to database. <br>
+                we will study in later. <br>
+            </form>
+
+        </body>
+            
+        
+</html>

@@ -1,0 +1,213 @@
+<!--CSS Attribute Selectors
+
+
+Different Types of CSS Attribute Selectors – Notes
+
+--------------------------------------------------
+What are Attribute Selectors?
+
+• Attribute selectors select HTML elements
+  based on their attributes or attribute values.
+• Written using square brackets [ ].
+
+Syntax:
+
+element[attribute] {
+    property: value;
+}
+
+--------------------------------------------------
+There are 7 Main Types of Attribute Selectors:
+
+1) [attribute]
+2) [attribute="value"]
+3) [attribute~="value"]
+4) [attribute|="value"]
+5) [attribute^="value"]
+6) [attribute$="value"]
+7) [attribute*="value"]
+
+--------------------------------------------------
+1) [attribute]
+
+• Selects elements that have the attribute,
+  regardless of value.
+
+Example:
+
+input[required] {
+    border: 2px solid red;
+}
+
+Meaning:
+• Selects all inputs that have "required"
+
+--------------------------------------------------
+2) [attribute="value"]
+
+• Selects elements with exact value.
+
+Example:
+
+input[type="text"] {
+    background-color: lightblue;
+}
+
+Meaning:
+• Selects only text inputs
+
+--------------------------------------------------
+3) [attribute~="value"]
+
+• Selects elements where attribute value
+  contains a specific word (space-separated).
+
+Example:
+
+p[class~="important"] {
+    color: red;
+}
+
+HTML:
+
+<p class="important note">Text</p>
+
+--------------------------------------------------
+4) [attribute|="value"]
+
+• Selects elements whose attribute value
+  starts with value followed by hyphen (-)
+  or exactly equal to value.
+
+Commonly used for language codes.
+
+Example:
+
+p[lang|="en"] {
+    color: blue;
+}
+
+Matches:
+lang="en"
+lang="en-US"
+
+--------------------------------------------------
+5) [attribute^="value"]
+
+• Selects elements whose attribute value
+  starts with specified value.
+
+Example:
+
+a[href^="https"] {
+    color: green;
+}
+
+Meaning:
+• Selects links starting with https
+
+--------------------------------------------------
+6) [attribute$="value"]
+
+• Selects elements whose attribute value
+  ends with specified value.
+
+Example:
+
+a[href$=".pdf"] {
+    color: red;
+}
+
+Meaning:
+• Selects links ending with .pdf
+
+--------------------------------------------------
+7) [attribute*="value"]
+
+• Selects elements whose attribute value
+  contains specified value anywhere.
+
+Example:
+
+a[href*="google"] {
+    color: purple;
+}
+
+Meaning:
+• Selects links containing "google"
+
+--------------------------------------------------
+Quick Summary Table
+
+[attribute]        → Has attribute
+[attribute=""]     → Exact match
+[attribute~=""]    → Contains word
+[attribute|=""]    → Starts with value-
+[attribute^=""]    → Starts with
+[attribute$=""]    → Ends with
+[attribute*=""]    → Contains anywhere
+
+--------------------------------------------------
+Important Notes
+
+• Case-sensitive in most cases
+• Very useful for styling forms
+• Used often with input, links, and language attributes
+
+--------------------------------------------------
+Exam One-Line Answer
+
+Attribute selectors select elements
+based on their attributes or attribute values
+using square brackets [ ].
+
+
+
+
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    p[title]{
+      border:2px solid red;
+      /*ase p tag zinme title attribute hoga baha bhaha
+      property applied hogi*/
+    }
+    p[title='example']{
+      background-color: rgb(221, 221, 235);
+      /*only to specific title attribute with its value="example*/
+    }
+    p[title^='example']{
+      font-family: 'Courier New', Courier, monospace;
+      /*ye specific nhi hai ise zaha bhi title atribute me
+      thoda sa bhi example kuch dikha toh un sab pr property applied
+      no matter example ke aage ya piche kya likha hai 
+      agar example bhi likha dikh gaya toh applied
+      */
+
+    }
+    p[title$='example']{
+      box-shadow: 0 0 10px rgba(75, 241, 75, 0.534);
+      /*applied to only that where title ends with 
+      example*/
+    }
+    /*similialry other one also*/
+  </style>
+</head>
+<body>
+  <p title="example" >This is first p</p>
+  <p title="example123" >This is second p</p>
+  <p title="123xample">This is third p</p>
+  <p>This is third p</p>
+  <h1 title="sachin">This is heading</h1>
+
+  
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!--
+HTML Lists – 
+
+What are HTML Lists?
+• HTML lists are used to display related items together
+• Lists help organize content clearly
+• Commonly used for menus, steps, and points
+
+Types of Lists in HTML
+
+1) Ordered List (<ol>)
+2) Unordered List (<ul>)
+3) Description List (<dl>)
+
+
+####  Unordered List (<ul>) in HTML – Detailed Notes........................
+
+What is an Unordered List?
+• An unordered list is used to display a list of related items
+• The order of items does NOT matter
+• Items are displayed with bullet points
+• Commonly used for menus, features, and item lists
+
+
+Tags Used in Unordered List
+
+<ul>  → Defines the unordered list
+<li>  → Defines each list item
+
+Basic Syntax of Unordered List
+
+<ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+</ul>
+
+Note Here <li> means list item.
+
+Example 1: Simple Unordered List
+
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ul>
+
+Output:
+• HTML
+• CSS
+• JavaScript
+
+
+here the unordered list uses the bulletin "disk" and it comes by default.
+
+Bullet Types in Unordered List
+
+Default bullet type:
+• disc (●)
+
+Other bullet types:
+• circle (○)
+• square (■)
+
+###### HTML Ordered List (<ol>) – Complete Notes with Examples.....................
+
+What is an Ordered List?
+• An ordered list is used to display items in a specific order
+• Items are automatically numbered (By Default)
+• Order of items is important
+• Commonly used for steps, procedures, rankings, instructions
+
+Tags Used:
+<ol> → Defines the ordered list
+<li> → Defines each list item
+
+Basic Syntax:
+<ol>
+    <li>Item 1</li>
+    <li>Item 2</li>
+</ol>
+
+Example 1: Simple Ordered List
+
+<ol>
+    <li>Wake up</li>
+    <li>Study</li>
+    <li>Sleep</li>
+</ol>
+
+Output:
+1. Wake up
+2. Study
+3. Sleep
+
+Numbering Types in Ordered List (type attribute)
+
+type="1" → Numbers (default)
+type="A" → Uppercase letters
+type="a" → Lowercase letters
+type="I" → Uppercase Roman numbers
+type="i" → Lowercase Roman numbers
+
+Example 2: Ordered List with Letters
+
+<ol type="A">
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+
+Output:
+A. HTML
+B. CSS
+
+Example 3: Ordered List with Roman Numbers
+
+<ol type="I">
+    <li>Introduction</li>
+    <li>Body</li>
+    <li>Conclusion</li>
+</ol>
+
+Output:
+I. Introduction
+II. Body
+III. Conclusion
+
+Start Attribute in Ordered List
+
+What is start attribute?
+• Defines the starting number of the list
+
+Syntax:
+<ol start="number">
+
+Example 4: Ordered List Starting from 3
+
+<ol start="3">
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+
+Output:
+3. HTML
+4. CSS
+
+---<>   Use start="from where you want to start any unorder list type " to start from anywhere this attribute is written after typee attribute.
+
+
+
+
+Difference Between Ordered and Unordered List
+
+Ordered List   → Numbered items
+Unordered List → Bulleted items
+
+
+HTML Description List (<dl>) – Complete Notes with Examples
+
+What is a Description List?
+• A description list is used to display terms and their descriptions
+• It is also called a definition list
+• Commonly used for glossaries, definitions, FAQs, and metadata
+
+Tags Used in Description List
+
+<dl> → Defines the description list
+<dt> → Defines the term (name)
+<dd> → Defines the description of the term
+
+Basic Syntax
+
+<dl>
+    <dt>Term</dt>
+    <dd>Description of the term</dd>
+</dl>
+
+Example 1: Simple Description List
+
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets</dd>
+</dl>
+
+Output:
+HTML
+    HyperText Markup Language
+CSS
+    Cascading Style Sheets
+
+Example 2: Description List with Multiple Descriptions
+
+<dl>
+    <dt>Computer</dt>
+    <dd>An electronic machine</dd>
+    <dd>Used for processing data</dd>
+</dl>
+
+Example 3: Description List for FAQ
+
+<dl>
+    <dt>What is HTML?</dt>
+    <dd>HTML is used to create web pages.</dd>
+
+    <dt>What is CSS?</dt>
+    <dd>CSS is used for styling web pages.</dd>
+</dl>
+
+Nested Description List (Advanced)
+
+Example 4: Nested Description List
+
+<dl>
+    <dt>Frontend</dt>
+    <dd>
+        <dl>
+            <dt>HTML</dt>
+            <dd>Structure of webpage</dd>
+            <dt>CSS</dt>
+            <dd>Design of webpage</dd>
+        </dl>
+    </dd>
+</dl>
+
+When to Use Description List
+
+• When defining terms and meanings
+• For glossary or dictionary-style conte
+
+-->
+<html>
+    <head>
+        <title>
+            Unordered List And Unordered list 
+        </title>
+    </head>
+    <body>
+        <h1>A. Unordered List:</h1> <br>
+        <mark><h2>1.disc unordered list:</h2></mark>  <hr>  
+        <p>
+            <ul>
+                <li>HTML</li>
+                <li> CSS</li>
+                <li>JAVA</li><!-- BY Defualt Disk Bullet will appear-->
+            </ul>
+        </p>
+              <mark><h2>2.circle unordered list:</h2></mark>  <hr>  
+        <p>
+            <ul type="circle">
+                <li>HTML</li>
+                <li> CSS</li>
+                <li>JAVA</li><!-- BY Defualt Disk Bullet will appear-->
+            </ul>
+        </p>
+              <mark><h2>3.Square unordered list:</h2></mark>  <hr>  
+        <p>
+            <ul type="square">
+                <li>HTML</li>
+                <li> CSS</li>
+                <li>JAVA</li><!-- BY Defualt Disk Bullet will appear-->
+            </ul>
+        </p>
+
+        <h1>B. Ordered List:</h1>
+        <p>
+            <h2><mark>1. Default Order list</mark></h2><hr>
+            <ol>
+                <li>Sachin</li>
+                <li>Harsh</li>
+
+            </ol>
+            <h2><mark>2.Uppercase letters</mark></h2><hr>
+            <ol type="A">
+                <li>Sachin</li><li>Harsh</li>
+            </ol>
+            <h2><mark>2.Lower Case</mark></h2><hr>
+            <ol type="a">
+                <li>Sachin</li><li>Harsh</li>
+            </ol>
+            <h2><mark>3. Upper Case Roman</mark></h3><hr>
+            <ol type="I">
+                <li>Sachin</li><li>Harsh</li>
+            </ol>
+            <h2><mark>4. Lower Case Roman</mark></h2><hr>
+            <ol type="i">
+                <li>Sachin</li><li>HArsh</li>
+            </ol>
+
+
+        </p>
+
+
+        <h1>3. Start Attribute:</h1>  <hr>
+        <p>
+            <ol type="1" start="45">
+                <li>Sachin</li><li>Harsh</li><li>Anita</li>
+            </ol>
+
+            <ol type="i" start="17">   <!--    <ol type="i" start="xiiii">    This is Wrong syntax-->
+                <li>Sachin</li><li>Harsh</li><li>Anita</li>
+            </ol>
+
+            <ol type="A" start="23">   <!--    <ol type="i" start="xiiii">    This is Wrong syntax-->
+                <li>Sachin</li><li>Harsh</li><li>Anita</li>
+            </ol>
+        </p>
+
+        <h1>4. Description List:</h1>
+        <dl>
+            <dt>1. HTML-></dt>
+            <dd> Hyper Text mark up Language</dd>
+            <dt>2. CSS:</dt>
+            <dd> cascading Style Sheets</dd>
+        </dl>
+
+    </body>
+</html>

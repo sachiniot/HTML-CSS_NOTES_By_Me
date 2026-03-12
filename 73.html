@@ -1,0 +1,525 @@
+<!--CSS Position Property
+
+
+CSS Position Property – Notes
+
+--------------------------------------------------
+What is Position Property?
+
+• The position property defines how an element
+  is positioned in a webpage.
+• It works with top, bottom, left, and right properties.
+
+Syntax:
+
+position: value;
+
+--------------------------------------------------
+There are 5 Main Position Values:
+
+1) static
+2) relative
+3) absolute
+4) fixed
+5) sticky
+
+--------------------------------------------------
+1) position: static
+
+• Default position of each tag and element.
+• Element follows normal document flow
+• top, bottom, left, right do NOT work
+
+Example:
+
+div {
+    position: static; /* You may or may not write it no matters
+    as element always follows it default property. */
+}
+
+--------------------------------------------------
+2) position: relative
+
+• Element remains in normal flow
+• Can move using top, left, right, bottom
+• Space is still reserved in layout
+
+Example:
+
+div {
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+Explanation:
+• Moves 20px down
+• Moves 30px right
+• Original space remains
+
+--------------------------------------------------
+3) position: absolute
+
+• Removed from normal document flow
+• Positioned relative to nearest positioned ancestor
+• If no positioned ancestor → relative to <body>
+
+Example:
+
+.parent {
+    position: relative;
+}
+
+.child {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+Explanation:
+• Child is positioned inside parent
+• Does not take space in normal layout
+
+--------------------------------------------------
+4) position: fixed
+
+• Removed from normal flow
+• Positioned relative to viewport (screen)
+• Does NOT move when page scrolls
+
+Example:
+
+div {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+}
+
+Explanation:
+• Element stays fixed at bottom-right
+• Even while scrolling
+
+--------------------------------------------------
+5) position: sticky
+
+• Combination of relative and fixed
+• Acts like relative until scroll reaches limit
+• Then becomes fixed
+
+Example:
+
+div {
+    position: sticky;
+    top: 0;
+}
+
+Explanation:
+• Sticks to top when scrolling
+
+--------------------------------------------------
+Difference Between Relative and Absolute
+
+Relative:
+• Stays in normal flow
+• Space reserved
+
+Absolute:
+• Removed from flow
+• No space reserved
+
+--------------------------------------------------
+Difference Between Fixed and Sticky
+
+Fixed:
+• Always fixed to screen
+
+Sticky:
+• Becomes fixed only after scroll position
+
+--------------------------------------------------
+Important Notes
+
+• top, left, right, bottom work only when
+  position is not static.
+• absolute depends on nearest positioned parent.
+• z-index works with positioned elements.
+
+--------------------------------------------------
+Quick Summary
+
+static   → Default
+relative → Moves from original position
+absolute → Positioned inside parent
+fixed    → Fixed to screen
+sticky   → Scroll-based positioning
+
+--------------------------------------------------
+Exam One-Line Answer
+
+The position property controls how elements
+are placed on a webpage using values like
+static, relative, absolute, fixed, and sticky.
+
+
+
+-->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent-box{
+            border:1px dashed black;
+            height:200px;
+            width:200px;
+
+            /*
+            This will make you see the changes
+            in any element on whose position property
+            applied.
+            */
+        }
+        #a{
+            border:2px solid red;
+
+            color:white;
+            background-color: red;
+            position: static;
+            top:100px;
+            left:50px;
+            
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Position Property</h2>
+    <div id="parent-box">
+        <div id="a">
+            static Position
+        </div>
+
+    </div>
+    
+    
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent-box{
+            border:1px dashed black;
+            width:200px;
+            height:200px;
+
+            /*
+            This will make you see the changes
+            in any element on whose position property
+            applied.
+            */
+        }
+        #a{
+            border:2px solid red;
+
+            color:white;
+            background-color: red;
+            position: relative;
+            top:100px;
+            left:50px;
+            /*Can not we do this via 
+            margin property?
+            yes, But that will also affect 
+            the next upcoming element 
+            but position property will make
+            change only in current element
+            while using margin will cause some change in
+            position of next upcoming element
+            also due to change in current element
+            position.
+            */
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Position Property</h2>
+    <div id="parent-box">
+        <div id="a">
+            Relative Position
+        </div>
+
+    </div>
+    
+    
+</body>
+</html> 
+
+
+-->
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            border:1px dashed black;
+
+            width:200px;
+            height:200px;
+            /*
+            This will make you see the changes
+            in any element on whose position property
+            applied.
+            */
+        }
+        #child{
+            border:2px solid red;
+
+            color:white;
+            background-color: red;
+            position:absolute;
+            top:200px;
+            /*Now this will go to top 200px from
+            the starting of border of browser
+            i.e. this will put the element
+            at 200px from top of screen
+            it does not depens on its parent
+              */
+            
+            
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Position Property</h2>
+    <br><br><br>
+    <div id="parent">
+        Parent Class
+        <div id="child">
+            Absolute Position
+        </div>
+
+    </div>
+    
+    
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            border:1px dashed black;
+            position: relative;
+            width:200px;
+            height:200px;
+
+        }
+        #child{
+            border:2px solid red;
+
+            color:white;
+            background-color: red;
+            position:absolute;
+            top:200px;
+            /*
+            Now this will make top 200px with relative to 
+            its parent
+            bcs i gave position relative to its parent so  i can 
+            move the child abolutely w.r.t posiiton 
+
+            */
+
+            
+            
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Position Property</h2>
+    <br><br><br>
+    <div id="parent">
+        Parent Class
+        <div id="child">
+            Absolute Position
+        </div>
+
+    </div>
+    
+    
+</body>
+</html> -->
+
+
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            border:1px dashed black;
+
+            width:200px;
+            height:200px;
+            /*
+            This will make you see the changes
+            in any element on whose position property
+            applied.
+            */
+        }
+        #child{
+            border:2px solid red;
+
+            color:white;
+            background-color: red;
+            position:fixed;
+
+            /*Scroll to see effects*/
+            
+            
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Position Property</h2>
+    <br><br><br>
+    <div id="parent">
+        Parent Class
+        <div id="child">
+            Fixed Position
+        </div>
+
+    </div>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat in cum temporibus alias, reprehenderit sint. Velit voluptate aliquam quaerat omnis, reprehenderit consequuntur autem quasi facilis architecto? Porro corrupti quidem natus officiis similique eos velit, rem assumenda necessitatibus. Recusandae ducimus optio, a excepturi eligendi officia? Blanditiis beatae veniam laboriosam eaque magnam. Qui sit quaerat similique nostrum minus aut adipisci fugiat voluptatem repellat quas corrupti debitis eius quisquam commodi enim voluptas harum et aliquam in, assumenda, perferendis atque? Pariatur minima voluptate nemo porro excepturi qui sed aut totam assumenda delectus fugiat nesciunt, non molestiae modi provident eius! Qui repudiandae, maiores praesentium, officia harum natus placeat asperiores labore quam impedit repellat eligendi dolore veritatis? Molestias explicabo labore, amet itaque quidem aliquid ipsam minus commodi similique accusamus provident possimus velit quasi non voluptatibus sit recusandae repellat molestiae. Eos aliquid officiis harum sint rerum sequi, voluptatem vel corporis quos vitae magnam eligendi possimus asperiores necessitatibus beatae debitis blanditiis inventore, atque delectus cumque error id enim officia? Quibusdam eaque, dignissimos ipsam dolore sit iure alias, repellat eligendi neque quisquam vitae soluta, placeat ab aliquid amet. Dolore ducimus, accusantium ratione architecto ipsa sapiente dolorum reprehenderit facilis tempora temporibus commodi praesentium atque quae assumenda, incidunt quas accusamus. Quam tenetur et maxime libero, distinctio exercitationem doloribus, excepturi est minus nihil perspiciatis nulla tempore neque ipsum explicabo, minima pariatur? Incidunt voluptate iste, est molestias vel quaerat cumque recusandae amet ab blanditiis dolorum repellendus velit nihil, possimus labore nostrum doloribus? Aut facere illo, accusantium omnis ipsa libero blanditiis iure nostrum ducimus architecto quis iusto magnam voluptates. Ea rerum perferendis odit quae debitis consectetur delectus sit placeat cumque hic numquam impedit nesciunt quisquam dolore nulla laborum a labore maxime harum ipsam, recusandae aliquid. Consectetur exercitationem eos deleniti, laboriosam expedita maiores. Obcaecati eos doloribus sint quisquam, quibusdam voluptates, recusandae, laborum similique facere ipsam dicta illo! Totam veniam porro, soluta at maxime reprehenderit ducimus beatae quis officiis. Voluptate ipsam tenetur consequuntur facilis, corrupti itaque magni similique neque. Sapiente quasi aliquam repellendus temporibus odit, officia error ullam esse recusandae voluptas atque perspiciatis ex porro autem quos quod qui ea dignissimos. Esse repellendus dolores iste deleniti ab ipsa incidunt provident dolorum vero sunt? Perferendis reprehenderit officiis suscipit corporis, fugit eveniet at nemo? Veniam sunt, quia perferendis quod tempore quis est facilis assumenda deserunt omnis accusamus et itaque nulla dicta. Atque dolorem quo laborum qui similique nobis necessitatibus blanditiis voluptatum nam suscipit. Magnam, fugit ea odit modi natus dignissimos rerum, nostrum doloremque blanditiis voluptas officia excepturi commodi. Id, adipisci iste. Unde laudantium, aut pariatur in quo cum excepturi corrupti minima, similique doloribus voluptate saepe. At ullam sint minus est voluptatum magnam, illum temporibus sunt aliquam ad quos tenetur labore commodi ut saepe distinctio ducimus enim quibusdam quisquam atque quasi! Quasi id maxime et, exercitationem est eaque porro repellat fugit nemo! Similique culpa, voluptatibus suscipit, ducimus dolor ipsa tempora consectetur ratione amet animi impedit laborum natus nobis quod, architecto sint voluptate. Dolore beatae magni nam sunt perspiciatis et similique dolorem laboriosam sint earum, eum ducimus doloribus architecto consequatur?</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis accusantium saepe est at repudiandae numquam debitis atque inventore necessitatibus iste. Laboriosam incidunt inventore doloribus placeat, quisquam saepe amet voluptas quis hic animi aspernatur est, ad cum at non maxime commodi voluptatum, eius architecto accusamus sed culpa laborum illum blanditiis! Vitae nobis nesciunt obcaecati rerum, voluptatibus, sequi facilis eum ea molestiae consequuntur eaque aspernatur, doloremque recusandae dolores id fuga quaerat sint minus impedit. Corrupti nostrum quod eos voluptatibus consequatur voluptatem, natus veniam magni, consectetur, illum cupiditate rerum ipsam nesciunt dolor repellat? Maxime veniam necessitatibus eaque eum. Eos iste provident eveniet expedita, dolorum mollitia sunt quas repellendus aut commodi nisi et labore, numquam quisquam. Eos, voluptates quibusdam! Sit ipsam voluptas ea eius voluptatum dolores mollitia, ad unde praesentium, iste recusandae eos obcaecati quas eaque labore molestias non, harum iusto eveniet dicta deleniti minima maxime? Quisquam at, quia quo aliquid totam suscipit, saepe magni perspiciatis quas minus tenetur nisi explicabo quidem ipsa iusto ex. Aliquam facilis autem possimus explicabo hic deserunt voluptatibus fugit rem. Amet autem itaque esse doloremque nobis est voluptate impedit magni ipsa quibusdam! Iste, nemo. Est iure quos quisquam, temporibus sapiente vitae iste laborum sequi nesciunt repellat quis asperiores perferendis vel. Asperiores natus ea molestiae illum obcaecati nihil repudiandae veniam quisquam iure non beatae quos incidunt iste nostrum voluptatem perspiciatis ipsa, reiciendis deleniti, facere nesciunt, ratione fugiat itaque quod! Dicta, tempora commodi, dolores ipsa autem minus totam quia at perspiciatis asperiores quidem fuga. Nesciunt praesentium, ad dolores mollitia magnam exercitationem iure quae veniam doloribus voluptatibus? Totam ea odit quidem quam molestias consectetur rerum eius non nihil similique numquam enim corrupti, qui consequuntur recusandae ducimus? Aperiam, nesciunt? Sint suscipit voluptatibus, nulla eligendi praesentium quaerat dolores consectetur, expedita voluptatem molestiae ab accusantium modi, deleniti ipsam quas natus voluptas iure aliquid quibusdam dignissimos error reprehenderit! Culpa optio ullam, pariatur ratione esse architecto laudantium illo cum reiciendis corrupti, voluptatem impedit fugit quisquam nisi, repellat consequatur adipisci voluptate eligendi. Nobis minima, error voluptates quidem est laudantium sit tenetur voluptatibus ut aperiam nesciunt dolore a. Hic voluptatem ea eos officia minima ab neque ullam numquam ipsa. Eum repellat voluptates ipsa tempore et fuga libero? Amet quaerat doloremque ea, et veritatis pariatur voluptates earum aliquam eligendi autem ratione ut dolorem beatae saepe quis explicabo minus eum delectus illum. Porro delectus doloribus dolorum nulla eveniet odio pariatur nihil assumenda? Ratione esse perspiciatis, molestiae atque facere iusto hic officiis voluptas in nulla molestias doloribus ducimus quo cumque libero officia sed magni, placeat eum! Sunt, rerum nesciunt, adipisci natus similique cum corrupti laudantium corporis modi perferendis facere atque est, ut iure! Animi quas ad cumque in et id doloremque consequuntur nulla? Facilis sapiente eos dicta, exercitationem, blanditiis doloribus perferendis et voluptates repudiandae magni placeat amet nemo minus ad minima eius molestias ipsa distinctio similique, voluptate modi nam saepe! Sunt mollitia quasi debitis ex repellat id voluptatem sit voluptas animi iusto laboriosam quod aperiam sed vitae, hic aliquam omnis odio qui assumenda maxime quidem ab? Ullam dignissimos repellat praesentium at? Provident?</p>
+
+    
+    
+</body>
+</html> -->
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            border:1px dashed black;
+
+            width:200px;
+            height:600px;
+            /*
+            This will make you see the changes
+            in any element on whose position property
+            applied.
+            */
+        }
+        #child{
+            border:2px solid red;
+
+            color:white;
+            background-color: red;
+            position:fixed;
+            top:300px;
+            /*Scroll to see effects*/
+            
+            
+        }
+
+        #child2{
+            border:2px solid green;
+            background-color: aqua;
+            color:white;
+            position: sticky;
+            top:20px;
+            
+
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Position Property</h2>
+    <br><br><br>
+    <div id="parent">
+        Parent Class
+        <div id="child">
+            Fixed Position
+        </div>
+        <div id="child2">
+            Sticky Position
+        </div>
+
+    </div>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat in cum temporibus alias, reprehenderit sint. Velit voluptate aliquam quaerat omnis, reprehenderit consequuntur autem quasi facilis architecto? Porro corrupti quidem natus officiis similique eos velit, rem assumenda necessitatibus. Recusandae ducimus optio, a excepturi eligendi officia? Blanditiis beatae veniam laboriosam eaque magnam. Qui sit quaerat similique nostrum minus aut adipisci fugiat voluptatem repellat quas corrupti debitis eius quisquam commodi enim voluptas harum et aliquam in, assumenda, perferendis atque? Pariatur minima voluptate nemo porro excepturi qui sed aut totam assumenda delectus fugiat nesciunt, non molestiae modi provident eius! Qui repudiandae, maiores praesentium, officia harum natus placeat asperiores labore quam impedit repellat eligendi dolore veritatis? Molestias explicabo labore, amet itaque quidem aliquid ipsam minus commodi similique accusamus provident possimus velit quasi non voluptatibus sit recusandae repellat molestiae. Eos aliquid officiis harum sint rerum sequi, voluptatem vel corporis quos vitae magnam eligendi possimus asperiores necessitatibus beatae debitis blanditiis inventore, atque delectus cumque error id enim officia? Quibusdam eaque, dignissimos ipsam dolore sit iure alias, repellat eligendi neque quisquam vitae soluta, placeat ab aliquid amet. Dolore ducimus, accusantium ratione architecto ipsa sapiente dolorum reprehenderit facilis tempora temporibus commodi praesentium atque quae assumenda, incidunt quas accusamus. Quam tenetur et maxime libero, distinctio exercitationem doloribus, excepturi est minus nihil perspiciatis nulla tempore neque ipsum explicabo, minima pariatur? Incidunt voluptate iste, est molestias vel quaerat cumque recusandae amet ab blanditiis dolorum repellendus velit nihil, possimus labore nostrum doloribus? Aut facere illo, accusantium omnis ipsa libero blanditiis iure nostrum ducimus architecto quis iusto magnam voluptates. Ea rerum perferendis odit quae debitis consectetur delectus sit placeat cumque hic numquam impedit nesciunt quisquam dolore nulla laborum a labore maxime harum ipsam, recusandae aliquid. Consectetur exercitationem eos deleniti, laboriosam expedita maiores. Obcaecati eos doloribus sint quisquam, quibusdam voluptates, recusandae, laborum similique facere ipsam dicta illo! Totam veniam porro, soluta at maxime reprehenderit ducimus beatae quis officiis. Voluptate ipsam tenetur consequuntur facilis, corrupti itaque magni similique neque. Sapiente quasi aliquam repellendus temporibus odit, officia error ullam esse recusandae voluptas atque perspiciatis ex porro autem quos quod qui ea dignissimos. Esse repellendus dolores iste deleniti ab ipsa incidunt provident dolorum vero sunt? Perferendis reprehenderit officiis suscipit corporis, fugit eveniet at nemo? Veniam sunt, quia perferendis quod tempore quis est facilis assumenda deserunt omnis accusamus et itaque nulla dicta. Atque dolorem quo laborum qui similique nobis necessitatibus blanditiis voluptatum nam suscipit. Magnam, fugit ea odit modi natus dignissimos rerum, nostrum doloremque blanditiis voluptas officia excepturi commodi. Id, adipisci iste. Unde laudantium, aut pariatur in quo cum excepturi corrupti minima, similique doloribus voluptate saepe. At ullam sint minus est voluptatum magnam, illum temporibus sunt aliquam ad quos tenetur labore commodi ut saepe distinctio ducimus enim quibusdam quisquam atque quasi! Quasi id maxime et, exercitationem est eaque porro repellat fugit nemo! Similique culpa, voluptatibus suscipit, ducimus dolor ipsa tempora consectetur ratione amet animi impedit laborum natus nobis quod, architecto sint voluptate. Dolore beatae magni nam sunt perspiciatis et similique dolorem laboriosam sint earum, eum ducimus doloribus architecto consequatur?</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis accusantium saepe est at repudiandae numquam debitis atque inventore necessitatibus iste. Laboriosam incidunt inventore doloribus placeat, quisquam saepe amet voluptas quis hic animi aspernatur est, ad cum at non maxime commodi voluptatum, eius architecto accusamus sed culpa laborum illum blanditiis! Vitae nobis nesciunt obcaecati rerum, voluptatibus, sequi facilis eum ea molestiae consequuntur eaque aspernatur, doloremque recusandae dolores id fuga quaerat sint minus impedit. Corrupti nostrum quod eos voluptatibus consequatur voluptatem, natus veniam magni, consectetur, illum cupiditate rerum ipsam nesciunt dolor repellat? Maxime veniam necessitatibus eaque eum. Eos iste provident eveniet expedita, dolorum mollitia sunt quas repellendus aut commodi nisi et labore, numquam quisquam. Eos, voluptates quibusdam! Sit ipsam voluptas ea eius voluptatum dolores mollitia, ad unde praesentium, iste recusandae eos obcaecati quas eaque labore molestias non, harum iusto eveniet dicta deleniti minima maxime? Quisquam at, quia quo aliquid totam suscipit, saepe magni perspiciatis quas minus tenetur nisi explicabo quidem ipsa iusto ex. Aliquam facilis autem possimus explicabo hic deserunt voluptatibus fugit rem. Amet autem itaque esse doloremque nobis est voluptate impedit magni ipsa quibusdam! Iste, nemo. Est iure quos quisquam, temporibus sapiente vitae iste laborum sequi nesciunt repellat quis asperiores perferendis vel. Asperiores natus ea molestiae illum obcaecati nihil repudiandae veniam quisquam iure non beatae quos incidunt iste nostrum voluptatem perspiciatis ipsa, reiciendis deleniti, facere nesciunt, ratione fugiat itaque quod! Dicta, tempora commodi, dolores ipsa autem minus totam quia at perspiciatis asperiores quidem fuga. Nesciunt praesentium, ad dolores mollitia magnam exercitationem iure quae veniam doloribus voluptatibus? Totam ea odit quidem quam molestias consectetur rerum eius non nihil similique numquam enim corrupti, qui consequuntur recusandae ducimus? Aperiam, nesciunt? Sint suscipit voluptatibus, nulla eligendi praesentium quaerat dolores consectetur, expedita voluptatem molestiae ab accusantium modi, deleniti ipsam quas natus voluptas iure aliquid quibusdam dignissimos error reprehenderit! Culpa optio ullam, pariatur ratione esse architecto laudantium illo cum reiciendis corrupti, voluptatem impedit fugit quisquam nisi, repellat consequatur adipisci voluptate eligendi. Nobis minima, error voluptates quidem est laudantium sit tenetur voluptatibus ut aperiam nesciunt dolore a. Hic voluptatem ea eos officia minima ab neque ullam numquam ipsa. Eum repellat voluptates ipsa tempore et fuga libero? Amet quaerat doloremque ea, et veritatis pariatur voluptates earum aliquam eligendi autem ratione ut dolorem beatae saepe quis explicabo minus eum delectus illum. Porro delectus doloribus dolorum nulla eveniet odio pariatur nihil assumenda? Ratione esse perspiciatis, molestiae atque facere iusto hic officiis voluptas in nulla molestias doloribus ducimus quo cumque libero officia sed magni, placeat eum! Sunt, rerum nesciunt, adipisci natus similique cum corrupti laudantium corporis modi perferendis facere atque est, ut iure! Animi quas ad cumque in et id doloremque consequuntur nulla? Facilis sapiente eos dicta, exercitationem, blanditiis doloribus perferendis et voluptates repudiandae magni placeat amet nemo minus ad minima eius molestias ipsa distinctio similique, voluptate modi nam saepe! Sunt mollitia quasi debitis ex repellat id voluptatem sit voluptas animi iusto laboriosam quod aperiam sed vitae, hic aliquam omnis odio qui assumenda maxime quidem ab? Ullam dignissimos repellat praesentium at? Provident?</p>
+
+    
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

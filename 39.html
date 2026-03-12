@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #border1{
+            border-style:solid; /* will make a box outside the whole area
+                                  other values are dashed,dotted,etc.*/
+            border-width: 5px;
+            border-color: brown;
+
+        }
+        #border2{
+            border: 10px dotted blue; /* instead of writing border properties in different 
+            ways we can write all the three properties (width,style likesolid/dashed/dotted and color of border in one property "border")
+            */
+        }
+        #border3{
+            border-left:5px dashed red;   /* if you want border only from left
+            similiarly, border-right/top/bottom etc also available.*/
+
+        }
+        #border4{
+            border-bottom-style:solid;
+            border-bottom-width:3px;
+            border-left-color:red;
+        }
+        #border5{
+            border-style: solid dashed double;/* top is solid left/right is dashed and bottom is doubl*/
+        }
+        #border6{
+            border-style:solid dashed double dotted; /* top-right-bottom-left ie in clockwise*/
+            /* when we write only 3 porperty then : top,left and right both, bottom
+              while when we write four property then: clockwise with top first*/
+            /* it is just short hand you can do it for each side seperately*/
+            border-color: red blue;  /*This also means the same i.e when we use only two values then first one is for top and botttom while second one is for 
+                                          left and right*/
+            /* similiarly if i write 
+                     border-color:red blue green;
+                     then top bordr colour red,left and right border will be blue while bottom will be green*/
+
+             /* if i add 4 values then it will be same clockwise with first refers to top */
+            
+             
+             border-radius: 15px;  /* This will make border corner round somewhat*/
+        }
+
+    </style>
+</head>
+<body>
+    <h2 id="border3">CSS</h2>
+    <pre><p id="border1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Iusto accusamus fugiat deserunt praesentium quidem omnis
+          error hic, non ab! Assumenda reprehenderit blanditiis n
+          isi, officiis deserunt molestias cumque molestiae fugia
+          t officia, aliquam qui, nam debitis nostrum quidem temp
+          oribus a quas! Sunt ipsum deserunt nostrum tempore, ei
+          us quasi aliquam sequi omnis similique.
+    </pre></p>
+    <h2>HTML</h2>
+    <pre><p id="border2">
+        Lorem ipsum dolor sit amet consectetur,
+         adipisicing elit. Dolore, sint dicta fugit
+         , repellat unde labore tempora debitis quae
+          odit consectetur laudantium ipsum. Dicta 
+          molestias molestiae odio magnam debitis num
+          quam provident ab reiciendis, voluptas minim
+          a? Ratione, facilis. Dolores cupiditate aut m
+          agnam.
+    </p></pre>
+
+    <h2>JSS</h2>
+    <pre>
+        <p id="border4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+             Dignissimos harum odio quis ducimus recusandae incidunt 
+             nemo quam rerum at ad.
+        </p>
+    </pre>
+        <h2>JS</h2>
+    <pre>
+        <p id="border5">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+             Dignissimos harum odio quis ducimus recusandae incidunt 
+             nemo quam rerum at ad.
+        </p>
+    </pre>
+
+
+            <h2>JSSS</h2>
+    <pre>
+        <p id="border6">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+             Dignissimos harum odio quis ducimus recusandae incidunt 
+             nemo quam rerum at ad.
+        </p>
+    </pre>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!--
+# TO create table in the html:
+a table has rows,columns and cells and border.
+to insert TABLE use:
+<table> tag
+
+
+Name	age	 City
+Sachin	20	 Bareilly
+Harsh	18	 Mathura
+
+
+
+In html we can insert only one row at a time by using the:
+<tr> tag:whenever we require to add the new row we will use the<tr> tag each time.
+IN a row we have cells with name like :name,age,city.
+we add a cell in a row by using:
+<td> tag:<td> tag is used inside the <tr> tag and we write the name of the cell inside the <td> tag.
+
+eg:
+
+
+
+<html><head><title>Adding the Table</title></head>
+      <body>
+        <table>
+            <tr>
+                <td>Name</td> <td>age</td> <td>City</td>
+            </tr>
+            <tr>
+                <td>Sachin</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <td>Harsh</td> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+
+
+To add the border we use the:
+border Attribute inside the <table> tag:
+    whose value is 1 like;
+
++--------+-----+-----------+
+| Name   | Age | City      |
++--------+-----+-----------+
+| Sachin| 20  | Bareilly  |
+| Harsh | 18  | Mathura   |
++--------+-----+-----------+
+
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">
+            <tr>
+                <td>Name</td> <td>age</td> <td>City</td>
+            </tr>
+            <tr>
+                <td>Sachin</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <td>Harsh</td> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+In first Row name,age,city should be bold in colur bcs they they are cells of main row to do this not use bold tag use:
+<th> instead of <td> in first main row elsewhere use <td>
+    like:
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">    
+            <tr>
+                <th>Name</th> <th>age</th> <th>City</th>
+            </tr>
+            <tr>
+                <td>Sachin</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <td>Harsh</td> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+To tell that about what is this table like student record or else we use:
+<caption> tag before first row.
+
+
+    <html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">    
+            <caption>Student Record</caption>
+            <tr>
+                <th>Name</th> <th>age</th> <th>City</th>
+            </tr>
+            <tr>
+                <td>Sachin</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <td>Harsh</td> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+
+
+Similiarly ,we can also made our first column main column instead of first row using same <th> tag.
+
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">    
+            <caption>Student Record</caption>
+            <tr>
+                <th>Name</th> <td>age</td> <td>City</td>
+            </tr>
+            <tr>
+                <th>Sachin</th> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <th>Harsh</th> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+Main point is taht whichever cell we want to highlight we can do it by using the <th> tag for it and rest else cells will be in <td> tag.
+    
+-->
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">    <!-- border attribute comes in red colour bcs in current version of html->5 border is not present it was in previous version so red in colour-->
+            <caption>Student Record</caption>
+            <tr>
+                <th>Name</th> <td>age</td> <td>City</td>
+            </tr>
+            <tr>
+                <th>Sachin</th> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <th>Harsh</th> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>

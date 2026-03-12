@@ -1,0 +1,177 @@
+<!--
+
+CSS Text | text-decoration, text-transform:
+
+1.
+What is text-decoration-line?
+• text-decoration-line is a CSS property
+• It specifies what kind of decoration line is added to text
+• It is mainly used to underline, overline, or strike text
+
+
+Possible Values of text-decoration-line
+
+none
+• Removes any text decoration
+
+underline
+• Draws a line below the text
+
+overline
+• Draws a line above the text
+
+line-through
+• Draws a line through the text (strike)
+
+underline overline
+• Multiple lines can be applied together
+
+2.
+What is text-transform?
+• text-transform is a CSS property
+• It controls the capitalization of text
+• Changes how text appears without changing original content
+
+Values of text-transform
+
+none
+• Displays text as it is (default)
+
+uppercase
+• Converts all letters to CAPITAL letters
+
+lowercase
+• Converts all letters to small letters
+
+capitalize
+• Converts first letter of each word to uppercase
+given: if all letters are in lowercase or first letter of each word is lowercase 
+then only it will work if all letter in capital then not work
+
+
+2.
+text-indent=will give some indent or space to the starting line not of the all lines
+
+
+3.
+letter-spacing= will provides some gap between each letters of words.
+word-spacing=gap between two words.
+line-height=gap between two lines.
+
+4.
+white-space:pre= this acts like pre tag it provides space where we provide space in code 
+no need to use br and pre tag.
+
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a {
+            text-decoration-line: underline;
+            text-decoration-color: mediumvioletred;
+
+
+        }
+
+        #b {
+            text-decoration-line: overline;
+            text-decoration-style: dotted;
+            text-decoration-thickness: 10px;
+        }
+
+        #c {
+
+            text-decoration: line-through rgb(236, 24, 77) dashed 5px;
+            /*You can give 4 values in one property also*/
+        }
+
+        #d {
+            /* text-decoration:red; This is wrong as you not define to whom color red */
+
+        }
+
+        #f {
+            text-decoration-line: none;
+            /*will remove underkine from anchor tag*/
+        }
+        #g{
+            text-transform: uppercase;
+        }
+        #h{
+            text-transform: lowercase;
+        }
+        #i{
+            text-transform: capitalize;
+        }
+        #j{
+            width: 400px;
+            height: 200px;
+            background-color: aqua;
+            color: black;
+            box-sizing: border-box;
+            overflow: scroll;
+            text-indent: 50px;/* now indent to first line not all line*/
+            letter-spacing: 10px; /*gap between letters*/
+            word-spacing: 5px;/*gap between words*/
+            line-height: 30px;/*gap between lines*/
+
+        }
+        #l{
+            width: 400px;
+            height: 200px;
+            background-color: aqua;
+            color: black;
+            box-sizing: border-box;
+            overflow: scroll;
+            line-height: 2px;/*lines will overlap*/
+
+        }
+        #n{
+            white-space: pre;    /* acts like pre tag.*/
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="a">HTML</h1> <br><br>
+    <h1 id="b">HTML</h1>
+    <h1 id="c">HTML</h1>
+    <h1 id="d">HTML</h1>
+    <h1 id="e"> <a href="first.html"> First page</a></h1>
+    <h1 id="f"> <a href="first.html"> First page</a></h1>
+    <h1 id="g">HTML</h1>
+    <h1 id="h">HTML</h1>
+    <h1 id="i">html css js </h1>
+    <h1>HTML</h1>
+    <p id="j">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis perferendis deleniti dolore officia iusto vel veritatis consectetur veniam sed sequi fuga eum minus, ducimus, nobis praesentium quisquam dolorum expedita asperiores!</p>
+    <h1 id="k">HTML</h1>
+    <p id="l">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit aut eaque explicabo obcaecati, delectus enim aliquam dolorum, excepturi provident nostrum, pariatur velit facere placeat laboriosam nobis illo quos molestiae a quae reiciendis. Nam possimus quas excepturi omnis doloribus praesentium, atque commodi consequuntur maiores voluptas cum distinctio quisquam repudiandae ipsum quasi minima eius, molestiae officia. Dolorum laborum id illo laudantium ut rerum, alias deleniti harum facere ducimus quos asperiores assumenda. Magni nihil earum, laborum amet est repellat voluptatem labore. Natus perferendis rerum porro. Quisquam aut est, maiores debitis, fugiat autem accusamus deleniti unde similique quis dolor delectus cum aliquid tempore nam!</p>
+    <h1>HTML</h1>
+    <p id="m">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias quo, amet repudiandae asperiores pariatur, placeat fuga est, quos praesentium doloremque officia odio? Dolores, voluptatum explicabo, pariatur obcaecati molestias cupiditate quos mollitia, exercitationem odit ea laborum. Necessitatibus nesciunt magni unde laboriosam repudiandae. Labore illo, inventore minus similique magnam molestias. Minus voluptates repellat libero! Ullam aut optio et illo recusandae nihil cum, incidunt harum adipisci ad quam ratione tenetur itaque vero obcaecati, delectus natus ab autem consequatur officia quibusdam repudiandae? Voluptate, iusto facere? Voluptatum iure autem quam nemo similique, debitis, at culpa esse distinctio molestias adipisci amet, labore exercitationem reprehenderit commodi quasi!</p>
+    <h1>HTML</h1>
+    <p id="n">Lorem ipsum dolor,
+         sit amet          consectetur adipisicing elit.
+               Ea asperiores
+               
+               amet commodi       veritatis officiis consectetur delectus
+                velit aut. Iste, nihil. Dolorum rem assumenda iusto similiqu
+                e aperiam. Consectetur explicabo, quo quam tempore cupidi
+                tate exercitationem accusantium illum        odit dolorem f
+                ugit reiciendis perferendis     voluptatem officia eum, fug
+                iat sapie          nte labore. Fuga, ipsam dicta. Quis?</p>
+
+
+</body>
+
+</html>

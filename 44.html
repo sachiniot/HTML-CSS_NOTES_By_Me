@@ -1,0 +1,95 @@
+<!--            Min-Width & Max-Width Property
+
+1.
+max-width:
+We previously see the use of 5 and px in width property.But we cannot use % as all screen info are in px not in %.So how will be 
+do this withour %:
+  increase the size of element when enlarging the screen and decreasing the size of the element when decreasing the size of screen instead of getting slider.
+
+max-width will not show slider instead it adjust the text automatically with the size of the screen.
+max-width:900px; ka matlab zayada se zayada element ki width 900px hogi kam kitni bhi ho sakti hai
+to full screen pr element ki full width 900px hogi fir zaise hi screen ki width choti krenge element apne width bhi km karega kyoki max width bo sirf 
+900 px le sakta hai aur koi horizontal slider bhi nhi ayega.
+
+
+2. 
+min-width:
+min-widt:900px; iska matlab hai minimum 900 px width ho sakti hai aur zayada se zayada kitni bhi 
+so when in full screen element width will be 900px but when we will small the horizontal width of tab/screen
+then element will not get shorter or adjust itself as per screen instead there will be a horizontal slider.
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min-Width & Max-Width Property</title>
+    <style>
+        #a{
+            border: 5px solid red;
+            max-width: 900px;
+
+        }
+        #b{
+            border: 10px dashed green;
+            min-width:900px;
+
+        }
+        #c{
+            border:solid;
+            max-width: 900;
+            min-width:800px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>MAX-WIDTH</h1>
+    <p id="a">
+        Decreas the size of the screen tab to see the effect.
+
+
+
+
+        Lorem ipsum dolor sit amet.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui optio, facilis ipsam ipsa veritatis impedit laudantium dicta placeat. Quam nam voluptas ipsam fugit nesciunt minima, necessitatibus quibusdam. Perferendis maxime repudiandae, cupiditate aliquam distinctio quo ducimus repellat ea inventore necessitatibus culpa autem commodi? Commodi quod, nesciunt itaque esse dignissimos reiciendis dicta fugiat rem quis libero ipsa rerum ex earum repellendus laboriosam provident obcaecati quasi in consequuntur reprehenderit, assumenda iusto minima! Dolorum distinctio explicabo quas voluptates vero aliquid earum natus perferendis numquam nobis ad quae dolore magni eligendi consequatur vitae, non placeat quia. Molestiae soluta sapiente consequatur explicabo et modi. Ut, quis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, assumenda.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, facere?
+
+    </p>
+    <br><br>
+        <h1>MIN-WIDTH</h1>
+    <p id="b">
+        Decreas the size of the screen tab to see the effect.
+
+
+
+
+        Lorem ipsum dolor sit amet.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui optio, facilis ipsam ipsa veritatis impedit laudantium dicta placeat. Quam nam voluptas ipsam fugit nesciunt minima, necessitatibus quibusdam. Perferendis maxime repudiandae, cupiditate aliquam distinctio quo ducimus repellat ea inventore necessitatibus culpa autem commodi? Commodi quod, nesciunt itaque esse dignissimos reiciendis dicta fugiat rem quis libero ipsa rerum ex earum repellendus laboriosam provident obcaecati quasi in consequuntur reprehenderit, assumenda iusto minima! Dolorum distinctio explicabo quas voluptates vero aliquid earum natus perferendis numquam nobis ad quae dolore magni eligendi consequatur vitae, non placeat quia. Molestiae soluta sapiente consequatur explicabo et modi. Ut, quis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, assumenda.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, facere?
+
+    </p>
+
+        <br><br>
+        <h1>USE OF BOTH</h1>
+    <p id="c">
+        Decreas the size of the screen tab to see the effect.
+
+
+
+
+        Lorem ipsum dolor sit amet.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui optio, facilis ipsam ipsa veritatis impedit laudantium dicta placeat. Quam nam voluptas ipsam fugit nesciunt minima, necessitatibus quibusdam. Perferendis maxime repudiandae, cupiditate aliquam distinctio quo ducimus repellat ea inventore necessitatibus culpa autem commodi? Commodi quod, nesciunt itaque esse dignissimos reiciendis dicta fugiat rem quis libero ipsa rerum ex earum repellendus laboriosam provident obcaecati quasi in consequuntur reprehenderit, assumenda iusto minima! Dolorum distinctio explicabo quas voluptates vero aliquid earum natus perferendis numquam nobis ad quae dolore magni eligendi consequatur vitae, non placeat quia. Molestiae soluta sapiente consequatur explicabo et modi. Ut, quis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, assumenda.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, facere?
+
+    </p>
+</body>
+</html>

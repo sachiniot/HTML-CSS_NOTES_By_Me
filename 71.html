@@ -1,0 +1,719 @@
+<!--Table Design in CSS
+
+
+
+
+-->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border:1px solid rgb(228, 43, 114);
+            /*Wil give border to: table,th,td*/
+        }
+
+
+        table{
+/*             border-spacing: 10px;
+            Will give space between cells border */
+            border-spacing:10px 20px;
+            /*will give 10 px border gap between cells of column
+            while row wise cells gap will be 20px;*/
+        }
+
+
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td>Ali</td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border:1px solid rgb(228, 43, 114);
+            /*Wil give border to: table,th,td*/
+        }
+
+
+        table{
+            border-collapse: collapse;
+            /*THis will make table look not messy due to
+            many borders
+            Border-spacing property will not work if this property applied
+            */
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td>Ali</td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border:1px solid red;
+        }
+        td{
+            empty-cells: hide;
+            /*This will hide empty cell from the td
+            if you want to even hide from table then use: 
+               table,th{
+               empty-cell: hide;
+        }
+               */
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td></td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border:1px solid red;
+            height:50px;
+
+            /*will provide height to cells. */
+            text-align:center;
+            /*aligns texts inside the cell at center 
+            Text-Align horizontal align krta hai
+            bahi pr Vertical-Align vertical position ko align
+            krta hai.
+
+            */
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td>Ali</td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html> -->
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border:1px solid red;
+            height:50px;
+
+            /*will provide height to cells. */
+            vertical-align:bottom;
+            /*aligns texts inside the cell at center 
+            Text-Align horizontal align krta hai
+            bahi pr Vertical-Align vertical position ko align
+            krta hai.
+            
+            */
+
+            /*
+            Text-align can be left/right/center
+            while
+            Vertical-align can be top/bottom/center
+            */
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td>Ali</td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html>
+
+ -->
+
+
+
+<!-- 
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border:1px solid red;
+            caption-side: bottom;
+            /* 
+            caption is the title of the table which tells
+            about the table
+            it can be putten down or top*/
+        }
+
+
+
+
+
+        
+
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td>Ali</td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html>
+ -->
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border:1px solid red;
+            width:500px;
+            table-layout: fixed;
+            /*
+            by default table-layout auto hota hai 
+            matla agar maine width fixed krdi hai tabhi bhi
+            agar mai cell ke andar ka content badaonga toh bhi
+            cell ki width badhti zaegi chahe maine width de hi 
+            kyo na rakhii ho
+            lekin agar table-layout fixed hai toh zo width de rakhi hai 
+            utni hi rahegi badegi nhi content ke hisaab se.
+
+            TOH AGAR FIXED KI HAI AUR AGAR MAI TEXT BADAONGA
+            toh width of cell will be fixed the extra content will
+            be overflown from the fixed width.
+            */
+
+
+        
+
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td>Ali3rf4tg4tgecergttttttttttttttt444444444444444444fwwwwwwwwwwwwwwwwww</td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html>
+ -->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        th,td{
+            border:1px solid red;
+            height:50px;
+
+        }
+        th{
+            background-color: aqua;
+            color:white;
+
+        }
+        tr:hover{
+            background-color: rgba(235, 232, 232, 0.781);
+            color:red;
+        }
+        
+        tr:nth-child(even){
+            background-color: darkgray;
+        }
+        td:nth-child(odd){
+            background-color: rgb(224, 152, 168);
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <table>
+            <caption>Enrollment Details for web </caption>
+            <tr>
+                <th>Name</th> <th>Age</th> <th>Course Details</th> <th>Fee Paid status</th>
+
+            </tr>
+            <tr>
+                <td>Ali</td> <td>24</td> <td>Front-End</td> <td>Paid</td>
+
+            </tr>
+            <tr>
+                <td>Aman</td> <td>22</td> <td>Back-End</td> <td>Unpaid</td>
+
+            </tr>
+            <tr>
+                <td>Orhan</td> <td>21</td> <td>Full-Stack</td> <td>Paid</td>         </tr>
+        </table>
+    </div>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

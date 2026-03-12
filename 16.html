@@ -1,0 +1,217 @@
+<!--
+
+Rowspan And Columnspan Table:
+
+
+1. Columnspan Table=
+
+eg:
+
++--------+-------------------+
+| Name   |       Details     |
++--------+--------+----------+
+| Sachin | 85     | Bareilly |
+| Harsh  | 78     | Mathura  |
++--------+--------+----------+
+
+
+How To Do This???????????????
+ use the atrribute :
+ colspan="No. of columns to span"
+inside the <td> tag where you want to span two columns and delete the columns which we are ahead after the cell from where we want
+want to span the columns like here if we want to span Age and City then 
+we will use colspan attribute for Age cell and rename age to Details ,while delete the
+City cell bcs it is ahead of the Age cell(the cell from where we want to span columns). like:
+    if we have created a table like
+
+
++--------+-----+-----------+
+| Name   | Age | City      |
++--------+-----+-----------+
+| Sachin| 20  | Bareilly  |
+| Harsh | 18  | Mathura   |
++--------+-----+-----------+
+ using the code:
+ <html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">
+            <tr>
+                <td>Name</td> <td>age</td> <td>City</td>
+            </tr>
+            <tr>
+                <td>Sachin</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <td>Harsh</td> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+
+then we can span the column Age and City using the colspan format like:
+
+
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">
+            <tr>
+                <td>Name</td> <td colspan="2">Details</td> 
+            </tr>
+            <tr>
+                <td>Sachin</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <td>Harsh</td> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+
+I use the colspan value as 2 bcs i want to span two columns.
+Now how it looks:
++--------+-------------------+
+| Name   |       Details     |
++--------+--------+----------+
+| Sachin | 85     | Bareilly |
+|----------------------------|
+| Harsh  | 78     | Mathura  |
++--------+--------+----------+
+
+
+
+
+
+
+2. Rowspan=
+
+
+eg:
+
++--------+----------+--------+
+| Name   | Subject  | Marks  |
++--------+----------+--------+
+| Sachin | Math     | 85     |
+|        | Science  | 90     |
++--------+----------+--------+
+
+
+
+
+
+How To Do This????
+
+if we have the table like:
+
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">
+            <tr>
+                <td>Name</td> <td>age</td> <td>City</td>
+            </tr>
+            <tr>
+                <td>Sachin</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                <td>Harsh</td> <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+it will look like:
+
++--------+-------------------+
+| Name   |       Details     |
++--------+--------+----------+
+| Sachin | 85     | Bareilly |
+------------------------------
+| Harsh  | 78     | Mathura  |
++--------+--------+----------+
+
+Now to span two rows named as Sachin and Harsh
+we have to use the attribute:
+ rowspan="no. of rows" to span/rows 
+ like:
+ those cells to which we have to apply the rowspan will a series of vertical cells and we have to use the attrbute rowspan only in first of those vertival cells while removing other lower vertical cells .
+for example in the above table if we want to merge sachin and harsh cell to one we use 
+rowspan attribute with value to be 2 and rename the sachin cell to Sachin saxena. while removing the next lower cell 
+names as Harsh.
+like:
+
+
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">
+            <tr>
+                <td>Name</td> <td colspan="2">Details</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Sachin Saxena</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                                            <td>18</td> <td>Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>
+
+It will look Like:
+
++--------+----------+--------+
+| Name   | Subject  | Marks  |
++--------+----------+--------+
+| Sachin | Math     | 85     |
+|        |-------------------|
+| saxena | Science  | 90     |
++--------+----------+--------+
+
+
+Q. Make a Table like This->
+Final Output (Displayed Table)
+
++----------------+---------+-----------+
+| Name           | Details             |
++----------------+---------+-----------+
+| Sachin Saxena  | 20      | Bareilly  |
+|                | 18      | Mathura   |
++----------------+---------+-----------+
+| City           | Mathura              |
++----------------+----------------------+
+
+ 
+-->
+<html>
+    <head>
+        <title>Adding the Table</title>
+    </head>
+      <body>
+        <table border="1">
+            <tr>
+                <td>Name</td> <td colspan="2">Details</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Sachin Saxena</td> <td>20</td> <td>Bareilly</td>
+            </tr>
+            <tr>
+                                            <td>18</td> <td>Mathura</td>
+            </tr>
+            <tr>
+                <th>City</th><td colspan="2">Mathura</td>
+            </tr>
+        </table>
+      </body>
+</html>

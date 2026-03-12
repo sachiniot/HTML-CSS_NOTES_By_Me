@@ -1,0 +1,207 @@
+<!--CSS Units:px, %, vw, vh, em, rem
+
+CSS Units – Notes
+
+--------------------------------------------------
+What are CSS Units?
+
+• CSS units are used to define length, size,
+  spacing, width, height, font-size, etc.
+• Units help control layout and design.
+
+There are two main types:
+1) Absolute Units
+2) Relative Units
+
+--------------------------------------------------
+1) Absolute Units
+
+• Fixed size
+• Do NOT change based on screen or parent
+
+Common Absolute Units:
+
+px  → Pixels
+pt  → Points
+cm  → Centimeters
+mm  → Millimeters
+in  → Inches
+
+Example:
+
+p {
+    font-size: 16px;
+}
+
+Explanation:
+• 16px means fixed 16 pixels
+• Size will not change with screen size
+
+Important:
+• px is most commonly used
+• Absolute units are NOT responsive
+
+--------------------------------------------------
+2) Relative Units
+
+• Size depends on parent element
+  or screen size
+• Used for responsive design
+
+Common Relative Units:
+
+%   → Percentage (relative to parent)
+em  → Relative to parent font-size
+rem → Relative to root (html) font-size
+       means tag that have rem depends not ont the parent tag
+       but on the supermost main tag which is always html tag
+vw  → Viewport width->Relative to 1% of width of viewport
+vh  → Viewport height-> Relative to 1% of the height of the viewport
+     both vw and vh not depend on parent
+vmin → Smaller of vw or vh
+vmax → Larger of vw or vh
+
+--------------------------------------------------
+Explanation of Important Relative Units
+
+% (Percentage)
+• Based on parent element size
+
+div {
+    width: 50%;
+}
+
+Meaning:
+• 50% of parent width
+
+--------------------------------------------------
+em
+
+• Relative to parent font-size
+
+.parent {
+    font-size: 20px;
+}
+
+.child {
+    font-size: 2em;  /* 2 × 20px = 40px */
+}
+
+--------------------------------------------------
+rem
+
+• Relative to root (html) font-size
+• Does NOT depend on parent
+
+html {
+    font-size: 16px;
+}
+
+p {
+    font-size: 2rem;  /* 2 × 16px = 32px */
+}
+
+--------------------------------------------------
+vw and vh
+
+• vw = 1% of viewport width
+• vh = 1% of viewport height
+
+div {
+    width: 50vw;   /* 50% of screen width */
+    height: 50vh;  /* 50% of screen height */
+}
+
+--------------------------------------------------
+Difference Between em and rem
+
+em:
+• Depends on parent
+• Can multiply repeatedly
+
+rem:
+• Depends only on root
+• More predictable
+
+--------------------------------------------------
+Difference Between px and %
+
+px:
+• Fixed
+• Not responsive
+
+%:
+• Relative to parent
+• Responsive
+
+--------------------------------------------------
+Important Notes
+
+• Use px for fixed design
+• Use % and vw/vh for responsive layouts
+• Use rem for scalable typography
+• em can compound (be careful)
+
+--------------------------------------------------
+Exam One-Line Answer
+
+CSS units define size and length.
+They are of two types: absolute (px, cm, pt)
+and relative (%, em, rem, vw, vh).
+
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a{
+            border: 2px solid red;
+            width: 600px;
+            /*Now as you change the screen size
+            border will not change which shows px is
+            absolute.*/
+            /*px is most commmon use absolute value we can
+            also use cm  ,etc*/
+        }
+        body{
+            width:50%;
+            border:2px solid red;
+            /*body tag is parent tag for th div tag below*/
+        }
+        #c{
+            border:5px solid blue;
+            width:75%;
+            padding:10px;
+            /*Now this will adjust itself as per it parent 
+            i.e. div tag asjust as per body tag and to be 75% always of body tag width*/
+            /* you can see that border of body tag is 50% of
+            full display and border of div tag will adjust itself
+            as per 75% of 50%(body border)
+            while border of id="a" not set itself as per border
+            of body tag.*/
+        }
+
+
+    </style>
+</head>
+<body>
+    <p id="a">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laudantium labore eum corporis consequuntur, pariatur nostrum magni at quos veritatis asperiores accusamus ex expedita sit dignissimos non natus dolores aut eos cupiditate molestias nesciunt voluptatem. Dolorem nostrum ipsa odio et nam corporis iste commodi quia neque illum. Amet debitis doloribus sequi laborum, obcaecati non repellat veritatis repudiandae soluta, impedit fuga deleniti, autem distinctio corrupti ad commodi maxime similique magni praesentium harum. Aut quisquam impedit magni voluptates, neque incidunt cumque corrupti totam pariatur accusantium necessitatibus ex vero asperiores unde minus amet dolor soluta sed nesciunt saepe quam quos praesentium! Iste, aliquid facilis.</p>
+    <br><br><br>
+    
+    <p id="b">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus iste ducimus sequi est facilis cupiditate quia ipsa! Voluptate consequatur laborum ducimus odit nisi reiciendis amet qui labore! Repudiandae veritatis aspernatur corporis suscipit vero, mollitia error eius consequuntur quia corrupti numquam? Nulla distinctio veniam molestiae repudiandae mollitia, sapiente magnam delectus corrupti fuga unde dolore maiores enim voluptatem, aliquid, in quaerat? Earum temporibus adipisci consectetur dolore velit veniam, voluptatem minus laborum ab expedita corrupti tempora! Ab accusamus mollitia perferendis fugiat totam possimus, officiis voluptas nostrum aut! Sint, iure ratione. Magnam perspiciatis nisi magni, qui atque repellendus incidunt sequi sed sint, mollitia natus.</p>
+    <br><br><br><br><br>
+
+
+    <div id="c">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae sed consequatur corrupti soluta fuga exercitationem perferendis totam amet odio quasi iusto eum quidem, assumenda rem blanditiis facilis quam molestias repellat voluptatibus laudantium excepturi nemo doloremque hic beatae! Corrupti similique debitis modi, sit, illo tempore a soluta quidem, fuga deleniti adipisci optio quam officiis hic assumenda. Nam accusantium numquam ullam illum sequi, blanditiis impedit, quod placeat assumenda ipsam, quaerat provident mollitia inventore veritatis neque porro. Eos nostrum error, commodi blanditiis minus, repellat quos architecto minima recusandae rerum corporis quam nesciunt! Ratione nemo sed voluptate dolorum ipsum aperiam inventore repellendus quo reprehenderit!</p>
+
+    </div>
+    
+</body>
+</html>

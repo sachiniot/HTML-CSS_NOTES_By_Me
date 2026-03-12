@@ -1,0 +1,72 @@
+<!--   
+   
+HTML <iframe> Tag – 
+
+What is <iframe> Tag?
+• <iframe> stands for Inline Frame
+• It is used to embed another webpage inside the current webpage
+• Commonly used for embedding videos, maps, and external pages
+
+Basic Syntax
+
+<iframe src="url"></iframe>
+
+
+
+Common Attributes of <iframe> Tag
+
+src
+• Specifies the URL of the page to embed
+
+width / height
+• Sets the size of the iframe
+
+title
+• Provides description for accessibility
+
+allowfullscreen
+• Allows fullscreen mode (used with videos)
+
+loading
+• Controls loading behavior
+• Values: lazy, eager
+
+frameborder (Deprecated)
+• Old attribute for border control use attribute value "1" if want to add border otherwise "0".
+
+We can also embed youtube vedio through it ->>>>>>
+ go to yt open the vedio click on share and then click on embed there you can right the checkbox then alo you can enter the time from where you want that vedio to play on your webpage.
+
+
+We can also show google map through this->>>
+go to google map search for a place then click share then click embed then copy the html code there and paste here.
+
+-->
+<html>
+    <head>
+        <title>
+            iframe
+                 </title>
+    </head>
+    <body>
+        
+        <iframe src="https://www.google.com/" frameborder="0"></iframe> <!-- Google doesnot allow us to use his website on external website.-->
+        <iframe src="https://www.javatpoint.com/" frameborder="0"></iframe>  <!--  Add / at the end of src value.-->
+        <iframe src="https://www.javatpoint.com/" frameborder="1"></iframe>
+        <iframe src="https://www.javatpoint.com/" frameborder="0"  width="50%"></iframe><hr><br>
+
+
+
+        <!--  We can also add any pdf on our website from our desktop.-->
+          <iframe src="pdf/DAA.pdf" frameborder="1"></iframe>
+          <iframe src="pdf/DAA.pdf" frameborder="0"  width="100px"></iframe><hr><br>
+          <iframe width="160" height="315" src="https://www.youtube.com/embed/Dj2IVHCZAt0?si=MOkB7-0TKGVRdt3B" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><hr>
+          <iframe width="110" height="315" src="https://www.youtube.com/embed/Dj2IVHCZAt0?si=5WkQsSHyGKjlM3iq&amp;start=475" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/Dj2IVHCZAt0?si=5WkQsSHyGKjlM3iq&amp;start=595" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+
+
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112333.62521243392!2d79.3393661366209!3d28.376204962966813!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39a007334d02998d%3A0x5b9d44cf31ee87f!2sBareilly%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1769170761924!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30767155.457208615!2d60.952534140317425!3d19.72299773003108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30635ff06b92b791%3A0xd78c4fa1854213a6!2sIndia!5e0!3m2!1sen!2sin!4v1769170830353!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </body>
+</html>

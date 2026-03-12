@@ -1,0 +1,531 @@
+<!--
+ Font Size, Weight, Style, Variant Property
+
+
+/*CSS font-size: smaller & larger – Notes
+
+What are "smaller" and "larger"?
+
+• smaller and larger are keyword values of font-size
+• They are relative values
+• They change size compared to the parent element
+• They do NOT use fixed units like px or em
+
+--------------------------------------------------
+
+How They Work
+
+larger  → Increases size compared to parent
+smaller → Decreases size compared to parent
+
+They always depend on the parent element's font size.
+
+--------------------------------------------------
+
+Example 1: Basic Concept
+
+Parent font-size: 20px
+
+Child with:
+font-size: larger;
+→ Child becomes bigger than 20px
+
+Child with:
+font-size: smaller;
+→ Child becomes smaller than 20px
+
+--------------------------------------------------
+
+Example 2: With Parent and Child Classes
+
+HTML Code:
+
+<div class="parent">
+    This is Parent Text
+    <p class="child-larger">This is Child Larger</p>
+    <p class="child-smaller">This is Child Smaller</p>
+</div>
+
+CSS Code:
+
+.parent {
+    font-size: 20px;    Parent Class 
+}
+
+.child-larger {
+    font-size: larger;   Child Class 
+    now .child-larger has parent class as .parent so 
+    it will be larger than 20px because parent class is 20 px
+    similiarly smaller will be smaller than 20px .
+}
+
+.child-smaller {
+    font-size: smaller;  Child Class 
+}
+
+--------------------------------------------------
+
+Explanation:
+
+.parent
+• This is the PARENT class
+• Font size = 20px
+
+.child-larger
+• This is CHILD class
+• Size becomes larger than 20px
+
+.child-smaller
+• This is CHILD class
+• Size becomes smaller than 20px
+
+--------------------------------------------------
+
+Visual Understanding
+
+Parent (20px)
+   ├── Child Larger   → Bigger than 20px
+   └── Child Smaller  → Smaller than 20px
+
+--------------------------------------------------
+
+Important Points
+
+• smaller and larger depend on parent size
+• They are relative keywords
+• Not fixed size like px
+• Useful when exact size is not important
+
+--------------------------------------------------
+
+Difference Between larger and em
+
+larger:
+• Automatic step increase
+• Depends on browser scale
+
+em:
+• Exact multiplication
+• 1.5em = 1.5 times parent size
+
+--------------------------------------------------
+
+Exam Important Points
+
+• smaller decreases font relative to parent
+• larger increases font relative to parent
+• They are relative keyword values
+• Work based on parent element
+
+--------------------------------------------------
+
+One-Line Exam Answer
+
+The smaller and larger values change the font size
+relative to the parent element’s font size.*/
+
+
+
+
+
+
+
+
+
+
+CSS font-weight – Notes
+
+What is font-weight?
+
+• font-weight is a CSS property
+• It controls the thickness (boldness) of text
+• It makes text lighter or bolder
+
+Syntax:
+font-weight: value;
+
+--------------------------------------------------
+
+Types of font-weight Values
+
+1) Keyword Values
+
+normal
+• Default thickness
+• Same as 400
+
+bold
+• Makes text bold
+• Same as 700
+
+bolder
+• Makes text bolder than parent
+• Relative value
+
+lighter
+• Makes text lighter than parent
+• Relative value
+
+Example:
+
+p {
+    font-weight: bold;
+}
+
+--------------------------------------------------
+
+2) Numeric Values
+
+100
+200
+300
+400
+500
+600
+700
+800
+900
+
+Meaning:
+
+100 → Very thin
+400 → Normal (default)
+700 → Bold
+900 → Extra bold
+
+Example:
+
+p {
+    font-weight: 600;
+}
+
+--------------------------------------------------
+
+Example 1: Basic Usage
+
+HTML:
+
+<p class="normal-text">Normal Text</p>
+<p class="bold-text">Bold Text</p>
+
+CSS:
+
+.normal-text {
+    font-weight: normal;
+}
+
+.bold-text {
+    font-weight: bold;
+}
+
+--------------------------------------------------
+
+Example 2: Numeric Values
+
+<p class="light">Light Text</p>
+<p class="semi-bold">Semi Bold Text</p>
+<p class="extra-bold">Extra Bold Text</p>
+
+CSS:
+
+.light {
+    font-weight: 300;
+}
+
+.semi-bold {
+    font-weight: 600;
+}
+
+.extra-bold {
+    font-weight: 900;
+}
+
+--------------------------------------------------
+
+Relative Values Example (Parent & Child)
+
+HTML:
+
+<div class="parent">
+    Parent Text
+    <p class="child">Child Text</p>
+</div>
+
+CSS:
+
+.parent {
+    font-weight: 400;   /* Parent */
+}
+
+.child {
+    font-weight: bolder; /* Child */
+}
+
+Explanation:
+• Parent = Normal (400)
+• Child becomes more bold than parent
+
+--------------------------------------------------
+
+Important Notes
+
+• Default font-weight = 400
+• Bold = 700
+• Not all fonts support all numeric weights
+• If weight not available, browser chooses nearest value
+
+--------------------------------------------------
+
+Difference Between bold and 700
+
+• bold is a keyword
+• 700 is numeric value
+• Both usually produce same result
+
+--------------------------------------------------
+
+Exam Important Points
+
+• font-weight controls text thickness
+• Can use keywords or numeric values
+• 400 = normal
+• 700 = bold
+• bolder and lighter are relative
+
+--------------------------------------------------
+
+One-Line Exam Answer
+
+The font-weight property is used to control
+the thickness or boldness of text in CSS.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CSS font-weight: bolder & lighter – Concept Notes
+
+What are bolder and lighter?
+
+• bolder and lighter are keyword values of font-weight
+• They are relative values
+• They depend on the parent element’s font-weight
+• They do NOT have fixed thickness like 700 or 300
+
+--------------------------------------------------
+
+How They Work
+
+bolder  → Makes text more bold than parent
+lighter → Makes text lighter than parent
+
+They compare with parent’s font-weight
+and move one step up or down.
+
+--------------------------------------------------
+
+Important Concept
+
+They do NOT mean:
+bolder = 900
+lighter = 100
+
+Instead:
+They increase or decrease weight relative to parent.
+
+--------------------------------------------------
+
+Example 1: Basic Parent-Child Concept
+
+HTML:
+
+<div class="parent">
+    Parent Text
+    <p class="child-bolder">Child Bolder</p>
+    <p class="child-lighter">Child Lighter</p>
+</div>
+
+CSS:
+
+.parent {
+    font-weight: 400;   /* Parent */
+}
+
+.child-bolder {
+    font-weight: bolder;   /* Child */
+}
+
+.child-lighter {
+    font-weight: lighter;  /* Child */
+}
+
+--------------------------------------------------
+
+Explanation:
+
+Parent = 400 (Normal)
+
+Child with bolder:
+→ Becomes heavier than 400
+→ Usually 700 (if available)
+
+Child with lighter:
+→ Becomes lighter than 400
+→ Usually 300 or 100 (if available)
+
+--------------------------------------------------
+
+Visual Understanding
+
+Parent (400)
+   ├── bolder  → goes up (700 or more)
+   └── lighter → goes down (300 or less)
+
+--------------------------------------------------
+
+Important Rule
+
+If parent is already very bold (like 800 or 900):
+
+bolder:
+→ May not change much (if no heavier weight exists)
+
+If parent is very light (like 100):
+
+lighter:
+→ May not change much (if no lighter weight exists)
+
+--------------------------------------------------
+
+Example 2: Different Parent Weight
+
+.parent {
+    font-weight: 700;
+}
+
+.child-bolder {
+    font-weight: bolder;
+}
+
+.child-lighter {
+    font-weight: lighter;
+}
+
+Explanation:
+
+Parent = 700
+
+bolder:
+→ May go to 800 or 900 (if supported)
+
+lighter:
+→ May go down to 400
+
+--------------------------------------------------
+
+Important Points
+
+• bolder and lighter depend on parent
+• They are relative keywords
+• Not fixed numeric values
+• Behavior depends on available font weights
+• Not all fonts support all weight steps
+
+--------------------------------------------------
+
+Difference Between bolder and 700
+
+bolder:
+• Relative
+• Depends on parent
+
+700:
+• Fixed numeric value
+• Always same thickness
+
+--------------------------------------------------
+
+Exam One-Line Answer
+
+bolder and lighter are relative font-weight values
+that increase or decrease text thickness
+compared to the parent element.
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a{
+            font-size: 60px;
+            /*
+            Instead of using a specific size, you can use one of the following keywords to set the font size:width: width: width:
+
+            xx: small 9px;
+            x: small 10px;
+            small:13px
+            smaller: Reduce the font size relative to the parent elements's font size;
+            medium: 16px;
+            large: 18px;
+            larger:Increase the font size relative to the parent element's font sizel
+            x: large 24px;
+            xx: large 32px;
+            */
+        }
+        /* By default each heading  element has its own size and also of para tag*/
+        #b{
+            /* by default heading tag is bold but we can control its boldness*/
+            font-weight: 300;
+        }
+        #c{
+            font-weight:normal ;
+        }
+        #d{
+            font-style:italic;
+
+        }
+        #e{
+            
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <h1 id="a">HTML</h1>
+    <h1 id="b">HTML</h1>
+    <h1 id="c">HTML</h1>
+    <h1 id="d">HTML</h1>
+    <h1 id="e">HTML</h1>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,144 @@
+<!--Styling Links in CSS 
+
+4 Link States in CSS – Notes
+
+What are Link States?
+
+• Link states define how a hyperlink (<a> tag)
+  looks in different situations.
+• CSS provides 4 main link states.
+
+--------------------------------------------------
+
+The 4 Link States
+
+1) a:link
+• Default state
+• A normal, unvisited link(Blue)
+
+2) a:visited
+• Link that user has already clicked
+• Browser remembers visited links(Purple)
+
+3) a:hover
+• When mouse pointer is placed over the link
+
+4) a:active
+• When link is being clicked (pressed)(Red)
+
+--------------------------------------------------
+
+Correct Order (Very Important)
+
+When writing CSS, follow this order:
+
+a:link
+a:visited
+a:hover
+a:active
+--------------------------------------------------
+
+Example Code
+
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: green;
+}
+
+--------------------------------------------------
+
+Explanation
+
+• Before clicking → Blue
+• After clicking → Purple
+• Mouse over → Red
+• While clicking → Green
+
+these are the bydefault colors but we can change them
+
+--------------------------------------------------
+
+Complete Example
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+a:link { color: blue; }
+a:visited { color: purple; }
+a:hover { color: red; }
+a:active { color: green; }
+</style>
+</head>
+<body>
+
+<a href="https://example.com">Click Me</a>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a{
+            color:green;
+            /*color always remains green no matter what link state it is in
+            as i have fixed it */
+        }
+        #b:link{
+            color:green;
+        }
+        #b:visited{
+            color:coral;
+        }
+        #b:hover{
+            color:blueviolet;
+        }
+        #b:active{
+            color:rgb(15, 14, 13);
+        }
+
+    </style>
+</head>
+<body>
+    <a href="abc.com" id="a">This link will always be green</a>
+    <br><br><br><br><br><br>
+    <a href="abc.com" id="b">Now this link will have 4 different colur with each corrospond to its state</a>
+</body>
+</html>

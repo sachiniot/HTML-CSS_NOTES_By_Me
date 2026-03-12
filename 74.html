@@ -1,0 +1,291 @@
+<!--CSS z-index Property
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-->
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:125px;
+            height: 125px;
+            color: white;
+            padding: 10px;
+
+        }
+
+        #box1{
+            background-color: red;
+            
+
+        }
+        #box2{
+            background-color: green;
+            position: relative;
+            top:-70px;
+            left:75px;
+        }
+        #box3{
+            background-color: blue;
+            position: relative;
+            top: -150px;
+            left:120px;
+        }
+        #box4{
+            background-color: black;
+            position: relative;
+            top:-220px;
+            left:150px;
+        }
+
+        /*These all are done using position property
+        but what if you want to put red box front and 
+        black box back?
+        use z-index */
+
+
+    </style>
+</head>
+<body>
+    <div class="box" id="box1"> Box1</div>
+    <div class="box" id="box2">Box2</div>
+    <div class="box" id="box3">Box3</div>
+    <div class="box" id="box4">Box4</div>
+       
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:125px;
+            height: 125px;
+            color: white;
+            padding: 10px;
+
+        }
+
+        #box1{
+            background-color: red;
+            position: relative;
+            /*if not given position then
+            z-index will not work.......*/
+            z-index: 1;
+            /*This will put the box 1 in front of all.*/
+            /*By default sabhi boxes ki z0index value 0 hai
+            */
+            /*ziski z-index value sabse zayada hogi bo sabse aage ayega 
+            zaise yaha pr box 2,3,4 ki 0 hai aur box 1 ki 1 hai 
+            so 0<1 so box 1 will come front of all.   */
+            /*  z-index use krne ke lia static ke alawa 
+            absolute,relative,sticky,fixed position me se loi
+            ek dena chahiye  */
+
+        }
+        #box2{
+            background-color: green;
+            position: relative;
+            top:-70px;
+            left:75px;
+        }
+        #box3{
+            background-color: blue;
+            position: relative;
+            top: -150px;
+            left:120px;
+        }
+        #box4{
+            background-color: black;
+            position: relative;
+            top:-220px;
+            left:150px;
+        }
+
+        /*These all are done using position property
+        but what if you want to put red box front and 
+        black box back?
+        use z-index */
+
+
+    </style>
+</head>
+<body>
+    <div class="box" id="box1"> Box1</div>
+    <div class="box" id="box2">Box2</div>
+    <div class="box" id="box3">Box3</div>
+    <div class="box" id="box4">Box4</div>
+       
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:125px;
+            height: 125px;
+            color: white;
+            padding: 10px;
+
+        }
+
+        #box1{
+            background-color: red;
+            position: relative;
+            /*if not given position then
+            z-index will not work.......*/
+            z-index: 1;
+           
+
+            
+
+        }
+        #box2{
+            background-color: green;
+            position: relative;
+            top:-70px;
+            left:75px;
+            z-index: 2;
+        }
+        #box3{
+            background-color: blue;
+            position: relative;
+            top: -150px;
+            left:120px;
+            z-index:4;
+            /*Now sabse zayada all 4 boxes me z-index ki value iski hai 
+            pr ye box tabhi bhi age nhi ayega kyoki posiiton nhi di */
+        }
+        #box4{
+            background-color: black;
+            position: relative;
+            top:-220px;
+            left:150px;
+            
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="box" id="box1"> Box1</div>
+    <div class="box" id="box2">Box2</div>
+    <div class="box" id="box3">Box3</div>
+    <div class="box" id="box4">Box4</div>
+       
+</body>
+</html>
+
+ -->
+
+
+
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:125px;
+            height: 125px;
+            color: white;
+            padding: 10px;
+
+        }
+
+        #box1{
+            background-color: red;
+            position: relative;
+            /*if not given position then
+            z-index will not work.......*/
+            z-index: 1;
+           
+
+            
+
+        }
+        #box2{
+            background-color: green;
+            position: relative;
+            top:-70px;
+            left:75px;
+            z-index: 2;
+        }
+        #box3{
+            background-color: blue;
+            position: relative;
+            top: -150px;
+            left:120px;
+            z-index:4;
+            /*Now sabse zayada all 4 boxes me z-index ki value iski hai 
+            toh ye sabse age ayegauske baad box2 ,box1 and at last box4 */
+        }
+        #box4{
+            background-color: black;
+            position: relative;
+            top:-200px;
+            left:150px;
+            
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="box" id="box1"> Box1</div>
+    <div class="box" id="box2">Box2</div>
+    <div class="box" id="box3">Box3</div>
+    <div class="box" id="box4">Box4</div>
+       
+</body>
+</html>
+
+
+
+

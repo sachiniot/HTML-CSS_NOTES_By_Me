@@ -1,0 +1,65 @@
+<!--
+
+if you wamt that whatever you applied apply only to a particula section or block then use 
+div tag in both body tag and in head tag
+like if you want to make a same background for a block(which have headings as well as paragraph to be at same background)
+t
+
+
+
+...................................................................
+NOTE:
+h2{
+color:red;
+}
+h2{
+color:black;
+}
+
+now what will be the color of the h2 heading on webpage red or black/
+ans: color of h2 heading content will be black ,browser take things which i declared
+at last not the previous ones.
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        div{
+          background-color: rgb(43, 62, 31);color:black;
+          h1{
+            text-align:center;
+          }
+          h2{
+            color: rgb(255, 0, 93);
+            text-align:end;
+          }
+          p{
+            color: aquamarine;
+          }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div>
+        <h1>Main Heading</h1>
+        <h2>Colorful heading.</h2>
+        <p>This is green colour first paragraph.</p>
+        <h2>Another colorful heading</h2>
+    </div>
+
+</body>
+
+</html>

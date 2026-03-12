@@ -1,0 +1,32 @@
+<!--
+
+In html we can add image to our webpage using image tag ,image tag not use closing tag it has many attributes one is 
+1. src ,means source where we provide the source of image file.
+in this lecture we will learn only to add image if that image exist in our html codes folder only.
+
+Remember to give image name + extension in src ,which should be jpg not the image path and image should in same folder.
+
+if image not appears even after given then we can add another attribute in img tag which is
+2. alt attribute :we give some text to it which is visible on webpage if our image could not visible in the 
+webpage then that text appears with a small icon of image symbol.
+
+To change the width and height of image in webpage use
+3. width Attribute and height Attribute.
+using only width attribute and then changing the width will also change height whether we provide or not the height attribute.
+
+
+
+We can also add the gif or animated image by just changing the extensio from jpg to .gif
+
+-->
+<!DOCTYPE html>
+<html>
+    <head><title>
+        Add Image
+    </title></head>
+    <body>
+            <h1><mark>My image is:</mark></h1>   <!-- If we use ->  <mark><h1>My image is:</h1></mark>    then no effect of the mark tag bcs mark tag is an inline tag and currently h1 tag block its . -->
+            <img src="WhatsApp Image 2025-11-03 at 17.37.29_a8db914c.jpg"  alt="Sachin Saxena Image" width="900px" height="800px"> <!--  To see the effect of alt attribute make some error in src name and then see what the effect of the alt attribute-->
+            <img src="bird-6916_256.gif" alt="GIF of the Bird" width="500">
+              </body>
+</html>

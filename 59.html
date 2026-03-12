@@ -1,0 +1,68 @@
+<!--CSS Hover Effects
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+/*.............................................................................................................*/
+        #a{
+            /*this block refers to the state when you not put cursor
+            on the element with id "a"*/
+            /*properties before hovering cursor*/
+            /*this is optional if you not use this block
+            the by default properties are applied*/
+            color:red;
+            background-color: black;
+            padding: 20px 10px 20px;
+        }
+        #a:hover{
+            /*this block refers to the state when you put cursor
+            on the element with id "a"*/
+            /*properties after hovering cursor*/
+            /*this block is necessary to define,to define the hover effects*/
+            color:rgb(150, 107, 237);
+            background-color:wheat;
+            /*Here i have not mentioned the padding in this block
+            so no change in padding at all.*/
+
+        }
+/*...........................................................................................................................*/
+        #b{
+            border:2px solid black;
+            color:red;
+
+
+        }
+        #b:hover{
+            background-color: red;
+            color:white;
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1 id="a">Hover Effects in CSS</h1>
+    <br><br><br><br>
+    <h1 id="b">Button</h1>
+</body>
+</html>

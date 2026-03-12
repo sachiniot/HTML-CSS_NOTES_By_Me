@@ -1,0 +1,93 @@
+<!--
+when ever you define two element using id 
+in first you give bottom-margin:25px and in second you give
+top-margin:25px;
+   then will there be a gap of 25+20 px between both the element?
+   No, because in this case browser will make both the margin to overlap 
+   and browser wil give the margin whose value will be large 
+   so in this case browser will give only 25px margin top of the second element 
+   margin of first element will overlap.
+
+There is no solution of it.
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a {
+            border: 5px solid red;
+            background-color: aqua;
+            margin-bottom: 20px;
+
+        }
+
+        #b {
+            border: 5px solid green;
+            background-color: rgb(224, 197, 41);
+            margin-top: 25px;
+
+        }
+
+        /*Now only 25 px gap between both #a and #b element*/
+    </style>
+</head>
+
+<body>
+    <h1>bottom-margin:20px</h1>
+    <p id="a">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sit fugiat exercitationem, ipsa porro assumenda
+        obcaecati doloremque distinctio explicabo. Expedita ratione obcaecati numquam ad itaque odio quaerat ex
+        cupiditate quam debitis? Magni, fugiat? Error ratione quisquam aperiam, rerum, voluptates mollitia reiciendis et
+        odio dignissimos fugiat nemo est nobis, ipsa quis culpa! Eum architecto dolorem dicta nam dolorum magnam cum
+        dignissimos perspiciatis. Ad, minus, soluta totam sit repellat molestias consequatur quod ipsam eligendi
+        voluptatem expedita ab, voluptate doloremque culpa hic explicabo perferendis aliquam incidunt? Commodi maxime
+        quibusdam alias maiores! Qui doloremque blanditiis unde ratione quos inventore eum provident a iure. Impedit,
+        voluptates!lorem200 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat voluptatem corporis iste
+        deleniti nam deserunt facilis, quam atque maiores asperiores aperiam aspernatur exercitationem minima quae
+        autem. Reprehenderit suscipit molestias quidem sapiente eum similique quisquam corporis molestiae. Deleniti,
+        sint. At debitis sint quidem aperiam, quae corporis saepe earum minus! Dolorem itaque eligendi quo ut quisquam
+        ipsa blanditiis, a laudantium officia qui. Dolore, laboriosam rerum. Amet quasi exercitationem, dolores impedit
+        quam tempore voluptatum veniam perspiciatis accusamus a beatae sequi nam adipisci ab voluptates tenetur
+        necessitatibus nisi ex velit debitis cum nostrum nihil! Iure magnam dignissimos sequi ipsa nesciunt unde
+        obcaecati et, commodi officia fugiat porro magni consectetur sit ut perferendis culpa consequatur perspiciatis.
+        Itaque perspiciatis consequuntur esse adipisci nostrum accusamus quis dicta explicabo dolor blanditiis mollitia
+        voluptatem eos accusantium, hic error obcaecati officia laudantium minus provident? Alias, laborum, dolorem
+        suscipit recusandae adipisci voluptate labore, esse cum voluptatibus hic in consectetur molestias est fugiat.
+        Sint tempora consequatur cumque dolorem facilis? Sed laudantium odio quis dolores earum suscipit similique sit
+        nemo facilis amet, deserunt et atque, neque odit cumque quibusdam cum voluptatum eius hic sequi aspernatur fugit
+        officia. Vel praesentium, ipsam voluptates ullam modi cumque distinctio sint dolor fugiat quae architecto nulla
+        perferendis quibusdam!
+    </p>
+    <h1>top-margin:25px</h1>
+    <p id="b">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sit fugiat exercitationem, ipsa porro assumenda
+        obcaecati doloremque distinctio explicabo. Expedita ratione obcaecati numquam ad itaque odio quaerat ex
+        cupiditate quam debitis? Magni, fugiat? Error ratione quisquam aperiam, rerum, voluptates mollitia reiciendis et
+        odio dignissimos fugiat nemo est nobis, ipsa quis culpa! Eum architecto dolorem dicta nam dolorum magnam cum
+        dignissimos perspiciatis. Ad, minus, soluta totam sit repellat molestias consequatur quod ipsam eligendi
+        voluptatem expedita ab, voluptate doloremque culpa hic explicabo perferendis aliquam incidunt? Commodi maxime
+        quibusdam alias maiores! Qui doloremque blanditiis unde ratione quos inventore eum provident a iure. Impedit,
+        voluptates!lorem200 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat voluptatem corporis iste
+        deleniti nam deserunt facilis, quam atque maiores asperiores aperiam aspernatur exercitationem minima quae
+        autem. Reprehenderit suscipit molestias quidem sapiente eum similique quisquam corporis molestiae. Deleniti,
+        sint. At debitis sint quidem aperiam, quae corporis saepe earum minus! Dolorem itaque eligendi quo ut quisquam
+        ipsa blanditiis, a laudantium officia qui. Dolore, laboriosam rerum. Amet quasi exercitationem, dolores impedit
+        quam tempore voluptatum veniam perspiciatis accusamus a beatae sequi nam adipisci ab voluptates tenetur
+        necessitatibus nisi ex velit debitis cum nostrum nihil! Iure magnam dignissimos sequi ipsa nesciunt unde
+        obcaecati et, commodi officia fugiat porro magni consectetur sit ut perferendis culpa consequatur perspiciatis.
+        Itaque perspiciatis consequuntur esse adipisci nostrum accusamus quis dicta explicabo dolor blanditiis mollitia
+        voluptatem eos accusantium, hic error obcaecati officia laudantium minus provident? Alias, laborum, dolorem
+        suscipit recusandae adipisci voluptate labore, esse cum voluptatibus hic in consectetur molestias est fugiat.
+        Sint tempora consequatur cumque dolorem facilis? Sed laudantium odio quis dolores earum suscipit similique sit
+        nemo facilis amet, deserunt et atque, neque odit cumque quibusdam cum voluptatum eius hic sequi aspernatur fugit
+        officia. Vel praesentium, ipsam voluptates ullam modi cumque distinctio sint dolor fugiat quae architecto nulla
+        perferendis quibusdam!
+    </p>
+
+</body>
+
+</html>

@@ -1,0 +1,154 @@
+<!--         CSS Box Model - Box sizing | Margin Collapse
+         
+order of a box is:
+ margin
+ border
+ padding
+ content
+
+si when you use width and height in css to fix the width of content written inside
+the box .only content width will get fixed. so now if i apply padding,border andd margin the 
+element will go further beyong the fixed width bcs these three also have there 
+own width which i not fixed as i fixed only the content width.
+so when i use them all 4 and fixed the content width my box will go beyong the 
+fixed width.
+
+so total width=left border+left padding + content width+ right padding + right border
+similialry, total height=top border+top padding+content height+bottom padding+bottom border
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a {
+            width: 500px;
+            height: 600px;
+
+            border: 50px solid red;
+            padding: 4px;
+            margin: 10px;
+            background-color: aqua;
+
+
+        }
+
+        #b {
+            width: 500px;
+            height: 600px;
+
+
+            background-color: aqua;
+
+        }
+        #c{
+            box-sizing: border-box;
+            /*Now this will make that the given width and height is applied 
+            to all margin,border,paddding and content not only on one like previoously
+            in only on contnent*/
+            width: 500px;
+            height: 600px;
+
+            border: 50px solid red;
+            padding: 4px;
+            margin: 10px;
+            background-color: aqua;
+            /* Now whole box will have height 600px and width 500px*/
+        }
+    </style>
+</head>
+
+<body>
+    <h1>margin+border+padding+content</h1>
+    <p id="a">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sit fugiat exercitationem, ipsa porro assumenda
+        obcaecati doloremque distinctio explicabo. Expedita ratione obcaecati numquam ad itaque odio quaerat ex
+        cupiditate quam debitis? Magni, fugiat? Error ratione quisquam aperiam, rerum, voluptates mollitia reiciendis et
+        odio dignissimos fugiat nemo est nobis, ipsa quis culpa! Eum architecto dolorem dicta nam dolorum magnam cum
+        dignissimos perspiciatis. Ad, minus, soluta totam sit repellat molestias consequatur quod ipsam eligendi
+        voluptatem expedita ab, voluptate doloremque culpa hic explicabo perferendis aliquam incidunt? Commodi maxime
+        quibusdam alias maiores! Qui doloremque blanditiis unde ratione quos inventore eum provident a iure. Impedit,
+        voluptates!lorem200 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat voluptatem corporis iste
+        deleniti nam deserunt facilis, quam atque maiores asperiores aperiam aspernatur exercitationem minima quae
+        autem. Reprehenderit suscipit molestias quidem sapiente eum similique quisquam corporis molestiae. Deleniti,
+        sint. At debitis sint quidem aperiam, quae corporis saepe earum minus! Dolorem itaque eligendi quo ut quisquam
+        ipsa blanditiis, a laudantium officia qui. Dolore, laboriosam rerum. Amet quasi exercitationem, dolores impedit
+        quam tempore voluptatum veniam perspiciatis accusamus a beatae sequi nam adipisci ab voluptates tenetur
+        necessitatibus nisi ex velit debitis cum nostrum nihil! Iure magnam dignissimos sequi ipsa nesciunt unde
+        obcaecati et, commodi officia fugiat porro magni consectetur sit ut perferendis culpa consequatur perspiciatis.
+        Itaque perspiciatis consequuntur esse adipisci nostrum accusamus quis dicta explicabo dolor blanditiis mollitia
+        voluptatem eos accusantium, hic error obcaecati officia laudantium minus provident? Alias, laborum, dolorem
+        suscipit recusandae adipisci voluptate labore, esse cum voluptatibus hic in consectetur molestias est fugiat.
+        Sint tempora consequatur cumque dolorem facilis? Sed laudantium odio quis dolores earum suscipit similique sit
+        nemo facilis amet, deserunt et atque, neque odit cumque quibusdam cum voluptatum eius hic sequi aspernatur fugit
+        officia. Vel praesentium, ipsam voluptates ullam modi cumque distinctio sint dolor fugiat quae architecto nulla
+        perferendis quibusdam!
+    </p>
+    <h1>without border,padding and margin cause lss width area</h1>
+    <p id="b">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sit fugiat exercitationem, ipsa porro assumenda
+        obcaecati doloremque distinctio explicabo. Expedita ratione obcaecati numquam ad itaque odio quaerat ex
+        cupiditate quam debitis? Magni, fugiat? Error ratione quisquam aperiam, rerum, voluptates mollitia reiciendis et
+        odio dignissimos fugiat nemo est nobis, ipsa quis culpa! Eum architecto dolorem dicta nam dolorum magnam cum
+        dignissimos perspiciatis. Ad, minus, soluta totam sit repellat molestias consequatur quod ipsam eligendi
+        voluptatem expedita ab, voluptate doloremque culpa hic explicabo perferendis aliquam incidunt? Commodi maxime
+        quibusdam alias maiores! Qui doloremque blanditiis unde ratione quos inventore eum provident a iure. Impedit,
+        voluptates!lorem200 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat voluptatem corporis iste
+        deleniti nam deserunt facilis, quam atque maiores asperiores aperiam aspernatur exercitationem minima quae
+        autem. Reprehenderit suscipit molestias quidem sapiente eum similique quisquam corporis molestiae. Deleniti,
+        sint. At debitis sint quidem aperiam, quae corporis saepe earum minus! Dolorem itaque eligendi quo ut quisquam
+        ipsa blanditiis, a laudantium officia qui. Dolore, laboriosam rerum. Amet quasi exercitationem, dolores impedit
+        quam tempore voluptatum veniam perspiciatis accusamus a beatae sequi nam adipisci ab voluptates tenetur
+        necessitatibus nisi ex velit debitis cum nostrum nihil! Iure magnam dignissimos sequi ipsa nesciunt unde
+        obcaecati et, commodi officia fugiat porro magni consectetur sit ut perferendis culpa consequatur perspiciatis.
+        Itaque perspiciatis consequuntur esse adipisci nostrum accusamus quis dicta explicabo dolor blanditiis mollitia
+        voluptatem eos accusantium, hic error obcaecati officia laudantium minus provident? Alias, laborum, dolorem
+        suscipit recusandae adipisci voluptate labore, esse cum voluptatibus hic in consectetur molestias est fugiat.
+        Sint tempora consequatur cumque dolorem facilis? Sed laudantium odio quis dolores earum suscipit similique sit
+        nemo facilis amet, deserunt et atque, neque odit cumque quibusdam cum voluptatum eius hic sequi aspernatur fugit
+        officia. Vel praesentium, ipsam voluptates ullam modi cumque distinctio sint dolor fugiat quae architecto nulla
+        perferendis quibusdam!
+    </p>
+    <h1>Using Solution: box-sizing property(Now whole box will have height 600px and width 500px)</h1>
+    <p id="c">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sit fugiat exercitationem, ipsa porro assumenda
+        obcaecati doloremque distinctio explicabo. Expedita ratione obcaecati numquam ad itaque odio quaerat ex
+        cupiditate quam debitis? Magni, fugiat? Error ratione quisquam aperiam, rerum, voluptates mollitia reiciendis et
+        odio dignissimos fugiat nemo est nobis, ipsa quis culpa! Eum architecto dolorem dicta nam dolorum magnam cum
+        dignissimos perspiciatis. Ad, minus, soluta totam sit repellat molestias consequatur quod ipsam eligendi
+        voluptatem expedita ab, voluptate doloremque culpa hic explicabo perferendis aliquam incidunt? Commodi maxime
+        quibusdam alias maiores! Qui doloremque blanditiis unde ratione quos inventore eum provident a iure. Impedit,
+        voluptates!lorem200 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat voluptatem corporis iste
+        deleniti nam deserunt facilis, quam atque maiores asperiores aperiam aspernatur exercitationem minima quae
+        autem. Reprehenderit suscipit molestias quidem sapiente eum similique quisquam corporis molestiae. Deleniti,
+        sint. At debitis sint quidem aperiam, quae corporis saepe earum minus! Dolorem itaque eligendi quo ut quisquam
+        ipsa blanditiis, a laudantium officia qui. Dolore, laboriosam rerum. Amet quasi exercitationem, dolores impedit
+        quam tempore voluptatum veniam perspiciatis accusamus a beatae sequi nam adipisci ab voluptates tenetur
+        necessitatibus nisi ex velit debitis cum nostrum nihil! Iure magnam dignissimos sequi ipsa nesciunt unde
+        obcaecati et, commodi officia fugiat porro magni consectetur sit ut perferendis culpa consequatur perspiciatis.
+        Itaque perspiciatis consequuntur esse adipisci nostrum accusamus quis dicta explicabo dolor blanditiis mollitia
+        voluptatem eos accusantium, hic error obcaecati officia laudantium minus provident? Alias, laborum, dolorem
+        suscipit recusandae adipisci voluptate labore, esse cum voluptatibus hic in consectetur molestias est fugiat.
+        Sint tempora consequatur cumque dolorem facilis? Sed laudantium odio quis dolores earum suscipit similique sit
+        nemo facilis amet, deserunt et atque, neque odit cumque quibusdam cum voluptatum eius hic sequi aspernatur fugit
+        officia. Vel praesentium, ipsam voluptates ullam modi cumque distinctio sint dolor fugiat quae architecto nulla
+        perferendis quibusdam!
+    </p>
+</body>
+</body>
+
+</html>

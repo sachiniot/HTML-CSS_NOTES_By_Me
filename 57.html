@@ -1,0 +1,399 @@
+<!--CSS Display Property | Inline & Block Elements
+
+
+Block Elements and Inline Elements – Notes
+
+1) Block Elements
+
+What is a Block Element?
+
+• A block element always starts on a new line.
+• It takes full width of the parent container.
+• It pushes next element to the next line.
+• You can set width, height, margin, padding.
+
+Common Block Elements:
+
+<div>
+<p>
+<h1> to <h6>
+<section>
+<article>
+<header>
+<footer>
+<ul>
+<ol>
+<li>
+
+Example:
+
+<p>This is paragraph 1</p>
+<p>This is paragraph 2</p>
+
+Output:
+Paragraph 2 will start on a new line.
+
+Example with CSS:
+
+div {
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+}
+
+--------------------------------------------------
+
+2) Inline Elements
+
+What is an Inline Element?
+
+• Inline elements do NOT start on a new line.
+• They take only the required width.
+• They stay in the same line.
+• Width and height usually do NOT work properly.
+
+Common Inline Elements:
+
+<span>
+<a>
+<b>
+<strong>
+<i>
+<em>
+<img>
+<label>
+
+Example:
+
+<span>Hello</span>
+<span>World</span>
+
+Output:
+Both words appear on same line.
+
+--------------------------------------------------
+
+Key Differences
+
+Block Element:
+• Starts on new line
+• Takes full width
+• Width & height work
+• Example: <div>, <p>
+
+Inline Element:
+• Does not start on new line
+• Takes only needed width
+• Width & height usually ignored
+• Example: <span>, <a>
+
+--------------------------------------------------
+
+Visual Understanding
+
+Block Elements:
+
+[Paragraph 1           ]
+[Paragraph 2           ]
+
+Inline Elements:
+
+Hello World
+
+--------------------------------------------------
+
+
+
+You can change behavior using CSS:
+
+display: block;
+display: inline;
+display: inline-block;
+
+Example:
+
+span {
+    display: block;
+}
+
+Now span behaves like block element.
+.........................................................................
+
+
+
+
+
+CSS display: inline | block | inline-block – Notes
+
+What is display property?
+
+• The display property controls how an element
+  behaves in the layout.
+• It defines whether an element starts on a new line
+  and how width & height are applied.
+
+Syntax:
+display: value;
+
+--------------------------------------------------
+
+1) display: block;
+
+Meaning:
+• Element starts on a new line.
+• Takes full width of parent.
+• Width and height work.
+• Margin and padding work fully.
+
+Example:
+
+span {
+    display: block;
+    background-color: lightblue;
+}
+
+Now <span> behaves like a block element.
+
+Visual:
+
+[Element takes full width        ]
+[Next element moves to new line  ]
+
+--------------------------------------------------
+
+2) display: inline;
+
+Meaning:
+• Element does NOT start on new line.
+• Takes only required width.
+• Width and height do NOT work properly.
+• Vertical margin/padding does not work properly,while left and right will work.
+
+Example:
+
+div {
+    display: inline;
+}
+
+Now <div> behaves like inline element.
+
+Visual:
+
+Hello World (same line)
+
+--------------------------------------------------
+
+3) display: inline-block;
+
+Meaning:
+• Element stays in same line (like inline)
+• But width and height work (like block)
+• Combines features of inline and block
+
+Example:
+
+div {
+    display: inline-block;
+    width: 150px;
+    height: 100px;
+    background-color: lightgreen;
+}
+
+Now multiple divs:
+• Stay in same line
+• Have custom width and height
+
+Visual:
+
+[Box1]  [Box2]  [Box3]
+
+--------------------------------------------------
+4) display: none;
+will make the element invisible and it will not take any space in the layout.
+Difference Table
+
+display: block
+• New line → Yes
+• Full width → Yes
+• Width/Height work → Yes
+
+display: inline
+• New line → No
+• Full width → No
+• Width/Height work → No (mostly)
+
+display: inline-block
+• New line → No
+• Full width → No
+• Width/Height work → Yes
+
+--------------------------------------------------
+
+Example Showing All Three
+
+HTML:
+
+<div class="block">Block</div>
+<div class="inline">Inline</div>
+<div class="inline-block">Inline Block</div>
+
+CSS:
+
+.block {
+    display: block;
+    background: lightblue;
+}
+
+.inline {
+    display: inline;
+    background: lightcoral;
+}
+
+.inline-block {
+    display: inline-block;
+    width: 120px;
+    height: 60px;
+    background: lightgreen;
+}
+
+--------------------------------------------------
+
+Important Notes
+
+• inline-block is commonly used for navigation menus.
+• block is used for layout sections.
+• inline is used for small text elements.
+
+
+
+
+
+
+
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #c{
+            border:2px solid red;
+            /*p is block tag so it will take 100% width*/ 
+        }
+        #d{
+            border:3px solid red;
+            display:block;
+
+             /* block element s height width size can be change*/
+             width:200px;
+             height: 50px;/* will change the border size */
+             margin-bottom: 30px;
+             padding: 20px;
+             /*margin and padding both works*/
+        }
+        a{
+            border:2px soild rgb(233, 14, 73);
+            display:inline
+            /* a tag has by default inline display property no matter
+            you write it or not */
+            /* we can not change height and width of inline element as you can see :::*/
+            height:50px;
+            width:300px;/* will not change the size*/
+            margin:20px;
+            padding:20px;
+            /*Only left and right padding and margin work while 
+            top and bottom not*/
+        }
+
+
+        /*Now by default property of block and inline element 
+        is block or inline but we can chane it using display property */
+
+        #b{
+            display: inline;
+            /*p tag was block element but now it is inline element */
+            border:2px solid green;
+            padding-top:30px;
+            padding-bottom: 30px;
+            padding-left: 30px;
+            /*Here top and bottom padding not increase but just left and right padding increase
+            you see vertical and horizontal box and text space increase due : 
+            Inline elements increase the height of the line box if their padding/border extends outside the normal text height.
+
+                So it may appear like it's pushing vertically — but technically:
+
+                  It’s expanding the line box
+
+                  Not behaving like a block element
+                    */
+        }
+        #a{
+            display:block;
+            /*Now the inline element will behave like block element */
+            border:2px solid red;
+            padding: 20px 20px 30px 30px;
+            /*The next element will now start from new line because now it is block element */
+            
+
+        }
+        #e{
+            display:inline-block;
+            /*new element will start from same line
+            which is property of inline but we can also 
+            change its height,width,top and bottom padding/margin
+            also it will take as much width as it requires. */
+          
+        }
+        #f{
+            display:none;
+            /*This element will be invisible because of display:none */
+            /* also another tag if exist will takes its place after it none*/    
+       }
+       #g{
+        display: none;
+        visibility: hidden;
+       }
+
+
+    </style>
+</head>
+<body>
+    <p id="c">lorem</p>
+    <p id="d">This is block element taking 100% width as you can see from border</p>
+    <a href="1.html">This is inline element and not take 100%</a>
+    <span>   This is span and start just after the a tag bcs a tag also inline tag and span tag also</span>
+    <h2>This is block element and starts from new line</h2>
+
+    <a href="1.html" id="a">This is inline tag but now block</a> <br><br><br><br>
+    <p id="b">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus, cum?</p>
+    <a href="1.html" id="e">This is inline but behave as inline-block</a>
+    <a href="xx">this element will start from same line after inline-block element id="e"</a>
+    <div id="f">
+        this element will
+        become invisible when we
+        set display:none to this element.
+    </div>
+    <p>element after the display:none element 
+        see whether there any gap exist in the display:none element
+    </p>
+
+    <div id="g">
+        now i am also making this element 
+        display none but giving visibility hidden
+        to this element so it will be invisible 
+        but it will take space  even after invisible.
+    </div>
+    <p>
+        now still the id="g" elment invisible but still
+        takes it space
+    </p>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!--
+
+
+Forms:
+
+
+
+
+How to make such type of forms-
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ Please Fill the Form                                                         │
+│                                                                              │
+│ Name        [__________________________]                                     │
+│                                                                              │
+│ Password    [__________________________]                                     │
+│                                                                              │
+│ [ Submit ]   [ Reset ]                                                       │
+│                                                                              │
+│ Message                                                                      │
+│ ┌────────────────────────────────────┐                                       │
+│ │                                    │                                       │
+│ │                                    │                                       │
+│ │                                    │                                       │
+│ │                                    │                                       │
+│ └────────────────────────────────────┘                                       │
+│                                                                              │
+│ Gender     ○ Male    ○ Female                                                │
+│                                                                              │
+│ Select Language   ☐ HTML    ☐ CSS    ☐ JS                                   │
+│                                                                              │
+│ Select strong Point   [ HTML ▼ ]                                             │
+│                                                                              │
+│ Select more           [ HTML ▼ ]                                             │
+│                                                                              │
+│ Select country        [__________________________]                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+ 
+
+
+
+
+
+
+
+
+-->
+
+
+
+
+
+
+<html>
+    <head>
+        <title>
+            Form Introduction
+        </title>
+    </head>
+    <body>
+        <form > <!--  Use this tag to make a form,remoove all others attribute which come with form tag for now only 
+              -->
+            <fieldset><!-- Used to make border writ all labels inside it .-->
+                <legend> Please Fill the Form </legend>  <!-- Use legend tag just after the field tag -->
+
+
+            <label for=""> Name</label> <!-- Use label tag and not use its attribute for now, we use label for making labels like Name ,Rollno. ,etc on the form-->
+            <input type="text"> <!-- Now we use label  tag for Name ,to make a box in font of Name in webpage so taht we can enter the name  we use the input tag with it's attribute, type whos value should be text as name takes only text-->
+            <br><br>
+
+
+
+
+            <label for="">Password</label> <!-- Makning another heading "Password"-->
+            <input type="password"> <!-- now again use input tag to tell what input to be entered in the password label ,attribute value will be password which will hide the password which i am going to enter-->
+            <br><br>
+            <!-- Now we want that the input entered in the label name and password to be submited ,we use input tag again just below above input tag make a button of submit-->
+             <input type="submit">
+             <!-- now if i want to delete the information which i enteed in the 
+              Nmae and Password label , i will make a reset button just after the submit button -->
+              <input type="reset">
+              <!-- Do not give br tag other wise it will go to next line not come adjacent to submit button.-->
+
+            <br> <br>
+
+
+
+
+
+            <!-- Now if i want that user to entered some message inside a box i will use label message and another tag: textarea which will make a box ,it has two attributes no. of columns and no. of rows to decide box size-->
+             <label for="">Message</label> <br> <!-- Here give this break tag it is necessary otherwise overlap-->
+             <textarea name="" id="" cols="30" rows="10"></textarea> <!-- left the attribute id and name empty for now-->
+            <br><br>
+
+
+
+
+            <!--  to make gender label use input tag in which type attribute will take "radio" value --> 
+              <label for="">Gender</label>
+              <input type="radio" name="gender" > <label for=""> Male</label> <input type="radio" name="gender"> <label for="">Female</label>
+              <!-- I use another attribute in both the input tag whih is name attribute which should always be used with radio value[remember] whose value should be same in both or all the input tag which i here use "gender".
+               without the use of name attribute with radio value ,user can select multiple genders at one time which should not be done-->
+              <br><br>
+
+
+
+            <!-- now i will make a label "Select Language " i will give multiple options in which user can  also select multiple answers so here i will not
+             use radio i will use "checkbox"-->
+             <label for="">Select Language</label> <input type="checkbox"> <label for="">HTML</label> <input type="checkbox" > <label for="">CSS</label> <input type="checkbox" > <label for="">JS</label>
+             <!--  Here this line will not work:
+               <label for="">Select Language</label> <input type="checkbox" name="select Language"> <label for="">HTML</label> <input type="checkbox" name="select Language"> <label for="">CSS</label> <input type="checkbox" name="select Language"> <label for="">JS</label>  -->
+            <br><br><br>
+
+
+
+
+            <!-- Now how to make a label through which we can do like this=  -->
+            <label for="">Select strong Point</label>
+            <select name="" id="">
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">js</option>
+                <option value="">Bootstrap</option>
+            </select>
+            <br><br>
+
+
+
+
+
+        <!-- Now to show even option in above concept use this -->
+         <label for="">Select more</label>
+         <select name="" id="">
+            <optgroup label="Frontend :">
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">js</option>
+                <option value="">Bootstrap</option>
+
+            </optgroup>
+            <optgroup label="Backend :">
+                <option value="">PHP</option>
+                <option value="">Python</option>
+            </optgroup>
+         </select>
+         <br><br>
+
+
+
+
+
+
+
+         <!-- Now how to make a label in which you type any country name and when you type first letter like I of India then all countries with I starting comes-->
+          <label for="">Select country</label> 
+          <input list="countries">
+          <datalist id="countries">    <!-- here id attribute of datalist tag should be same which i use in input tag list attribute-->
+            <option value="India"></option> <!-- When we use select tag like above label " Select more" we write option between opening and closing tag of option tag but when we use datalist tag like here then we will write option inside value attribute of option tag -->
+            <option value="America"></option>
+            <option value="Italy"></option>
+            <option value="Iraq"></option>
+
+          </datalist> 
+          <br> <br>
+
+
+          
+          
+
+            </fieldset>
+
+        </form>
+    </body>
+</html>

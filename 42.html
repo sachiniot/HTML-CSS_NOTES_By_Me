@@ -1,0 +1,125 @@
+<!--   MARGIN
+   
+
+What is Margin?
+• Margin is the space OUTSIDE an HTML element
+• It creates distance between elements
+• Margin is transparent (no background color)
+• Used to control spacing around elements
+
+Margin with ONE Value
+
+Syntax:
+margin: 20px;
+
+Meaning:
+• Applies same margin on all sides
+
+Equivalent to:
+margin-top: 20px;
+margin-right: 20px;
+margin-bottom: 20px;
+margin-left: 20px;
+
+
+Margin with TWO Values
+
+Syntax:
+margin: 10px 20px;
+
+Meaning:
+• First value → Top & Bottom
+• Second value → Left & Right
+
+Equivalent to:
+margin-top: 10px;
+margin-bottom: 10px;
+margin-left: 20px;
+margin-right: 20px;
+
+Margin with THREE Values
+
+Syntax:
+margin: 10px 20px 30px;
+
+Meaning:
+• First value  → Top
+• Second value → Left & Right
+• Third value  → Bottom
+
+Equivalent to:
+margin-top: 10px;
+margin-left: 20px;
+margin-right: 20px;
+margin-bottom: 30px;
+
+
+
+
+
+Margin with FOUR Values
+
+Syntax:
+margin: 10px 20px 30px 40px;
+
+Meaning (Clockwise):
+• Top    → 10px
+• Right  → 20px
+• Bottom → 30px
+• Left   → 40px
+
+Equivalent to:
+margin-top: 10px;
+margin-right: 20px;
+margin-bottom: 30px;
+margin-left: 40px;
+
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARGIB</title>
+    <style>
+        #a{
+            color: burlywood;
+            background-color: aqua;
+            border:5px solid red;
+            padding:20px;
+            margin: 50px;  /* Give gap between heading and paragraph from all side*/
+
+        }
+        #b{
+            color:brown;
+            background-color: blanchedalmond;
+            border:3px dashed blue;
+            margin-top:50px;
+            margin-left: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="a">HTML</h1>
+    <pre><p id="b">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+         Animi provident alias, obcaecati aperiam ipsa eos aliq
+         uam aspernatur nesciunt veritatis voluptates.
+    </p></pre>
+
+        <pre><p id="c">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+         Animi provident alias, obcaecati aperiam ipsa eos aliq
+         uam aspernatur nesciunt veritatis voluptates.
+    </p></pre>
+
+        <pre><p id="d">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+         Animi provident alias, obcaecati aperiam ipsa eos aliq
+         uam aspernatur nesciunt veritatis voluptates.
+    </p></pre>
+</body>
+</html>

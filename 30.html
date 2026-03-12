@@ -1,0 +1,174 @@
+<!--   
+   
+Method to apply css  :      
+
+CSS Types: Inline CSS, Internal CSS, External CSS –
+
+
+
+1) Inline CSS
+
+What is Inline CSS?
+• CSS written directly inside an HTML tag
+• Uses the style attribute
+• Affects only that specific element
+
+Syntax:
+<tag style="property:value;">
+
+Example:
+applying css to only h1 heading tag:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline CSS, Internal CSS, External CSS</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1 style="color: black; background-color: aqua; border: 5px solid white;">HTML</h1>
+</body>
+</html>
+
+
+
+
+
+Advantages:
+• Quick styling
+• Useful for testing
+
+Disadvantages:
+• Not reusable
+• Makes HTML messy
+• Not recommended for large projects
+
+
+
+2) Internal CSS
+
+What is Internal CSS?
+• CSS written inside <style> tag
+• Written in the <head> section
+• Styles apply to the whole page
+
+Syntax:
+<head>
+    <style>
+        selector {
+            property: value;
+        }
+    </style>
+</head>
+
+Example: Applying css to whole paragraph tags in webpage:
+<head>
+<style>
+    p {
+        color: blue;
+        font-size: 16px;
+    }
+</style>
+</head>
+
+Example: Applying css to whole webpage:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline CSS, Internal CSS, External CSS</title>
+    <style>
+        body{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML</h1>
+</body>
+</html>
+
+
+Advantages:
+• Styles entire page
+• Better than inline CSS
+
+Disadvantages:
+• Not reusable across multiple pages
+
+
+
+3) External CSS
+
+What is External CSS?
+• CSS written in a separate .css file
+• Linked using <link> tag
+• Best and most professional method
+
+Syntax:
+<link rel="stylesheet" href="style.css">
+
+Example:
+
+HTML File:
+<link rel="stylesheet" href="style.css">
+
+CSS File (style.css):
+p {
+    color: green;
+    font-size: 16px;
+}
+
+Advantages:
+• Reusable
+• Clean HTML
+• Easy maintenance
+• Best for large websites
+
+Disadvantages:
+• Requires extra file
+
+
+
+Difference Summary
+
+Inline CSS:
+• Written inside tag
+• Affects single element
+
+Internal CSS:
+• Written inside <style>
+• Affects one page
+
+External CSS:
+• Written in .css file
+• Affects multiple pages
+
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline CSS, Internal CSS, External CSS</title>
+    <style>
+        body{
+            background-color: aquamarine; /* internal CSS*/
+        }
+
+    </style>
+</head>
+<body>
+    <h1 style="color: black; background-color:rgb(178, 141, 212); border: 5px solid white;">HTML</h1>  <!-- Inline CSS-->
+</body>
+</html>

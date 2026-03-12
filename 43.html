@@ -1,0 +1,136 @@
+<!--     CSS Height and Width
+
+
+What is Width?
+• Width defines how wide an element is
+• Applied using the CSS width property
+• Mostly used with block elements like <div>
+
+    Default Width of <div>
+• By default, a <div> takes 100% width of its parent container
+• No width property is needed for full width
+Syntax:
+div {
+    width: value;
+}
+
+
+
+Width Using px (Pixels)
+
+What is px?
+• px is an absolute unit
+• Fixed size that does not change with screen size
+
+Example:
+div {
+    width: 300px;
+}
+
+Result:
+• Div width is always 300 pixels
+• Same on mobile, tablet, and desktop.Instead a slider will appear if small screen to scroll horizontal while the
+slider disapper when full screen like in desktop.
+
+
+
+
+
+
+
+
+Width Using % (Percentage)
+
+What is %?
+• % is a relative unit
+• Width depends on parent element's width
+
+Example:
+div {
+    width: 50%;
+}
+
+Result:
+• Div takes 50% width of its parent
+• Width changes with screen size .horizontal slider will not appear on smalled mobile scrren instead the whole div tag content will start smaller as you small 
+the screen size.
+
+
+
+Similiar for the height:::::::::::::::::
+
+do not use pre tag here other wise blunder ho jaega.
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Height and Width</title>
+    <style>
+        #a {border: solid;
+            width: 50%;
+        }
+
+        #b {
+            border: solid;
+            width: 20%;
+        }
+        #c{
+            height:20px;
+            border:solid;
+        }
+        #d{
+            height:30%;
+            border:dashed;
+        }
+    </style>
+</head>
+
+<body>
+    
+<div>
+            <h1>HTML</h1>
+        <p id="a">Lorem ipsum dolor sit amet consectetur Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+         adipisicing elit. Ullam illum incidunt suntLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          explicabo? Suscipit asperiores placeat iustLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          o tempore ipsum, est et sunt quis consequunturLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+           ad labore nesciunt. Labore, ipsa sed!</p>
+   
+
+    <br><br>
+
+        <h1>CSS</h1>
+        <p id="b">
+        Lorem ipsum dolor sit amet, consectetur adipisicingLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+         elit. Dolores doloremque libero aliquam! VoluptatemLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          nihil fugit sunt excepturi beatae consectetur, nisLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          i omnis distinctio quae veritatis delectus, modi iLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          ncidunt! Atque, delectus cupiditate!
+    </p>
+
+        <h1>HTML</h1>
+        <p id="c">Lorem ipsum dolor sit amet consectetur Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+         adipisicing elit. Ullam illum incidunt suntLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          explicabo? Suscipit asperiores placeat iustLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          o tempore ipsum, est et sunt quis consequunturLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+           ad labore nesciunt. Labore, ipsa sed!</p>
+   
+
+    <br><br>
+
+        <h1>CSS</h1>
+        <p id="d">
+        Lorem ipsum dolor sit amet, consectetur adipisicingLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+         elit. Dolores doloremque libero aliquam! VoluptatemLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          nihil fugit sunt excepturi beatae consectetur, nisLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          i omnis distinctio quae veritatis delectus, modi iLorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, deserunt!
+          ncidunt! Atque, delectus cupiditate!
+    </p>
+</div>
+
+</body>
+
+</html>

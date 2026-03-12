@@ -1,0 +1,35 @@
+<!--     
+     
+Linking External Css file to this html file:
+ just make another file with extension '.css' now write only the part in which you want to apply css in the CSS file.
+ now come in html file ,then use link tag inside the head tag and give the file name of the css file to the link tag.
+ you will see that css will applied to that particular section in the webpage.
+
+Q. what will happen if i use all methods of css ie internal,inline and external to a same tag ?
+Ans: webbrowser will chose the inline css bcs it comes last(in body tag) while external and internal css are declared in head tag
+which is at begining and html browser choose the last thing not the begining thing.
+
+-->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>External CSS file linking</title>
+    <link rel="stylesheet" href="CSS/I.css"> <!-- External CSS-->
+ </head>
+ <body>
+    <h1>HTML</h1>
+    <p>HTML is a tag language used to make webpages <br> on the webbrowser easily.</p>
+    <br> <h2 style="text-align: center;">CSS</h2>
+    <br><br>
+    <div>
+        <form action="">
+            <fieldset>
+                <label for="">Name</label>
+                <input type="text">
+            </fieldset>
+        </form>
+    </div>
+ </body>
+ </html>

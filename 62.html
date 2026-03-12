@@ -1,0 +1,143 @@
+<!--CSS Variables - var()
+
+
+
+
+CSS Variables – var() – Notes
+
+--------------------------------------------------
+What are CSS Variables?
+
+• CSS Variables, also called CSS Custom Properties,
+  allow you to store values in a reusable way.
+• They make CSS easier to maintain and change.
+• Defined with --variable-name
+• Accessed with var(--variable-name)
+
+--------------------------------------------------
+Syntax:
+
+/* Define a variable */
+:root {
+    --main-color: blue;
+    --font-size: 16px;
+}
+
+/* Use a variable */
+p {
+    color: var(--main-color);
+    font-size: var(--font-size);
+}
+
+--------------------------------------------------
+Where to Define Variables
+
+• :root selector – global variable
+  Example: accessible anywhere
+• Inside a specific class – local variable
+  Example: accessible only inside that class
+
+Example:
+
+:root {
+    --primary-color: #3498db; /* global variable */
+}
+
+.card {
+    --card-padding: 20px;     /* local variable */
+    padding: var(--card-padding);
+    background-color: var(--primary-color);
+}
+
+--------------------------------------------------
+Using Fallback Values
+
+• You can provide a fallback in case variable is missing
+
+Example:
+
+p {
+    color: var(--text-color, black);
+}
+
+Explanation:
+• If --text-color is not defined, black will be used
+
+--------------------------------------------------
+Example: Complete Usage
+
+:root {
+    --main-bg-color: lightblue;
+    --text-color: darkblue;
+    --heading-font-size: 24px;
+}
+
+body {
+    background-color: var(--main-bg-color);
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+h1 {
+    font-size: var(--heading-font-size);
+}
+
+--------------------------------------------------
+Advantages of CSS Variables
+
+• Reusable across multiple selectors
+• Easy to update – change in one place
+• Can be used in media queries
+• Supports dynamic theming (dark/light mode)
+
+--------------------------------------------------
+Important Notes
+
+• Variables are case-sensitive
+• Start with double hyphen: --
+• Use var() to access
+• Can be global (:root) or local (inside a class)
+• Can use fallback values
+
+--------------------------------------------------
+Example: Dynamic Theme
+
+:root {
+    --bg-color: white;
+    --text-color: black;
+}
+
+body.dark-mode {
+    --bg-color: black;
+    --text-color: white;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+--------------------------------------------------
+Exam One-Line Answer
+
+CSS variables are custom properties defined with --name
+and accessed using var(--name) for reusability and maintainability.
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables - var()</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!--CSS Font Property
+
+CSS Generic Fonts & Font Families – Notes
+
+
+
+What is font-family?
+• font-family is a CSS property
+• It defines the font of text
+• It can contain multiple font names
+• Browser uses the first available font
+
+
+Syntax:
+font-family: font1, font2, generic-family;
+
+
+What are Generic Fonts?
+• Generic fonts are default font categories
+• They act as a fallback option
+• Used at the end of font-family list
+
+Generic-fonts contains 5 main categories each category has its own  types and each type of same genericfonts 
+has same characteristic but different design and name.
+
+
+Why we use Genric-Font?
+1 For Fallback Support
+
+• Not all computers have the same fonts installed
+• If the first font is not available,
+  the browser uses another font of same the generic font category which also look
+  similar to the fitst font
+
+Example:
+font-family: Arial, sans-serif;
+
+If Arial is not available →
+Browser uses any available sans-serif font
+
+
+Main Generic Font Families
+1) serif
+
+• Letters have small decorative lines (strokes)
+• Traditional and formal look
+
+Common Serif Fonts:
+• Times New Roman
+• Georgia
+• Garamond
+
+Example:
+p {
+    font-family: "Times New Roman", serif;
+}
+
+2) sans-serif
+
+• No decorative strokes
+• Clean and modern look
+
+Common Sans-Serif Fonts:
+• Arial
+• Helvetica
+• Verdana
+
+Example:
+p {
+    font-family: Arial, sans-serif;
+}
+
+
+3) monospace
+
+• All letters have equal width
+• Used for coding style text
+
+Common Monospace Fonts:
+• Courier New
+• Consolas
+
+Example:
+p {
+    font-family: "Courier New", monospace;
+}
+
+
+
+4) cursive
+
+• Looks like handwriting
+• Stylish and decorative
+
+Common Cursive Fonts:
+• Brush Script
+• Comic Sans MS
+
+Example:
+p {
+    font-family: cursive;
+}
+
+
+
+5) fantasy
+
+• Decorative fonts
+• Used for special designs
+
+Example:
+p {
+    font-family: fantasy;
+}
+
+
+Why Use Generic Fonts?
+
+• Ensures text always displays
+• Acts as fallback
+• Improves compatibility
+
+Font Fallback Example
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+Meaning:
+• Try Arial
+• If not available → Helvetica
+• If not available → any sans-serif font
+
+
+Important Exam Points
+
+• Always end font-family with a generic font
+• Generic fonts are fallback options
+• Five main generic families:
+  serif, sans-serif, monospace, cursive, fantasy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a{
+            font-family: Arial;
+             }
+        #b{
+            font-family: Impact;
+        }
+        #c{
+            font-family: 'Courier New', Courier, monospace;
+            /*Those fonts whose names are of more than one word are written inside the double quotes*/
+            /* Single word font name are written without quotes*/
+            /* By default font is "Times New Roman"*/
+
+        }
+        #d{
+            /* We give multiple font names in order of preference such that if in any one
+            browser first font is not available, it will try the next one in the list of fonts*/
+            font-family: Arial, Helvetica, sans-serif;
+            /* if arial not found in the browser, it will try Helvetica and so on*/
+            /* if you want that your users view whatever font given by
+            you in code also visible to them then use web-safe fonts which 
+            are the names of different fonts that are available in most browsers*/
+            /* web-safe fonts are Arial Verdana Tahoma Geneva etc*/
+
+        }
+        #e{
+
+        }
+    </style>
+</head>
+<body>
+    <h1 id="a">HTML</h1>
+    <p id="b">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed voluptas voluptate doloribus quae ipsum repellat perferendis iusto eligendi natus! Vitae magni, aliquam autem ipsam perspiciatis molestiae, temporibus tempora blanditiis placeat iste animi odit quod esse facilis? Necessitatibus, consequatur vitae. Mollitia quo quaerat, aspernatur beatae non tempore eaque veritatis aliquam, architecto laudantium consequatur! Id, inventore, totam quibusdam rem fugit itaque quis ullam laborum sunt cupiditate vel officia. Nobis earum, tempora est asperiores alias autem exercitationem ipsa repudiandae nemo recusandae iure in cupiditate repellendus ad inventore hic quod velit voluptates facilis quibusdam dolorem quas. Illum aspernatur magni pariatur consequuntur repellat dolore perspiciatis!
+
+    </p>
+    <h2 id="c">CSS</h2>
+    <p id="d">Lorem ipsum dolor sit amet, consectetur adipisicing elit. In, voluptatum consequuntur. Quia magni beatae commodi nobis dolor debitis optio, dolores corrupti ut eius officiis minima ipsam ab at inventore sed. Explicabo perspiciatis porro ea doloremque labore quas odio magni error beatae, non reprehenderit maiores velit est eius, totam qui delectus. Corrupti dolorem, sit harum, aperiam atque voluptate impedit deleniti maiores tempora nostrum ipsa accusamus fugiat incidunt reiciendis facilis quod fugit necessitatibus molestias officia. Consectetur quas odit id repellat quia enim rerum exercitationem ab, doloribus odio amet dicta maiores dolor quaerat ipsa nostrum debitis asperiores nulla expedita tempora et, sint mollitia!
+
+    </p>
+    <h1 id="e">JS</h1>
+    <br><br>
+    <h1 id="f">CSS</h1>
+
+    <h1 id="g">JSSSSSSSS</h1> 
+    
+</body>
+</html>

@@ -1,0 +1,217 @@
+
+<!-- 
+ 
+HTML Page Layout Elements (Semantic Tags)
+
+They tell about different sections of a webpage in website.
+
+ 
+What are Semantic Elements?
+• Semantic elements clearly describe their meaning
+• They tell both browser and developer what content they contain
+• Improve SEO, accessibility, and code readability
+
+1) <header> Tag  //HEADER SECTION(TOPMOST)
+
+What is <header>?
+• <header> represents the top section of a webpage
+• It usually appears at the beginning of a page or section
+
+Used For:
+• Website name or logo
+• Heading or title
+• Search box
+• Navigation links
+
+Important Points:
+• Can be used multiple times
+• Can be inside <body>, <section>, or <article>
+
+Example:
+<header>
+    <h1>My Website</h1>
+</header>
+
+
+
+2) <nav> Tag (Navigation Bar)   //NAVIGATION SECTION(MOSTLY INSIDE HEADER SECTION AND CONTAINS THE BUTTONS TO MOVE TO OTHER WEBPAGE)
+
+What is <nav>?
+• <nav> is used to define navigation links
+• It helps users move between pages or sections
+
+Used For:
+• Menu bar
+• Main navigation links
+• Page navigation
+
+Important Points:
+• Should contain major links only
+• Improves accessibility for screen readers
+
+Example:
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+
+NOTE-------- navigation section is written inside the Header section.
+
+3) <main> Tag (Mainbar / Main Content)   // MAIN SECTION (CONTAINS MAIN BODY OF A WEBPAGE)
+
+What is <main>?
+• <main> holds the main content of the webpage
+• This is the most important content for the user
+
+Used For:
+• Articles
+• Text content
+• Images, videos related to main topic
+
+Important Points:
+• Only ONE <main> tag per page
+• Should not contain header, footer, or sidebar
+
+Example:
+<main>
+    <h2>Welcome</h2>
+    <p>This is the main content of the page.</p>
+</main>
+
+
+
+4) <aside> Tag (Sidebar)      //SIDE SECTION(AT LEFT OR RIGHT SIDE OF WEBPAGE )
+
+What is <aside>?
+• <aside> is used for side content
+• Content is related but not main content
+
+Used For:
+• Sidebar
+• Ads
+• Related links
+• Extra information
+
+Important Points:
+• Can be placed beside <main>
+• Content should be indirectly related
+
+Example:
+<aside>
+    <h3>Related Topics</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+    </ul>
+</aside>
+
+
+5) <footer> Tag   //  FOOTER SECTION(AT LAST OF WEBPAGE ,CONTAINS CONTACT AND EMAIL ADRESS OF THE DEVELPER)
+
+What is <footer>?
+• <footer> represents the bottom section of a webpage
+
+Used For:
+• Copyright information
+• Contact details
+• Extra links
+• Author information
+
+Important Points:
+• Can be used multiple times
+• Appears at bottom of page or section
+
+Example:
+<footer>
+    <p>© 2025 My Website</p>
+</footer>
+
+
+
+
+7. Article Section:
+What is <article> Tag?
+• <article> is a semantic HTML5 element
+• It represents independent, self-contained content
+• The content can stand alone and make sense by itself
+Used For:
+• Blog posts
+• News articles
+• Forum posts
+• Comments
+• Product cards
+• Any content that can be reused or shared
+
+Basic Syntax:
+
+<article>
+    Content here
+</article>
+
+
+
+
+EXAMPLE OF SUCH WEBPAGE:-
+
+
++--------------------------------------------------+
+|                     HEADER                       |
+|        (Website Name / Logo / Title)             |
+|                 <header>                         |
++--------------------------------------------------+
+
++--------------------------------------------------+
+|                   NAVIGATION                     |
+|        (Home | About | Contact | Menu)           |
+|                    <nav>                         |
++--------------------------------------------------+
+
++---------------------------+----------------------+
+|                           |                      |
+|        MAIN CONTENT       |       SIDEBAR        |
+|        (Articles,         |   (Ads, Links,       |
+|         Text, Images)     |    Extra Info)       |
+|           <main>          |        <aside>       |
+|                           |                      |
++---------------------------+----------------------+
+
++--------------------------------------------------+
+|                     FOOTER                       |
+|      (Copyright | Contact | Links | Credits)     |
+|                    <footer>                      |
++--------------------------------------------------+
+
+
+Basic example is:-
+-->
+
+<html>
+    <head><title>Layout Or Sementic tags</title></head>
+    <body>
+        <header>
+            <br id="Sachin saxena">
+        <nav>
+            <a href="22.HTML"><img src="bird-6916_256.gif" alt="" width="20%"></a>
+            <a href="first.html">Home</a>&nbsp;&nbsp;&nbsp;
+            <a href="second.html">About us</a>&nbsp;&nbsp;&nbsp;
+            <a href="third.html">Contact us</a>&nbsp;&nbsp;&nbsp;
+
+        </nav>
+        </header>
+        <aside>
+
+        </aside>
+        <article>
+
+        </article>
+        <main>
+
+        </main>
+        <details>
+            <summary>HTML</summary>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita, eveniet. Temporibus quae vitae velit nihil laudantium consequuntur explicabo voluptatum laborum quidem hic ea nisi cupiditate dolores, numquam rerum tempora? Aliquam.</p>
+        </details>
+    </body>
+</html>

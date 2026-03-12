@@ -1,0 +1,1702 @@
+<!--CSS Flexbox-->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+        .flex-container .flex-item {
+            background-color: blueviolet;
+            width: 100px;            
+            height: 100px; 
+            margin: 10px;
+            color: white;
+            text-align: center;
+            line-height: 100px; 
+            /*all boxes will be in different rows
+            bcs div is blck element*/
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+    </div>
+</body>
+</html>
+ -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+        .flex-container .flex-item {
+            background-color: blueviolet;
+            width: 100px;            
+            height: 100px; 
+            margin: 10px;
+            color: white;
+            text-align: center;
+            line-height: 100px; 
+            display: inline-block;
+            /*You can keep them in one row using inline-block*/
+            /*to display them in one row different methods ARE THERE*/
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+    </div>
+</body>
+</html>
+
+ -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+        .flex-container .flex-item {
+            background-color: blueviolet;
+            width: 100px;            
+            height: 100px; 
+            margin: 10px;
+            color: white;
+            text-align: center;
+            line-height: 100px; 
+            float: left;
+            /*We ca also put them in one row using float*/
+
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+    </div>
+</body>
+</html>
+
+ -->
+<!-- 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+        .flex-container{
+            display: flex;
+            /*I can also put them in one row using flex*/
+        }
+        .flex-container .flex-item {
+            background-color: blueviolet;
+            width: 100px;            
+            height: 100px; 
+            margin: 10px;
+            color: white;
+            text-align: center;
+            line-height: 100px; 
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+
+<!--
+Main Differences
+
+display:flex
+• Modern layout system
+• Easy alignment
+• Flexible spacing
+• Best for responsive design
+
+display:inline-block
+• Simple side-by-side layout
+• Limited control over alignment
+
+float:left
+• Designed for text wrapping
+• Can cause layout problems
+• Needs clearfix
+
+--------------------------------------------------
+Simple Comparison Table
+
+Property           Use
+----------------------------------------
+display:flex       Modern flexible layout
+inline-block       Simple horizontal layout
+float:left         Old method / text wrapping
+
+--------------------------------------------------
+Conclusion
+
+display:flex is the most powerful and modern
+method for creating layouts, while inline-block
+and float are older techniques with limitations. 
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--
+CSS FLEXBOX PARENT AND CHILD PROPERTIES
+
+Flexbox works using two parts:
+
+1) Flex Container (Parent Element)
+2) Flex Items (Child Elements)
+
+When we apply display:flex to a parent element, it becomes a flex container
+and all elements inside it become flex items.
+
+Example:
+
+<div class="container">
+    <div class="item">Item1</div>
+    <div class="item">Item2</div>
+    <div class="item">Item3</div>
+</div>
+
+.container{
+    display: flex;
+}
+
+Here:
+.container → Parent (Flex Container)
+.item → Child (Flex Items)
+
+-----------------------------------------------------
+
+FLEXBOX PARENT (CONTAINER) PROPERTIES
+
+These properties control the layout of the children.
+
+1) display
+
+Turns an element into a flex container.
+
+Example:
+
+.container{
+    display: flex;
+}
+
+-----------------------------------------------------
+
+2) flex-direction
+
+Defines the direction of flex items.
+
+Values:
+row (default) → left to right
+row-reverse → right to left
+column → top to bottom
+column-reverse → bottom to top
+
+Example:
+
+.container{
+    display: flex;
+    flex-direction: column;
+}
+
+-----------------------------------------------------
+
+3) flex-wrap
+
+Controls whether items wrap to next line.
+
+Values:
+nowrap (default)
+wrap
+wrap-reverse
+
+Example:
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+-----------------------------------------------------
+
+4) justify-content
+
+Aligns items horizontally (main axis).
+
+Values:
+flex-start
+flex-end
+center
+space-between
+space-around
+space-evenly
+
+Example:
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+-----------------------------------------------------
+
+5) align-items
+
+Aligns items vertically (cross axis).
+
+Values:
+stretch (default)
+flex-start
+flex-end
+center
+baseline
+
+Example:
+
+.container{
+    display: flex;
+    align-items: center;
+}
+
+-----------------------------------------------------
+
+6) align-content
+
+Controls space between rows when items wrap.
+
+Example:
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+-----------------------------------------------------
+
+7) gap
+
+Adds space between flex items.
+
+Example:
+
+.container{
+    display: flex;
+    gap: 20px;
+}
+
+-----------------------------------------------------
+
+FLEXBOX CHILD (ITEM) PROPERTIES
+
+These properties apply to individual flex items.
+
+-----------------------------------------------------
+
+1) order
+
+Controls the order of items.
+
+Example:
+
+.item1{
+    order: 2;
+}
+
+.item2{
+    order: 1;
+}
+
+Item2 will appear before Item1.
+
+-----------------------------------------------------
+
+2) flex-grow
+
+Defines how much the item should grow compared to others.
+
+Example:
+
+.item{
+    flex-grow: 1;
+}
+
+-----------------------------------------------------
+
+3) flex-shrink
+
+Defines how much the item should shrink.
+
+Example:
+
+.item{
+    flex-shrink: 1;
+}
+
+-----------------------------------------------------
+
+4) flex-basis
+
+Defines the initial size of a flex item.
+
+Example:
+
+.item{
+    flex-basis: 200px;
+}
+
+-----------------------------------------------------
+
+5) flex (shorthand property)
+
+Combines flex-grow, flex-shrink, and flex-basis.
+
+Example:
+
+.item{
+    flex: 1 1 200px;
+}
+
+-----------------------------------------------------
+
+6) align-self
+
+Overrides align-items for a single item.
+
+Values:
+auto
+flex-start
+flex-end
+center
+stretch
+
+Example:
+
+.item{
+    align-self: flex-end;
+}
+
+-----------------------------------------------------
+
+Summary
+
+Parent (Flex Container) Properties:
+display
+flex-direction
+flex-wrap
+justify-content
+align-items
+align-content
+gap
+
+Child (Flex Item) Properties:
+order
+flex-grow
+flex-shrink
+flex-basis
+flex
+align-self
+
+
+
+
+
+-->
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            flex-direction: column;   /*By default row is value*/
+            /*Both are written inside the parent*/
+            /* All the properties of flex-box parent will work when 
+            there is written display: flex in parent.
+            
+            */
+            
+            
+        }
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+    </div>
+</body>
+</html>
+ -->
+
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            flex-direction: column;   /*By default row is value*/
+            /*Both are written inside the parent*/
+            /* All the properties of flex-box parent will work when 
+            there is written display: flex in parent.
+            
+            */
+
+            flex-wrap:wrap;
+            /*By default flex-wrap has no wrap property whcih will make the boxes out the 
+            .flex-container  
+            
+            
+            */
+            
+            
+        }
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+        <div class="flex-item flex-item5">5</div>
+        <div class="flex-item flex-item6">6</div>
+        <div class="flex-item flex-item7">7</div>
+        <div class="flex-item flex-item8">8</div>
+
+    </div>
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            flex-direction: column;   /*By default row is value*/
+            /*Both are written inside the parent*/
+            /* All the properties of flex-box parent will work when 
+            there is written display: flex in parent.
+            
+            */
+
+            flex-wrap:wrap-reverse;
+  
+            
+            
+        }
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+        <div class="flex-item flex-item5">5</div>
+        <div class="flex-item flex-item6">6</div>
+        <div class="flex-item flex-item7">7</div>
+        <div class="flex-item flex-item8">8</div>
+
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            justify-content: flex-end;
+            /*By default is flex-start
+            other are flex-center */
+
+            
+        }
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+
+
+
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+<!--  
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            justify-content: flex-end;
+            /*By default is flex-start
+            other are flex-center,space-around,space-evenly
+            ,space-betweeen,etc
+            apply them and see the effect. 
+             */
+
+            
+        }
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+
+
+
+    </div>
+</body>
+</html> -->
+
+
+<!--  
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            align-items:baseline;
+            /* try other values also....*/
+
+            
+        }
+        .flex-item2{
+            font-size: 80px;;
+        }
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+
+
+
+    </div>
+</body>
+</html>
+ -->
+
+
+<!--
+ 
+JUSTIFY-CONTENT vs ALIGN-ITEMS (Flexbox Notes)
+
+In Flexbox there are two axes:
+
+1) Main Axis
+2) Cross Axis
+
+The direction of the main axis depends on the flex-direction.
+
+-----------------------------------------------------
+
+FLEX-DIRECTION AND AXES
+
+1) flex-direction: row (default)
+
+Main Axis  → Horizontal (X-axis)
+Cross Axis → Vertical (Y-axis)
+
+So:
+
+justify-content → works on X-axis
+align-items     → works on Y-axis
+
+Example:
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;   /* horizontal alignment */
+    align-items: center;       /* vertical alignment */
+}
+
+-----------------------------------------------------
+
+2) flex-direction: column
+
+Main Axis  → Vertical (Y-axis)
+Cross Axis → Horizontal (X-axis)
+
+So:
+
+justify-content → works on Y-axis
+align-items     → works on X-axis
+
+Example:
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical alignment */
+    align-items: center;       /* horizontal alignment */
+}
+
+-----------------------------------------------------
+
+JUSTIFY-CONTENT
+
+• Aligns flex items along the MAIN AXIS
+• Direction depends on flex-direction
+
+Common Values:
+flex-start
+flex-end
+center
+space-between
+space-around
+space-evenly
+
+Example:
+
+.container{
+    display:flex;
+    justify-content:center;
+}
+
+-----------------------------------------------------
+
+ALIGN-ITEMS
+
+• Aligns flex items along the CROSS AXIS
+
+Common Values:
+stretch
+flex-start
+flex-end
+center
+baseline
+
+Example:
+
+.container{
+    display:flex;
+    align-items:center;
+}
+
+-----------------------------------------------------
+
+IMPORTANT RULE TO REMEMBER
+
+justify-content → MAIN AXIS
+align-items     → CROSS AXIS
+
+Main axis changes with flex-direction.
+
+-----------------------------------------------------
+
+QUICK MEMORY TRICK
+
+Row  → justify = horizontal
+Column → justify = vertical
+
+
+
+
+-->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+           /*  flex-wrap: wrap;
+            align-items: center; */
+            /* Agar flex wrap hoga toh align-content kaam nhi
+            krega pr align-items kaam krega*/
+            /* Agar flex not wrap hoga toh baha align-item
+            kaam krega align-content nhi.    */
+
+            align-content: center;
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+        <div class="flex-item flex-item5">5</div>
+        <div class="flex-item flex-item6">6</div>
+        <div class="flex-item flex-item7">7</div>
+        <div class="flex-item flex-item8">8</div>
+
+
+
+    </div>
+</body>
+</html> -->
+
+
+<!-- 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            flex-wrap: wrap;
+            row-gap: 50px;
+
+
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+        <div class="flex-item flex-item5">5</div>
+        <div class="flex-item flex-item6">6</div>
+        <div class="flex-item flex-item7">7</div>
+        <div class="flex-item flex-item8">8</div>
+
+
+
+    </div>
+</body>
+</html>
+ -->
+
+
+
+
+ 
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 50vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+
+            column-gap: 30px;
+            /* Give gap between columns.  */
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+        <div class="flex-item flex-item5">5</div>
+        <div class="flex-item flex-item6">6</div>
+        <div class="flex-item flex-item7">7</div>
+        <div class="flex-item flex-item8">8</div>
+
+
+
+    </div>
+</body>
+</html>
+ -->
+
+
+
+
+<!-- 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+            flex-wrap: wrap;
+            row-gap: 50px;
+            column-gap: 40px;
+
+
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+        <div class="flex-item flex-item5">5</div>
+        <div class="flex-item flex-item6">6</div>
+        <div class="flex-item flex-item7">7</div>
+        <div class="flex-item flex-item8">8</div>
+
+
+
+    </div>
+</body>
+</html> -->
+
+
+
+
+
+
+
+<!--                                             flex child properties                          -->
+
+
+
+
+<!-- 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+
+
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+            flex-grow: 1;
+            /* flex-grow by default 0 hoti hai 
+            pr agar 1 ho jaye toh iska matlab hai ki yaha saare div
+            ek zaise width ke ho jaenge aur apni present row ki 100% width yani present
+            row ko fully cover kr lenge
+            isi kisi personal tag ke liye bhi use kr sakte hai */
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+
+
+
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+
+
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+
+        }
+        .flex-item2{
+            flex-grow: 1;
+            /* Agar mai chahata hu 2 ke alawa sab apni by default
+            width pr rahe aur zo extra space pahele bach rahi thi present row me 
+            bo sirf 2 use kre .......
+            naki koi aur element isliye 2 ki width zayada ho jaegi taki bo 
+            extra left space use kr sake aur present row ko fully utilize kre*/
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+
+
+
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+
+
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+
+        }
+        .flex-item2{
+            flex-grow: 1;
+            
+        }
+        .flex-item3{
+            flex-grow: 3;
+        }
+        .flex-item4{
+            flex-grow:4;
+        }
+
+        /* It means that present row width will be fully utilized
+        while the ratio of width of box1: box2: box3: box4 will be
+        1: 2: 3: 4           */
+
+
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+
+
+
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+ <!-- fflex-shrink is just opposite to flex-grow
+  it gives the ration to each div and then those div size decreases 
+  in the exact ratio which given in flx-shrink when we decrease the size
+  of screen
+  i.e. div size will decreae as the screen size in the ration given in 
+  flex-shrink-->
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+
+
+            
+        }
+
+        .flex-item{
+            width:200px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+
+        }
+        .flex-item2{
+            flex-shrink: 1;            
+            /* By default flex-shrink value is 1*/
+        }
+        .flex-item3{
+            flex-shrink: 2;
+            
+        }
+        .flex-item4{
+            flex-shrink: 3;
+        }
+        /* Now decrease the size of the screen and see the ratio in which
+        all the div get decreases*/
+
+
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+
+
+
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+
+
+            
+        }
+
+        .flex-item{
+            width:100px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+
+        }
+        .flex-item2{
+            
+            
+        }
+        .flex-item3{
+            flex-basis: 300px;
+        }
+        .flex-item4{
+            
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+
+
+
+    </div>
+</body>
+</html>
+ -->
+
+
+
+
+
+
+
+
+
+<!--
+ flex is conbimation of all three : flex-grow,flex-shrink and flex-basis.
+           flex: value of flex-grow     value of flex-shrink    value of flex-basis
+
+
+-->
+
+
+
+
+
+
+
+<!-- 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+
+
+            
+        }
+
+        .flex-item{
+            width:200px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+
+        }
+        .flex-item2{
+            flex-shrink: 1;            
+            
+        }
+        .flex-item3{
+            align-self: center;
+            /* if you want to align any specific div left,right or center 
+            without disturbing others*/
+            
+        }
+        .flex-item4{
+            
+        }
+    
+
+
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+
+
+
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+
+        .flex-container{
+            background-color: blueviolet;
+            width: 80%;           
+            height: 90vh; 
+            margin: 20px auto 0;
+            color: rgb(230, 51, 51);
+            display: flex;
+
+
+            
+        }
+
+        .flex-item{
+            width:200px;
+            height: 100px;
+            background-color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border: 1px solid white;
+            margin-bottom: 10px;
+
+        }
+        .flex-item2{
+            order:4            
+            
+        }
+        .flex-item3{
+            order: 0;
+            
+        }
+        .flex-item4{
+            order: 2;
+        }
+        /* order me hum kahete hai ki kaunsa div pahele ayega
+        zitni order ki vale kam hogi bohi div utna hi pahele ayega
+        div 1 ( by default) and div 3 */
+    
+
+
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item flex-item1">1</div>
+        <div class="flex-item flex-item2">2</div>
+        <div class="flex-item flex-item3">3</div>
+        <div class="flex-item flex-item4">4</div>
+
+
+
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

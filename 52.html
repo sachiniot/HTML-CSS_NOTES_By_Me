@@ -1,0 +1,156 @@
+<!--
+
+                            CSS Box Shadow Effect 
+
+
+
+values given to box shadow has same concept of left-right and top-bottom with
+positive-negative effect .
+
+
+
+
+
+
+
+
+
+
+-->
+                            <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #j{
+            width: 200px;
+            height: 300px;
+            background-color: aqua;
+            color: brown;
+            box-sizing: border-box;
+            overflow:scroll ;
+            box-shadow: 4px 0 red;/* only right side shadow*/
+            /* similiarly we can give shadow to top,bottom
+            left right and mix shadow also just like we give shadow 
+            to text in previous file*/
+            /*
+            remember:
+            box-shadow: 0 5px red; will give bottom shadow not up shadowjust like in 
+            text-shadow effect in previous file*/
+
+        }
+        #i{
+            width: 130px;
+            height: 300x;
+            background-color: aqua;
+            color: brown;
+            box-sizing: border-box;
+            
+            box-shadow: 4px 4px 3px 5px red;
+            /* first value is for x axis,second for y axis
+            ,third is for blur of shadow while 
+            fourth value is ki shadow kitni phailni
+            chahiye*/
+
+        }
+        #k{
+            width: 130px;
+            height: 50px;
+            background-color: aqua;
+            color: brown;
+            box-sizing: border-box;
+            box-shadow: 0 0 15px rgb(255, 0, 0) ;
+            /* to give shadow to all direction make x and y axis
+            to be 0 while give some value to blur value*/
+        }
+        #l{
+            width: 200px;
+            height: 300px;
+            background-color: aqua;
+            color: brown;
+            box-sizing: border-box;
+            overflow:scroll;
+            box-shadow: 3px 3px 0 10px rgb(255, 0, 0),
+                        6px 6px 0  18px rgb(145, 30, 253) ;
+            /* when giving double shadow
+            second shadow values should be greater then the 
+            first shadow values otherwise overlap*/                      
+        }
+        #m{
+            width: 200px;
+            height: 550px;
+
+            background-color: aqua;
+            color: brown;
+            box-sizing: border-box;
+            box-shadow: 4px 4px 3px rgb(255, 0, 0) inset ;
+            /*If you want that shadow comes inside the box not outside
+            the box then use inset after values given*/
+            /* But now the case of positive and negative is
+            just opposite :
+            when positive first value then it means left inside the box
+            when negative first value then right inside the boc
+            same for the top and bottosm;*/
+        }
+        #n{
+            width: 130px;
+            height: 500px;
+            background-color: yellow;
+            color: brown;
+            box-sizing: border-box;
+            box-shadow: 2px 2px  rgb(255, 0, 0) inset,
+                        3px 3px 5px green;
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1 id="i">HTML</h1>
+    <p id="j">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro sit obcaecati ut, veniam minus cupiditate,
+        enim laboriosam consequuntur laudantium necessitatibus fuga dolorem! Sapiente necessitatibus, consequuntur eius
+        non quod nobis porro soluta tenetur aliquam sed. Cupiditate itaque perferendis nam eligendi laudantium ratione
+        hic! Quae pariatur similique amet aliquam! Ea tempora porro eveniet? Eveniet itaque enim consequuntur ab
+        suscipit incidunt nulla quod distinctio soluta illum aspernatur cumque debitis non, repellendus veritatis
+        quibusdam aperiam. Quaerat nesciunt eligendi minima! Et odit obcaecati voluptatem totam eius accusamus fuga,
+        perspiciatis amet, similique doloribus iste nemo iusto! Debitis temporibus distinctio libero veniam, est
+        deleniti quia reiciendis eos. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis perferendis
+        deleniti dolore officia iusto vel veritatis consectetur veniam sed sequi fuga eum minus, ducimus, nobis
+        praesentium quisquam dolorum expedita asperiores!</p>
+    <h1 id="k">HTML</h1>
+    <p id="l">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit aut eaque explicabo obcaecati, delectus enim
+        aliquam dolorum, excepturi provident nostrum, pariatur velit facere placeat laboriosam nobis illo quos molestiae
+        a quae reiciendis. Nam possimus quas excepturi omnis doloribus praesentium, atque commodi consequuntur maiores
+        voluptas cum distinctio quisquam repudiandae ipsum quasi minima eius, molestiae officia. Dolorum laborum id illo
+        laudantium ut rerum, alias deleniti harum facere ducimus quos asperiores assumenda. Magni nihil earum, laborum
+        amet est repellat voluptatem labore. Natus perferendis rerum porro. Quisquam aut est, maiores debitis, fugiat
+        autem accusamus deleniti unde similique quis dolor delectus cum aliquid tempore nam!</p>
+    <h1>HTML</h1>
+    <p id="m">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias quo, amet repudiandae asperiores
+        pariatur, placeat fuga est, quos praesentium doloremque officia odio? Dolores, voluptatum explicabo, pariatur
+        obcaecati molestias cupiditate quos mollitia, exercitationem odit ea laborum. Necessitatibus nesciunt magni unde
+        laboriosam repudiandae. Labore illo, inventore minus similique magnam molestias. Minus voluptates repellat
+        libero! Ullam aut optio et illo recusandae nihil cum, incidunt harum adipisci ad quam ratione tenetur itaque
+        vero obcaecati, delectus natus ab autem consequatur officia quibusdam repudiandae? Voluptate, iusto facere?
+        Voluptatum iure autem quam nemo similique, debitis, at culpa esse distinctio molestias adipisci amet, labore
+        exercitationem reprehenderit commodi quasi!</p>
+    <h1>HTML</h1>
+    <p id="n">Lorem ipsum dolor,
+        sit amet consectetur adipisicing elit.
+        Ea asperiores
+
+        amet commodi veritatis officiis consectetur delectus
+        velit aut. Iste, nihil. Dolorum rem assumenda iusto similiqu
+        e aperiam. Consectetur explicabo, quo quam tempore cupidi
+        tate exercitationem accusantium illum odit dolorem f
+        ugit reiciendis perferendis voluptatem officia eum, fug
+        iat sapie nte labore. Fuga, ipsam dicta. Quis?</p>
+
+
+</body>
+
+</html>

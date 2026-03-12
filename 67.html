@@ -1,0 +1,983 @@
+<!--CSS Pseudo Classes Selectors:-
+
+
+type1: link,hover,visited,active,target
+
+type2: first-child,last-child,nth-child(),nth-last-child(),
+first-of-type,last-of-type,nth-of-type(),nth-last-of-type(),
+on;u-child,only-of-child,only-of-type,empty,not(),lang()
+
+type3:focus,checked,disabled,enabled,required,optional,
+in-range,out-of-range,read-only,read-write,
+valid,invalid,default
+
+
+type4:root
+
+
+
+
+-->
+
+
+
+
+
+<!--.....................................................................................................................
+Type1::::::::::::::::::::::::::::::::::::                  -->
+
+<!--Type 1 mostly we covered already except target-->
+
+
+
+
+
+
+
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a:target{
+            background-color: blue;
+            color:white;
+
+        }
+        #b:target{
+            background-color: red;
+            color:white;
+        }
+        /*Now click on hyperlink
+        then that section comes up then at that time
+        that  section color changes*/
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="#a">Home</a></li>
+        <li><a href="#b">About</a></li>
+    </ul>
+    <div id="a">
+        <h2>This is home Section</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis quasi alias ullam ducimus laudantium voluptates repellat repudiandae maxime expedita id laborum nulla et, adipisci eveniet ad reprehenderit quidem magnam perferendis? Quod excepturi tempora aut possimus dicta accusamus eligendi est assumenda distinctio, eveniet libero consectetur voluptas error facere alias sequi fugiat.</p>
+
+    </div>
+    <div id="b">
+        <h2>About</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias numquam, commodi veritatis saepe hic repellat aliquid dolore, atque facilis ab quisquam debitis sequi ullam sapiente, modi fuga dolores quas corporis. Quis eligendi perspiciatis vitae incidunt! Adipisci cum, accusantium, expedita quia ipsum hic voluptate dolores minus, nobis ducimus assumenda ex cupiditate?</p>
+
+    </div>
+
+
+    
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--..........................................................................................................
+Type2::::::::::                                -->
+
+
+
+
+
+
+
+<!--
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:first-child{
+            color:red;
+            /*Agar h1 kisi bhi parent ka pahela child hoga
+            tabhi uska color red hoga*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html> 
+-->
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p:first-child{
+            color:red;
+            /*Agar p kisi bhi parent ka pahela child hoga
+            tabhi uska color red hoga
+            aur kyooki p kisika bhi pahela child nhi hai 
+            toh color red nhi hua
+            poore webpage pr agar koi ek bhi parent
+            asa mil gaya ziska first child p tag hoga
+            tab uss p tag ka color change ho jaega*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html>
+
+ -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:first-child{
+            color:red;
+            /*Agar h1 kisi bhi parent ka pahela child hoga
+            tabhi uska color red hoga*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html>
+
+ -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:last-child{
+            color:red;
+            /*Agar kisi parent ka koi h1 tag uska last
+            child hoga tab applies*/
+            /*yaha pr do ase parents avail hai toh dono ke
+            h1 tag pr applied*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+        <h1>Last Child of div tag</h1>
+    </div>
+    <h1>Last child of Body Tag</h1>
+    
+</body>
+</html>
+ -->
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:nth-child(2){
+            color:red;
+            /*yaha pr uss child ko dhoodega zo apna
+            parent ka 2nd child ho ,
+            yaha pr do ase h1 child hai zo kisi parent
+            ke 2nd child hai.*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    <pre>
+        <h1>Fist child of pre</h1>
+        <h1>second child of pre tag</h1>
+    </pre>
+    
+</body>
+</html>
+ -->
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:nth-child(2n){
+            color:red;
+            /*Ab sirf even index ke jo child hoenge
+            unpr lagega ye */
+            /*Toh yaha pr hum bracket me koi
+            formula bhi de sakte hai*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:nth-last-child(2){
+            color:red;
+            /*Ab last se jo 2nd child hoenge kisi parent
+            ke sirf unpr lagega ye*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+        <h1>Hi</h1>
+        <p>Bye</p>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:first-of-type{
+            color:red;
+            /*Ab isme ye search krega kisi parent tag ko
+            zisme zitne bhi child p tag hai unme se first child p tag jo hai
+            uska color red
+            basically yaha pr hum type batate hai ki iss type ke child 
+            ka jo bhi pahela child ho bo*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:last-of-type{
+            color:red;
+            /*ab zitne bhi child h1 tag honge kisi parent
+            ke unme se last child h1 tag pr work krega*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:nth-of-type(2){
+            color:red;
+            /*ab zitne bhi child h1 tag honge kisi parent
+            ke unme se shuru se 2nd child h1 tag pr work krega*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html>  -->
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1:nth-last-of-type(2){
+            color:red;
+            /*ab zitne bhi child h1 tag honge kisi parent
+            ke unme se last se 2nd child h1 tag pr work krega*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    
+</body>
+</html>  -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p:only-child{
+            color:red;
+            /*asa tag ko dhoodenga jo apne parent ka single child ho 
+            aur to aur p tag ho sirf.*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+
+    </div>
+    <pre>
+        <p>This is only child and moreoveronly  p child of pre tag </p>
+    </pre>
+</body>
+</html> --> 
+
+
+<!-- 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p:only-of-type{
+            color:red;
+            /*asa tag zo p tag ho apne paren ka eklauta p tag ho baaki kitne bhi
+            child ho sakte hai pr p tag eklauta p type ka child ho*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    <pre>
+        <p>Only p tag type child of its parent </p>
+        <h1>Hi</h1>
+    </pre>
+</body>
+</html> --> 
+
+
+
+<!-- 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p:empty{
+            border: 5px solid red;
+            /*zitne bhi child honge unme se ase child ko dhoondega
+            zo empty hoga aur uspr property applied krega
+            like here p tag of pre tag is empty*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p>Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    <pre>
+        <p></p>
+        <h1>Hi</h1>
+    </pre>
+</body>
+</html> -->
+
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p:not(#a){
+            color:red;
+            /*zitne bhi p tag child hai un sab pr color red
+            ho jaye except p tag with "a" as id*/
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>First</h1>
+        <h1>Secod</h1>
+        <h1>Third</h1>
+        <h1>Fourth</h1>
+        <p>First</p>
+        <p id="a">Second</p>
+        <p>Third</p>
+        <p>Fourth</p>
+    </div>
+    <pre>
+        <p>Only p tag type child of its parent </p>
+        <h1>Hi</h1>
+    </pre>
+</body>
+</html> -->
+
+
+
+
+<!-- lang: is used to apply property to only a specific 
+ type of language-->
+
+
+
+
+
+ <!--..........................................................................................................................
+ type3::::::::::::::::::::::::::::::::::              -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:focus{
+            border:5px solid red;
+            outline:none;/*Ny default some outline comes over border when we focus */
+            background-color: rgb(228, 226, 226);
+            /*Ab jab bhi mai kisi input field
+            lo click kroonga border change ho jaega*/
+
+            /*But this focus not works on checkbox and radio
+            it works only on text type input box*/
+        }
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="">
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender"><label for="">Male</label>
+    <input type="radio" name="gender"><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" name="Select"><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:checked{
+            box-shadow: 0 0 0 3px red;
+
+            
+            /*Ab jab bhi mai kisi input field
+            lo click kroonga border change ho jaega*/
+
+
+            /*zaise focus sirf text tpe input pr css dalta hai
+            usi tarah checkbox sirf chackbox aur radio pr
+            css dalta hai*/
+            
+        }
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="">
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender"><label for="">Male</label>
+    <input type="radio" name="gender"><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" name="Select"><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:checked + label{
+            box-shadow: 0 0 0 3px red;
+            color:red;
+            /*asa krne se zis checkbox ya radio ko select
+            krenge uske saath uska label bhi highlight
+            hoga 
+            ye koi selector nhi hai bas advance css hai*/
+            
+            /*Ab jab bhi mai kisi input field
+            lo click kroonga border change ho jaega*/
+
+
+            /*zaise focus sirf text tpe input pr css dalta hai
+            usi tarah checkbox sirf chackbox aur radio pr
+            css dalta hai*/
+            
+        }
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="">
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender"><label for="">Male</label>
+    <input type="radio" name="gender"><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" name="Select"><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+            
+        
+        input:required{
+            border:2px solid red;
+            /*ye unko css krega jo disabled nhi hai input type
+            */
+        }
+        /*Ye feature sirf uspr applied hoga zispr required 
+        lagaya hoga html input me*/
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="" required>
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender" disabled><label for="">Male</label>
+    <input type="radio" name="gender" disabled><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" name="Select"><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+<!--
+Search for input:in-range pseudo selector(very important)
+-->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     
+            
+        
+        input:read-only{
+            border:2px solid red;
+/*Ab ye sirf unpr applied hogi zo read-only hai html me sirf*/
+         }
+
+
+
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="" readonly>
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender" disabled><label for="">Male</label>
+    <input type="radio" name="gender" disabled><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" name="Select"><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:invalid{
+            border:2px solid red;
+            background-color: red;;
+            /*Ab ye sirf un pr applied hoga zo inout field 
+            invalid ho sakti hai zaise:
+            email input field agar galat enter kri without@
+            toh phir red show hoga kyoki bo invalid field ban zaegi phir
+            */
+        }
+            
+        
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="" readonly>
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender" disabled><label for="">Male</label>
+    <input type="radio" name="gender" disabled><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" name="Select"><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:invalid{
+            border:2px solid red;
+            background-color: red;;
+           
+        }
+
+        input:valid{
+            border:2px solid rgb(30, 233, 40);
+            background-color: rgb(0, 255, 213);;
+            /*Ab ye sirf un pr applied hoga zo inout field 
+            valid ho sakti hai zaise:
+            email input field agar sahi enter kri with proper format
+            toh phir green show hoga kyoki bo valid field ban zaegi phir
+            */
+        }
+            
+        
+       
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="" readonly>
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender" disabled><label for="">Male</label>
+    <input type="radio" name="gender" disabled><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" name="Select"><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:default{
+            box-shadow:0 0 0 2px red;
+            /*Ab ye unpr work krega jo checked kre hai by default pahele se hi like radio 
+            and checkbox*/
+        }
+
+    </style>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" name="" id="" readonly>
+    <br><br><br>
+    <label for="">Email</label>
+    <input type="email">
+    <br><br><br>
+    <label for="">Gender</label>
+    <input type="radio" name="gender" checked><label for="">Male</label>
+    <input type="radio" name="gender" ><label for="">Femal</label>
+    <br><br><br>
+    <label for="">Select</label><input type="checkbox" checked><label for="">HTML</label><input type="checkbox" name="Sselect"><label for="">CSS</label>
+    <br><br><br>
+
+</body>
+</html> -->
+
+
+ 
+
+
+ 
+
+
+
+

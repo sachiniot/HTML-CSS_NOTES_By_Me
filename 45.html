@@ -1,0 +1,235 @@
+<!--   CSS Min-Height & Max-Height Property
+   
+What is Height in CSS?
+• Height defines the vertical size of an element
+• Applied mostly to block elements like <div>
+
+
+
+1) min-height Property
+
+What is min-height?
+• Sets the minimum height an element can have
+• Element will not be smaller than this value
+• Height can increase if content is more
+
+Syntax:
+min-height: value;
+
+Example of min-height
+
+div {
+    min-height: 200px;
+}
+
+Result:
+• Div height will be at least 200px
+• If content is small → height = 200px
+• If content is large → height increases
+
+
+
+
+
+
+
+2) max-height Property
+
+What is max-height?
+• Sets the maximum height an element can have
+• Element will not grow beyond this value
+• Extra content can overflow
+
+Syntax:
+max-height: value;
+
+Example of max-height
+
+div {
+    max-height: 300px;
+    overflow: auto;
+}
+
+Result:
+• Div height will not exceed 300px
+• Scrollbar appears if content is more
+
+When to Use max-height?
+• To limit content size
+• For scrollable sections
+• To prevent layout breaking
+
+
+
+
+
+
+
+
+Difference Between height, min-height & max-height
+
+height:
+• Fixed height
+• Content may overflow
+
+min-height:
+• Minimum height
+• Expands if content increases
+
+max-height:
+• Maximum height
+• Stops growing after limit
+
+
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Min-Height & Max-Height Propertyt</title>
+    <style>
+        #a{
+            border:solid red;
+            max-width:400px;
+            height: 200px;
+            /* hEre you can see by fixing the height size the text
+            goes outside the block*/
+        }
+        #b{
+            border:solid green;
+            max-width:400px;
+            min-height: 200px;
+            /* Now if i increas further more text in #b id the 
+            content will not go outside the border
+            instead border heigth will increases.
+            it means minimum heigth 200 px ho sakti hai max se max kitni
+            bhi ho sakti hai uski koi limit nhi hai*/
+
+        }
+        #c{
+            border:solid blue;
+            max-width: 400px;
+            max-height: 200px;
+            /*zayada se zayada height itni hi ho sakti hai isse zayada nhi ,
+            yani ki zaise hi more text add krta rahunga aur ek point ke baad
+            200 px se zayada text add kr deta ho toh fir text outside the 
+            border chala zaega*/
+
+        }
+        #d{
+            border:solid pink;
+            
+            min-height:200px;
+            max-height: 400px;
+            overflow:scroll;
+            /* yaani ki kam se kam height 200px to ho hi aur zayada se zayada 
+            height 400px tak hi ho
+            agar 400px ke baad bhi mai text add krta hoon toh
+            border se bahar chala zaega .
+            lekin agar main yahi overflow property ka use kro toh ek
+            vertical slider aa jaega joki slide hoga tabhi agar text 400
+            px se zayada ka ho zaega nhi toh nhi */
+            /* same overflow max-width and min-width ke lia bhi kaam krega */
+
+        }
+    
+    </style>
+</head>
+
+<body>
+    <h1>Height</h1>
+    <p id="a">
+        Decreas the size of the screen tab to see the effect.
+
+
+
+
+        Lorem ipsum dolor sit amet.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui optio, facilis ipsam ipsa veritatis impedit
+        laudantium dicta placeat. Quam nam voluptas ipsam fugit nesciunt minima, necessitatibus quibusdam. Perferendis
+        maxime repudiandae, cupiditate aliquam distinctio quo ducimus repellat ea inventore necessitatibus culpa autem
+        commodi? Commodi quod, nesciunt itaque esse dignissimos reiciendis dicta fugiat rem quis libero ipsa rerum ex
+        earum repellendus laboriosam provident obcaecati quasi in consequuntur reprehenderit, assumenda iusto minima!
+        Dolorum distinctio explicabo quas voluptates vero aliquid earum natus perferendis numquam nobis ad quae dolore
+        magni eligendi consequatur vitae, non placeat quia. Molestiae soluta sapiente consequatur explicabo et modi. Ut,
+        quis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, assumenda.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, facere?
+        
+    </p>
+    <br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <h1>Min-Height</h1>
+    <p id="b">
+        Decreas the size of the screen tab to see the effect.
+
+
+
+
+        Lorem ipsum dolor sit amet.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui optio, facilis ipsam ipsa veritatis impedit
+        laudantium dicta placeat. Quam nam voluptas ipsam fugit nesciunt minima, necessitatibus quibusdam. Perferendis
+        maxime repudiandae, cupiditate aliquam distinctio quo ducimus repellat ea inventore necessitatibus culpa autem
+        commodi? Commodi quod, nesciunt itaque esse dignissimos reiciendis dicta fugiat rem quis libero ipsa rerum ex
+        earum repellendus laboriosam provident obcaecati quasi in consequuntur reprehenderit, assumenda iusto minima!
+        Dolorum distinctio explicabo quas voluptates vero aliquid earum natus perferendis numquam nobis ad quae dolore
+        magni eligendi consequatur vitae, non placeat quia. Molestiae soluta sapiente consequatur explicabo et modi. Ut,
+        quis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, assumenda.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, facere?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quae alias provident illum culpa in. Itaque neque, maxime ea, temporibus ad delectus assumenda dolorem est commodi perferendis id eius nostrum nisi, voluptas sapiente possimus quod tempora excepturi quaerat iusto ut. Magni explicabo deleniti nostrum, assumenda incidunt quos obcaecati iusto quis. Obcaecati voluptatibus culpa debitis. Tempore alias, voluptatem quae praesentium odio commodi veniam fugit ipsam voluptas nobis possimus, soluta officia, corporis temporibus aut ex? Molestias facilis aut quaerat quasi sapiente totam? Assumenda aspernatur reprehenderit architecto nobis sunt et, aperiam sit eum natus? Vero quia provident ad! Ratione accusamus vel quia deserunt!
+    </p>
+    <br><br><br><br><br><br><br><br>
+    <h1>Max-Height</h1>
+    <p id="c">
+        Decreas the size of the screen tab to see the effect.
+
+
+
+
+        Lorem ipsum dolor sit amet.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui optio, facilis ipsam ipsa veritatis impedit
+        laudantium dicta placeat. Quam nam voluptas ipsam fugit nesciunt minima, necessitatibus quibusdam. Perferendis
+        maxime repudiandae, cupiditate aliquam distinctio quo ducimus repellat ea inventore necessitatibus culpa autem
+        commodi? Commodi quod, nesciunt itaque esse dignissimos reiciendis dicta fugiat rem quis libero ipsa rerum ex
+        earum repellendus laboriosam provident obcaecati quasi in consequuntur reprehenderit, assumenda iusto minima!
+        Dolorum distinctio explicabo quas voluptates vero aliquid earum natus perferendis numquam nobis ad quae dolore
+        magni eligendi consequatur vitae, non placeat quia. Molestiae soluta sapiente consequatur explicabo et modi. Ut,
+        quis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, assumenda.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, facere?
+
+    </p>
+
+    <br><br><br><br><br><br><br><br>
+    <h1>Use of both + Use of overflow</h1>
+    <p id="d">
+        Decreas the size of the screen tab to see the effect.
+
+
+
+
+        Lorem ipsum dolor sit amet.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui optio, facilis ipsam ipsa veritatis impedit
+        laudantium dicta placeat. Quam nam voluptas ipsam fugit nesciunt minima, necessitatibus quibusdam. Perferendis
+        maxime repudiandae, cupiditate aliquam distinctio quo ducimus repellat ea inventore necessitatibus culpa autem
+        commodi? Commodi quod, nesciunt itaque esse dignissimos reiciendis dicta fugiat rem quis libero ipsa rerum ex
+        earum repellendus laboriosam provident obcaecati quasi in consequuntur reprehenderit, assumenda iusto minima!
+        Dolorum distinctio explicabo quas voluptates vero aliquid earum natus perferendis numquam nobis ad quae dolore
+        magni eligendi consequatur vitae, non placeat quia. Molestiae soluta sapiente consequatur explicabo et modi. Ut,
+        quis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, assumenda.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, facere?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique asperiores minima veniam tempora autem magnam eligendi adipisci eius aut cupiditate quam, doloremque dignissimos corrupti sed delectus saepe et ipsum deleniti non dolorum iure vero? Cupiditate, eaque. Vel facilis cum molestiae, libero nisi consectetur enim sit fugiat cupiditate nobis consequatur dignissimos accusantium quas harum minus, rem nemo ad eos corrupti sed doloremque eligendi voluptatibus nostrum suscipit! Reiciendis officiis, quaerat non ab necessitatibus blanditiis consequuntur laudantium dolor harum culpa, atque soluta nobis! Aut doloribus minima ab voluptate praesentium, consectetur accusantium voluptatibus magni ipsam iste modi laboriosam optio ipsa incidunt accusamus omnis assumenda!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit aperiam pariatur id culpa temporibus quam repellat fugit obcaecati. Eos, cumque. Totam maxime maiores esse vero architecto, in alias voluptatibus quam natus quod dicta quasi tenetur veniam harum ut consectetur. Vitae sint corrupti laborum deleniti autem praesentium nam necessitatibus modi voluptate accusantium sit ipsum quasi aperiam aut vero, eum rerum adipisci sequi quae nisi laudantium quam ducimus nihil omnis. Nulla, itaque ipsam a voluptate adipisci deserunt officia esse. Odio delectus eveniet pariatur dolore quas tempora maiores voluptas, temporibus officiis minus porro, eaque quasi assumenda at. Voluptas sapiente, quisquam eaque cumque error debitis animi incidunt natus? Deleniti beatae impedit natus, rem ad eos? Temporibus ullam nostrum rem aperiam optio amet maiores in veritatis vitae, natus odio doloremque, dignissimos quasi corporis! Sequi tempore quas, molestias doloribus qui atque dignissimos fugit dolore nobis fuga, soluta earum assumenda, doloremque suscipit eos. Fugit tempora quidem necessitatibus natus ipsum quisquam, beatae quasi? Modi odit ratione nisi repudiandae exercitationem eaque quia quo architecto earum pariatur, error, ea molestiae aspernatur facere esse iste asperiores deleniti, obcaecati adipisci nam saepe dolore amet. In, aliquid consectetur blanditiis adipisci pariatur reiciendis incidunt, expedita quam commodi dolorem cum nihil autem minus vel deleniti.
+    </p>
+
+
+</body>
+
+</html>

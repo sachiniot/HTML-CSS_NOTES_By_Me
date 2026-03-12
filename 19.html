@@ -1,0 +1,104 @@
+<!--
+1.HTML <video> Tag – ------------------------------------------------------
+
+What is <video> Tag?
+• The <video> tag is used to embed video content in a webpage
+• It allows playing video files directly in the browser
+• Supported formats include MP4, WebM, and Ogg
+
+Basic Syntax
+
+<video src="video.mp4"></video>
+
+
+Common Attributes of <video> Tag
+
+src
+• Specifies the video file path
+
+controls
+• Adds play, pause, volume controls. HEre vedio will not appear till i use control tag.
+
+autoplay
+• Automatically plays the video when you reach at that webpage.however ,control does not offer this features.
+But this attribute may/may not work sometimes in chrome.
+
+loop
+• Replays the video after it ends
+
+muted
+• Mutes the audio
+
+poster
+• Shows an Thumbnail before video plays
+
+width / height
+• Sets video dimensions
+
+
+NOTE-> with vedio tag you can only use: mp4,WebM and Ogg.
+
+2.HTML <audio> Tag – ---------------------------------------------------------
+
+What is <audio> Tag?
+• The <audio> tag is used to embed sound content in a webpage
+• It allows playing audio files directly in the browser
+• Common formats supported are MP3, WAV, and Ogg
+
+Basic Syntax
+
+<audio src="sound.mp3"></audio>
+
+
+Common Attributes of <audio> Tag
+
+src
+• Specifies the audio file path
+
+controls
+• Adds play, pause, and volume controls
+
+autoplay
+• Automatically plays the audio
+
+loop
+• Repeats the audio after it ends
+
+muted
+• Mutes the audio
+
+preload
+• Specifies how audio should be loaded
+• Values: auto, metadata, none
+
+NOTE-> with audio tag you can only use: MP3,OGG and WEB.
+
+
+Using <source> Tag (Recommended)
+
+Why use <source>?
+• Allows multiple audio formats
+• Browser chooses supported format
+
+See source tag in detail in yt.
+
+-->
+<html>
+    <head>
+        <title>
+            Vedio And Audio
+        </title>
+    </head>
+    <body>
+        <h1>vedio</h1>
+        <video src="vedi/Original_recording5.mp4" width="35%"></video> <hr><!-- HEre vedio will not appear till i use control tag.-->
+        <video src="vedi/Original_recording5.mp4" controls width="35%"></video> <hr>
+        <video src="vedi/Original_recording5.mp4" controls autoplay width="35%"></video> <hr><!--But this attribute may/may not work sometimes in chrome.-->
+        <video src="vedi/Original_recording5.mp4" controls muted width="35%"></video> <hr>
+        <video src="vedi/Original_recording5.mp4" controls autoplay loop width="35%"></video> <hr>
+        <video src="vedi/Original_recording5.mp4" controls autoplay  poster="IMAGE FOLDER/Screenshot (330).png" width="35%"></video> <hr>
+        <h1>Audio</h1>
+        <audio src="audio/фрози (frozy), Tesher - Punjabi Kompa (Official Visualizer) [Ultra Records].mp3"></audio> <hr> <!-- HEre audio will not appear till i use control tag.-->
+        <audio src="audio/фрози (frozy), Tesher - Punjabi Kompa (Official Visualizer) [Ultra Records].mp3" controls></audio> <hr>
+    </body>
+</html>

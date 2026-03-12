@@ -1,0 +1,123 @@
+<!--
+1.
+We can apply the css to more than one tag like:
+           h1,h2{
+
+            color: brown;
+        }
+
+
+2.
+if we want to change color of the paragraph of first heading only the:
+    we use the concept of "id" and "class".
+    "id" is unique , can not allot to other tag i.e. we can use "id" only for one time in whole code.
+    "class" can be use multiple time whole code.
+    we use # for the "id" Like "#id_name"   also we can not give space in naming the id and class both:
+ex:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #text_color_1{
+            color: aquamarine;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>
+        Main Heading
+    </h1>
+    <p id="text_color_1">Paragraph of first heading</p>
+    <h2>
+        Second main heading
+    </h2>
+    <pre><p id="text_color_2">
+        Lorem ipsum dolor sit, amet consectetur adipisicing eli
+ 
+    </p></pre>
+</body>
+</html>       
+         
+            "class" is written in css using ".class_name" like:
+ex:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bg_color_1{
+            color: rgb(3, 53, 53);  
+        }
+    </style>
+
+</head>
+<body>
+    <h1>
+        Main Heading
+    </h1>
+    <p id="text_color_1">Paragraph of first heading</p>
+    <h1>
+        Second main heading
+    </h2>
+    <pre><p id="text_color_2"  class="bg_color_1">
+        Lorem ipsum dolor sit, amet consectetur adipisicing eli
+ 
+    </p></pre>
+    <h1>Third main heading</h1>
+    <p class="bg_color_1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, cum!
+    </p>
+</body>
+</html>
+
+
+          
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1,h2{
+
+            color: brown; text-align: center;
+        }
+        #text_color_1{
+            color: aquamarine;
+        }
+        .bg_color_1{
+            color: rgb(3, 53, 53);  /* we use class and id both in 
+         second paragraph,but now we use class in last in style tag and webbrowser
+          will pick up the last thing declared not the first one*/
+        }
+    </style>
+
+</head>
+<body>
+    <h1>
+        Main Heading
+    </h1>
+    <p id="text_color_1">Paragraph of first heading</p>
+    <h1>
+        Second main heading
+    </h2>
+    <pre><p id="text_color_2"  class="bg_color_1">
+        Lorem ipsum dolor sit, amet consectetur adipisicing eli
+ 
+    </p></pre>
+    <h1>Third main heading</h1>
+    <p class="bg_color_1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, cum!
+    </p>
+</body>
+</html>
